@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NUMEROLOGICAL ANALYSIS for NGUYEN THI KIEU AN — The Illuminated Numerological Dossier &amp; Life Compass</title>
+    <meta
+      name="description"
+      content="An interactive bilingual (English / Vietnamese) Modern Pythagorean and Chaldean numerological dossier, real-time cosmic calendar, and life compass for NGUYEN THI KIEU AN."
+    />
+    <meta
+      property="og:title"
+      content="NUMEROLOGICAL ANALYSIS for NGUYEN THI KIEU AN — The Illuminated Numerological Dossier &amp; Life Compass"
+    />
+    <meta
+      property="og:description"
+      content="An interactive bilingual (English / Vietnamese) Modern Pythagorean and Chaldean numerological dossier, real-time cosmic calendar, and life compass for NGUYEN THI KIEU AN."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <div class="parchment-grain" aria-hidden="true"></div>
+
+    <!-- Sticky Top Command Bar -->
+    <header class="top-command-bar" id="top-command-bar">
+      <div class="top-bar-inner">
+        <a href="#overview" class="brand-lockup" id="brand-lockup" aria-label="Nguyen Thi Kieu An Numerological Dossier Home">
+          <svg class="brand-emblem" viewBox="0 0 28 28" width="24" height="24" aria-hidden="true">
+            <circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.55" />
+            <polygon points="14,3.5 23,19.5 5,19.5" fill="none" stroke="currentColor" stroke-width="1.2" />
+            <circle cx="14" cy="14" r="2.2" fill="currentColor" />
+          </svg>
+          <span class="brand-title" id="brand-title">Kieu An · AN</span>
+        </a>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Dossier Sections">
+          <a href="#overview" class="nav-link" data-nav="overview" data-en="Overview" data-vi="Tổng quan">Overview</a>
+          <a href="#blueprint" class="nav-link" data-nav="blueprint" data-en="Big Six" data-vi="Lục Trụ">Big Six</a>
+          <a href="#name-shift" class="nav-link" data-nav="name-shift" data-en="Name Shift" data-vi="Cấu trúc Tên">Name Shift</a>
+          <a href="#grid" class="nav-link" data-nav="grid" data-en="3×3 Grid" data-vi="Biểu đồ 3×3">3×3 Grid</a>
+          <a href="#karmic-masters" class="nav-link" data-nav="karmic-masters" data-en="Masters" data-vi="Số Chủ đạo">Masters</a>
+          <a href="#timeline" class="nav-link" data-nav="timeline" data-en="Timeline" data-vi="Vận trình">Timeline</a>
+          <a href="#calendar" class="nav-link" data-nav="calendar" data-en="Calendar" data-vi="Lịch Vận Trình">Calendar</a>
+          <a href="#chaldean" class="nav-link" data-nav="chaldean" data-en="Chaldean" data-vi="Chaldean">Chaldean</a>
+          <a href="#playbook" class="nav-link" data-nav="playbook" data-en="Playbook" data-vi="Cẩm nang">Playbook</a>
+        </nav>
+
+        <div class="header-actions">
+          <!-- Global EN | VI Wave Flip -->
+          <div class="lang-toggle" role="group" aria-label="Language Wave Flip">
+            <button type="button" class="lang-btn is-active" data-lang-set="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang-set="vi" aria-pressed="false">VI</button>
+          </div>
+
+          <button type="button" class="icon-action-btn" id="btn-theme-toggle" aria-label="Toggle Light and Dark Theme" title="Toggle Theme">
+            <svg class="icon-sun" viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+              <circle cx="10" cy="10" r="3.5" />
+              <path d="M10 2.2v1.8M10 16v1.8M2.2 10H4M16 10h1.8M4.5 4.5l1.3 1.3M14.2 14.2l1.3 1.3M15.5 4.5l-1.3 1.3M5.8 14.2l-1.3 1.3" />
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+              <path d="M16.5 11.8A6.7 6.7 0 0 1 8.2 3.5a6.8 6.8 0 1 0 8.3 8.3Z" />
+            </svg>
+          </button>
+
+          <button type="button" class="utility-btn desktop-only-btn" id="btn-open-audit" data-en="Math Audit" data-vi="Đối chiếu Toán">
+            <span class="mono-cue" aria-hidden="true">∑</span>
+            <span class="btn-label">Math Audit</span>
+          </button>
+
+          <button type="button" class="utility-btn desktop-only-btn" id="btn-open-glossary" data-en="Glossary" data-vi="Từ điển">
+            <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M3.5 4.5h5a2.5 2.5 0 0 1 2.5 2.5v9.5a2 2 0 0 0-2-2h-5.5V4.5Zm13 0h-5A2.5 2.5 0 0 0 9 7v9.5a2 2 0 0 1 2-2h5.5V4.5Z" />
+            </svg>
+            <span class="btn-label">Glossary</span>
+          </button>
+
+          <button type="button" class="icon-action-btn mobile-menu-btn" id="btn-mobile-menu" aria-label="Open Navigation and Controls" aria-expanded="false">
+            <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+              <path d="M3 5.5h14M3 10h14M3 14.5h14" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Reading Progress Hairline -->
+      <div class="reading-progress-track" aria-hidden="true">
+        <div class="reading-progress-fill" id="reading-progress-fill"></div>
+      </div>
+    </header>
+
+    <!-- Editorial Control Ribbon (Perspective & Method Toggles — keeps top bar uncluttered on all viewports) -->
+    <div class="control-ribbon" id="control-ribbon">
+      <div class="control-ribbon-inner">
+        <div class="control-group">
+          <span class="control-label" data-en="Perspective" data-vi="Góc nhìn Tên">Perspective</span>
+          <div class="segmented-control" role="group" aria-label="Name Perspective Selector">
+            <button type="button" class="seg-btn is-active" data-perspective="all" data-en="All Layers" data-vi="Toàn bộ">All Layers</button>
+            <button type="button" class="seg-btn" data-perspective="birth" id="btn-perspective-birth" data-en="Birth Name" data-vi="Khai sinh">Birth Name</button>
+            <button type="button" class="seg-btn" data-perspective="daily" id="btn-perspective-daily" data-en="Daily Name" data-vi="Thường gọi">Daily Name</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <span class="control-label" data-en="Life Path Method" data-vi="Cách tính Đường đời">Life Path Method</span>
+          <div class="segmented-control" role="group" aria-label="Calculation Method Toggle">
+            <button type="button" class="seg-btn is-active" data-method="horizontal" id="btn-method-horizontal" data-en="Horizontal" data-vi="Cộng ngang">Horizontal</button>
+            <button type="button" class="seg-btn" data-method="component" id="btn-method-component" data-en="Component" data-vi="Từng phần">Component</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Illuminated Dossier Workspace -->
+    <main id="dossier-main" class="dossier-main">
+      <!-- 1. Executive Portrait & Signature Hero -->
+      <section id="overview" class="dossier-section" aria-labelledby="heading-overview"></section>
+
+      <!-- 2. The Big Six Core Blueprint -->
+      <section id="blueprint" class="dossier-section" aria-labelledby="heading-blueprint"></section>
+
+      <!-- 3. Deep Name Architecture & Interactive Letter Inspector -->
+      <section id="name-shift" class="dossier-section" aria-labelledby="heading-name-shift"></section>
+
+      <!-- 4. Pythagorean 3x3 Birth Grid & Arrows of Individuality -->
+      <section id="grid" class="dossier-section" aria-labelledby="heading-grid"></section>
+
+      <!-- 5. Master Voltage Dial & Karmic Audit -->
+      <section id="karmic-masters" class="dossier-section" aria-labelledby="heading-karmic-masters"></section>
+
+      <!-- 6. Lifespan Timeline & Interactive Age Scrubber -->
+      <section id="timeline" class="dossier-section" aria-labelledby="heading-timeline"></section>
+
+      <!-- 7. Real-Time Calendar, Monthly Navigator & Multi-Year Trajectory -->
+      <section id="calendar" class="dossier-section" aria-labelledby="heading-calendar"></section>
+
+      <!-- 8. East-Meets-West Chaldean Lens -->
+      <section id="chaldean" class="dossier-section" aria-labelledby="heading-chaldean"></section>
+
+      <!-- 9. Integrative Playbook, Core Paradoxes & Private Journal -->
+      <section id="playbook" class="dossier-section" aria-labelledby="heading-playbook"></section>
+
+      <!-- Folio Chapter Pagination (Previous / Page X of 9 / Next) -->
+      <nav id="chapter-pager" class="chapter-pager" aria-label="Chapter Pagination"></nav>
+    </main>
+
+    <!-- Heirloom Footer -->
+    <footer class="dossier-footer" id="dossier-footer"></footer>
+
+    <!-- Backdrop for Drawers -->
+    <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+
+    <!-- Mobile Navigation & Tools Drawer -->
+    <aside class="side-drawer mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+      <div class="drawer-header">
+        <span class="drawer-title" data-en="Dossier Compass" data-vi="Mục lục Hồ sơ">Dossier Compass</span>
+        <button type="button" class="drawer-close-btn" data-close-drawer aria-label="Close Menu">&times;</button>
+      </div>
+      <div class="drawer-body" id="mobile-drawer-body"></div>
+    </aside>
+
+    <!-- Calculation Audit Slide-Over Drawer -->
+    <aside class="side-drawer audit-drawer" id="audit-drawer" aria-label="Calculation Audit" aria-hidden="true">
+      <div class="drawer-header">
+        <div>
+          <span class="drawer-kicker" data-en="Mathematical Transparency" data-vi="Kiểm chứng Số học">Mathematical Transparency</span>
+          <h2 class="drawer-title" id="audit-drawer-title" data-en="Calculation Audit" data-vi="Đối chiếu Công thức">Calculation Audit</h2>
+        </div>
+        <button type="button" class="drawer-close-btn" data-close-drawer aria-label="Close Calculation Audit">&times;</button>
+      </div>
+      <div class="drawer-body" id="audit-drawer-body"></div>
+    </aside>
+
+    <!-- Searchable Bilingual Numerological Glossary Drawer -->
+    <aside class="side-drawer glossary-drawer" id="glossary-drawer" aria-label="Numerological Knowledge & Glossary" aria-hidden="true">
+      <div class="drawer-header">
+        <div>
+          <span class="drawer-kicker" data-en="Pythagorean & Chaldean Scholarship" data-vi="Học thuật Pythagoras & Chaldean">Pythagorean &amp; Chaldean Scholarship</span>
+          <h2 class="drawer-title" data-en="Numerological Glossary" data-vi="Từ điển Thần số học">Numerological Glossary</h2>
+        </div>
+        <button type="button" class="drawer-close-btn" data-close-drawer aria-label="Close Glossary">&times;</button>
+      </div>
+      <div class="glossary-controls">
+        <label class="search-wrap">
+          <span class="sr-only">Search glossary terms</span>
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="9" cy="9" r="5.5" />
+            <path d="m13.5 13.5 3.5 3.5" stroke-linecap="round" />
+          </svg>
+          <input type="search" id="glossary-search-input" placeholder="Search terms in English or Vietnamese..." autocomplete="off" />
+        </label>
+        <div class="glossary-category-bar" id="glossary-category-bar"></div>
+      </div>
+      <div class="drawer-body" id="glossary-drawer-body"></div>
+    </aside>
+
+    <!-- Floating Glossary Term Popover -->
+    <div class="term-popover" id="term-popover" role="dialog" aria-modal="false" hidden></div>
+
+    <!-- Hidden JSON Restore Input -->
+    <input type="file" id="json-import-input" accept="application/json,.json" hidden />
+
+    <!-- Accessible Status Toast -->
+    <div class="toast-region" id="toast-region" role="status" aria-live="polite"></div>
+
+    <!-- Standalone Zero-Build Static Data & Runtime Scripts (GitHub Pages Ready) -->
+    <script defer src="./js/report-data.js"></script>
+    <script defer src="./js/ui-strings.js"></script>
+    <script defer src="./js/glossary.js"></script>
+    <script defer src="./js/engine.js"></script>
+    <script defer src="./js/visuals.js"></script>
+    <script defer src="./js/app.js"></script>
+  </body>
+</html>
