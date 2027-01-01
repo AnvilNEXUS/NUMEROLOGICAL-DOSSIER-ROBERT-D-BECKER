@@ -1,7 +1,7 @@
 /* ==========================================================================
    js/report-data.js — SWAPPABLE Subject Dossier Data (Zero-Build Static)
    Replace ONLY this file when generating a dossier for a new subject.
-   Current reference subject: NGUYEN THI KIEU AN (AN) · Born 1995-06-11.
+   Active Subject: ROBERT DALE BECKER (ROBERT D BECKER) · Born 1965-03-17.
    Validated automatically by npm run lint (scripts/validate-dossier.mjs).
    ========================================================================== */
 
@@ -9,51 +9,51 @@
   "use strict";
   var REPORT_DATA = {
     documentMeta: {
-      pageTitle: "NGUYEN THI KIEU AN · AN — The Illuminated Numerological Dossier & Life Compass",
-      metaDescription: "An interactive bilingual (English / Vietnamese) Modern Pythagorean and Chaldean numerological dossier, real-time cosmic calendar, and life compass for Nguyen Thi Kieu An (An).",
-      brandTitle: "Kieu An · AN",
-      brandAriaLabel: "Nguyen Thi Kieu An Numerological Dossier Home",
-      shortTitleSuffix: "KIEU AN — Numerological Dossier"
+      pageTitle: "ROBERT DALE BECKER · ROBERT D BECKER — Illuminated Numerological Dossier",
+      metaDescription: "An interactive bilingual (English / Vietnamese) Modern Pythagorean, Chaldean, Lo Shu, and Male Kua 8 Feng Shui numerological dossier & life compass for Robert Dale Becker (Robert D Becker).",
+      brandTitle: "Robert D Becker",
+      brandAriaLabel: "Robert Dale Becker Numerological Dossier Home",
+      shortTitleSuffix: "ROBERT D BECKER — Numerological Dossier"
     },
     meta: {
       schemaVersion: "1.0.0",
       referenceDate: "2026-12-31",
-      forecastWindow: "2025-2030",
+      forecastWindow: "2026-2031",
       primarySystem: "Modern Pythagorean (Hans Decoz / Matthew Oliver Goodwin)",
-      secondarySystem: "Chaldean (Cheiro / Linda Goodman) & Lo Shu / Kua 1 Feng Shui",
+      secondarySystem: "Chaldean (Cheiro / Linda Goodman) & Lo Shu / Kua 8 Gen Mountain Feng Shui",
       gridOrientation: "Pythagorean Birth Chart (David A. Phillips: Top 3-6-9, Mid 2-5-8, Bottom 1-4-7)",
-      normalizationRule: "Vietnamese diacritics stripped; Y in NGUYEN treated as Vowel (uyê diphthong) with Y=Consonant variant audited.",
-      storageKey: "nguyen_thi_kieu_an_illuminated_dossier_v1",
-      exportAppName: "Nguyen Thi Kieu An Illuminated Numerological Dossier",
-      backupFilename: "Nguyen_Thi_Kieu_An_Reflections_Backup.json",
+      normalizationRule: "Unaccented Latin uppercase (A–Z); Vowels A, E, I, O, U (letter Y does not appear). Master Numbers (11, 22, 33) preserved at intermediate component stages.",
+      storageKey: "robert_dale_becker_illuminated_dossier_v1",
+      exportAppName: "Robert Dale Becker Illuminated Numerological Dossier",
+      backupFilename: "Robert_Dale_Becker_Reflections_Backup.json",
       disclaimer: {
-        en: "This illuminated numerological dossier is crafted as a structured symbolic framework for self-reflection, creative strategy, and rhythmic pacing—never deterministic fortune-telling, medical, or financial advice.",
-        vi: "Hồ sơ Thần số học này được biên soạn như một hệ khung biểu tượng phục vụ sự tự chiêm nghiệm, chiến lược sự nghiệp và cân bằng nhịp sống cho Kiều An—không mang tính bói toán định mệnh, y khoa hay tư vấn tài chính."
+        en: "This illuminated numerological dossier is crafted as a structured symbolic framework for self-reflection, strategic timing, and spatial design—never deterministic prediction or a substitute for medical, legal, or financial counsel.",
+        vi: "Hồ sơ Thần số học này được biên soạn như một hệ khung biểu tượng phục vụ tự chiêm nghiệm, định nhịp chiến lược và bài trí không gian cho Robert Dale Becker—không mang tính bói toán định mệnh hay thay thế tư vấn y khoa, pháp lý, tài chính."
       }
     },
     subject: {
-      birthName: "NGUYEN THI KIEU AN",
-      dailyName: "AN",
-      dailyShortTag: "AN",
-      birthDate: "1995-06-11",
-      birthDateVi: "11/06/1995",
-      birthMonth: 6,
-      birthDay: 11,
-      birthYear: 1995,
-      birthYearReduced: "24/6",
-      birthdayShort: { en: "Jun 11", vi: "11/06" },
-      gender: "Female",
-      currentAge: 31,
+      birthName: "ROBERT DALE BECKER",
+      dailyName: "ROBERT D BECKER",
+      dailyShortTag: "RDB",
+      birthDate: "1965-03-17",
+      birthDateVi: "17/03/1965",
+      birthMonth: 3,
+      birthDay: 17,
+      birthYear: 1965,
+      birthYearReduced: "21/3",
+      birthdayShort: { en: "Mar 17", vi: "17/03" },
+      gender: "Male",
+      currentAge: 61,
       lifePathHorizontal: "32/5",
-      lifePathComponent: "23/5",
-      chartLabelShort: { en: "Kieu An’s Chart:", vi: "Hồ sơ Kiều An:" },
-      chartLabelLong: { en: "In Nguyen Thi Kieu An’s Chart:", vi: "Trong Hồ Sơ Kiều An:" },
-      lifeStageIntegrationLabel: { en: "2027 Inflection (Age 31+):", vi: "Bước Ngoặt 2027 (Tuổi 31+):" }
+      lifePathComponent: "14/5",
+      chartLabelShort: { en: "Robert’s Chart:", vi: "Hồ sơ Robert:" },
+      chartLabelLong: { en: "In Robert Dale Becker’s Chart:", vi: "Trong Hồ Sơ Robert Dale Becker:" },
+      lifeStageIntegrationLabel: { en: "2027–2029 Pivot (Ages 61–64):", vi: "Bước Ngoặt 2027–2029 (Tuổi 61–64):" }
     },
     defaults: {
       selectedGridDigit: 4,
-      selectedMaster: "11",
-      selectedAge: 31,
+      selectedMaster: "33",
+      selectedAge: 61,
       selectedTrajYear: 2027
     },
     pages: [
@@ -64,8 +64,8 @@
         navVi: "Tổng quan",
         en: "Overview & Signature",
         vi: "Tổng Quan & Chữ Ký",
-        descEn: "Executive portrait, live daily alignment & Signature Matrix.",
-        descVi: "Chân dung tổng quan, nhịp hôm nay & Ma trận Chữ ký."
+        descEn: "Executive portrait, live daily alignment & Birth-to-Daily Signature Matrix.",
+        descVi: "Chân dung tổng quan, nhịp hôm nay & Ma trận Chữ ký Khai sinh – Hằng ngày."
       },
       {
         id: "blueprint",
@@ -74,8 +74,8 @@
         navVi: "Lục Trụ",
         en: "The Big Six Blueprint",
         vi: "Lục Trụ Cốt Lõi",
-        descEn: "Life Path 23/5, Master 11/2 Birthday, Expression 13/4 & Maturity 9.",
-        descVi: "Đường Đời 23/5, Ngày Sinh 11/2, Sứ Mệnh 13/4 & Trưởng Thành 9."
+        descEn: "Life Path 14/5, Birthday 17/8, Expression 45/9, Daily Soul 12/3 & Pers 33/6.",
+        descVi: "Đường Đời 14/5, Ngày Sinh 17/8, Sứ Mệnh 45/9, Linh Hồn 12/3 & Nhân Cách 33/6."
       },
       {
         id: "name-shift",
@@ -84,8 +84,8 @@
         navVi: "Cấu trúc Tên",
         en: "Deep Name Architecture",
         vi: "Cấu Trúc Tên Chuyên Sâu",
-        descEn: "15-letter workbench, Inclusion 1–9, Planes, AN/KIEU AN/NGUYEN AN.",
-        descVi: "Bàn soi 15 chữ cái, Tần suất 1–9, Mặt phẳng & AN / KIEU AN / NGUYEN AN."
+        descEn: "16→13 letter workbench, Inclusion 1–9, Planes, Bridges & DALE→D audit.",
+        descVi: "Bàn soi 16→13 chữ cái, Tần suất 1–9, Mặt phẳng, Cầu nối & kiểm chứng DALE→D."
       },
       {
         id: "grid",
@@ -93,9 +93,9 @@
         navEn: "3×3 Grid",
         navVi: "Biểu đồ 3×3",
         en: "Pythagorean 3×3 & Lo Shu",
-        vi: "Lưới 3×3 & Lo Shu Kua 1",
-        descEn: "Phillips 3×3 Determination Arrow, lone missing 4 & Kua 1 Feng Shui.",
-        descVi: "Mũi tên Quyết tâm 1–5–9, ô khuyết duy nhất số 4 & Phong thủy Kua 1."
+        vi: "Lưới 3×3 & Lo Shu Kua 8",
+        descEn: "Phillips 3×3 natal arrows, Lo Shu Central Cross & Male Kua 8 Gen Mountain.",
+        descVi: "Lưới Phillips 3×3, Chữ Thập Trung Tâm Lo Shu & Phong thủy Nam Kua 8 Quẻ Cấn."
       },
       {
         id: "karmic-masters",
@@ -104,8 +104,8 @@
         navVi: "Số Chủ đạo",
         en: "Master Dial & Karmic Audit",
         vi: "Bậc Thầy & Nợ Nghiệp",
-        descEn: "Master 11/2 & 22/4 Voltage Dial and 13/4 · 16/7 · 14/5 growth keys.",
-        descVi: "Đồng hồ điện áp 11/2 · 22/4 & chìa khóa chuyển hóa 13/4 · 16/7 · 14/5."
+        descEn: "Master 33/6 · 22/4 · 11/2 Voltage Dial and 14/5 · 13/4 · 16/7 mastery keys.",
+        descVi: "Đồng hồ điện áp 33/6 · 22/4 · 11/2 & chìa khóa chuyển hóa 14/5 · 13/4 · 16/7."
       },
       {
         id: "timeline",
@@ -114,8 +114,8 @@
         navVi: "Vận trình",
         en: "Lifespan Timeline",
         vi: "Dòng Thời Gian Cuộc Đời",
-        descEn: "Age 0–72 scrubber, 2027 Productive 11/2 pivot & Letter Transits.",
-        descVi: "Thanh tuổi 0–72, bước ngoặt 2027 vào chu kỳ 11/2 & Chuyển vận chữ cái."
+        descEn: "Age 0–80 scrubber, Harvest 21/3, Pinnacle 6 & Ages 60–66 Essence Transits.",
+        descVi: "Thanh tuổi 0–80, Thu hoạch 21/3, Đỉnh Cao 6 & Chuyển vận Tinh Chất tuổi 60–66."
       },
       {
         id: "calendar",
@@ -124,8 +124,8 @@
         navVi: "Lịch 2027",
         en: "Calendar & 2027 Compass",
         vi: "Lịch Vận Trình & 2027",
-        descEn: "Real-time 2025–2030 calendar, PY 9→1 launch & .ics milestone export.",
-        descVi: "Lịch thực tế 2025–2030, cú hích Năm Cá Nhân 9→1 & xuất lịch mốc .ics."
+        descEn: "Real-time 2026–2031 calendar, PY 4→5→6 runway & 2027 .ics milestone export.",
+        descVi: "Lịch thực tế 2026–2031, đường băng Năm CN 4→5→6 & xuất lịch mốc 2027 (.ics)."
       },
       {
         id: "chaldean",
@@ -134,8 +134,8 @@
         navVi: "Chaldean",
         en: "East-Meets-West Chaldean",
         vi: "Lăng Kính Chaldean",
-        descEn: "55→10/1 Wheel of Fortune, AN Venus 6 invariance & NGUYEN AN contrast.",
-        descVi: "Số hợp 55→10/1, tính bất biến AN (6) & đối chiếu NGUYEN AN 31/4."
+        descEn: "54/9 → 45/9 “The Sceptre” lock, BECKER 19/1 Prince of Heaven & ROBERT 22/4.",
+        descVi: "Nâng cấp 54/9 → 45/9 “Quyền Trượng”, BECKER 19/1 & đối chiếu ROBERT 22/4."
       },
       {
         id: "playbook",
@@ -144,162 +144,176 @@
         navVi: "Cẩm nang",
         en: "Playbook & Private Journal",
         vi: "Cẩm Nang & Nhật Ký",
-        descEn: "Four creative paradoxes, grounding the 4 & 2027 quarterly roadmap.",
-        descVi: "Bốn nghịch lý sáng tạo, neo vững số 4 & lộ trình 4 quý năm 2027."
+        descEn: "Four paradoxes, the Four-Wheeled Chariot, 90-day 2027 launch & Kua 8 remedies.",
+        descVi: "Bốn nghịch lý, Cỗ Xe Bốn Bánh, lộ trình 90 ngày đầu 2027 & hóa giải Kua 8."
       }
     ],
     letterTables: {
       birthName: [
-        { position: 1, wordIndex: 1, word: "NGUYEN", letter: "N", type: "Consonant", pythagorean: 5, chaldean: 5, plane: "Mental", mode: "Vacillating" },
-        { position: 2, wordIndex: 1, word: "NGUYEN", letter: "G", type: "Consonant", pythagorean: 7, chaldean: 3, plane: "Mental", mode: "Grounded" },
-        { position: 3, wordIndex: 1, word: "NGUYEN", letter: "U", type: "Vowel", pythagorean: 3, chaldean: 6, plane: "Intuitive", mode: "Vacillating" },
-        { position: 4, wordIndex: 1, word: "NGUYEN", letter: "Y", type: "Vowel", pythagorean: 7, chaldean: 1, plane: "Intuitive", mode: "Vacillating" },
-        { position: 5, wordIndex: 1, word: "NGUYEN", letter: "E", type: "Vowel", pythagorean: 5, chaldean: 5, plane: "Physical", mode: "Creative" },
-        { position: 6, wordIndex: 1, word: "NGUYEN", letter: "N", type: "Consonant", pythagorean: 5, chaldean: 5, plane: "Mental", mode: "Vacillating" },
-        { position: 7, wordIndex: 2, word: "THI", letter: "T", type: "Consonant", pythagorean: 2, chaldean: 4, plane: "Emotional", mode: "Vacillating" },
-        { position: 8, wordIndex: 2, word: "THI", letter: "H", type: "Consonant", pythagorean: 8, chaldean: 5, plane: "Mental", mode: "Vacillating" },
-        { position: 9, wordIndex: 2, word: "THI", letter: "I", type: "Vowel", pythagorean: 9, chaldean: 1, plane: "Emotional", mode: "Creative" },
-        { position: 10, wordIndex: 3, word: "KIEU", letter: "K", type: "Consonant", pythagorean: 2, chaldean: 2, plane: "Intuitive", mode: "Creative" },
-        { position: 11, wordIndex: 3, word: "KIEU", letter: "I", type: "Vowel", pythagorean: 9, chaldean: 1, plane: "Emotional", mode: "Creative" },
-        { position: 12, wordIndex: 3, word: "KIEU", letter: "E", type: "Vowel", pythagorean: 5, chaldean: 5, plane: "Physical", mode: "Creative" },
-        { position: 13, wordIndex: 3, word: "KIEU", letter: "U", type: "Vowel", pythagorean: 3, chaldean: 6, plane: "Intuitive", mode: "Vacillating" },
-        { position: 14, wordIndex: 4, word: "AN", letter: "A", type: "Vowel", pythagorean: 1, chaldean: 1, plane: "Mental", mode: "Creative" },
-        { position: 15, wordIndex: 4, word: "AN", letter: "N", type: "Consonant", pythagorean: 5, chaldean: 5, plane: "Mental", mode: "Vacillating" }
+        { position: 1, wordIndex: 1, word: "ROBERT", letter: "R", type: "Consonant", pythagorean: 9, chaldean: 2, plane: "Emotional", mode: "Creative" },
+        { position: 2, wordIndex: 1, word: "ROBERT", letter: "O", type: "Vowel", pythagorean: 6, chaldean: 7, plane: "Emotional", mode: "Grounded" },
+        { position: 3, wordIndex: 1, word: "ROBERT", letter: "B", type: "Consonant", pythagorean: 2, chaldean: 2, plane: "Emotional", mode: "Vacillating" },
+        { position: 4, wordIndex: 1, word: "ROBERT", letter: "E", type: "Vowel", pythagorean: 5, chaldean: 5, plane: "Physical", mode: "Creative" },
+        { position: 5, wordIndex: 1, word: "ROBERT", letter: "R", type: "Consonant", pythagorean: 9, chaldean: 2, plane: "Emotional", mode: "Creative" },
+        { position: 6, wordIndex: 1, word: "ROBERT", letter: "T", type: "Consonant", pythagorean: 2, chaldean: 4, plane: "Emotional", mode: "Vacillating" },
+        { position: 7, wordIndex: 2, word: "DALE", letter: "D", type: "Consonant", pythagorean: 4, chaldean: 4, plane: "Physical", mode: "Grounded" },
+        { position: 8, wordIndex: 2, word: "DALE", letter: "A", type: "Vowel", pythagorean: 1, chaldean: 1, plane: "Mental", mode: "Creative" },
+        { position: 9, wordIndex: 2, word: "DALE", letter: "L", type: "Consonant", pythagorean: 3, chaldean: 3, plane: "Mental", mode: "Vacillating" },
+        { position: 10, wordIndex: 2, word: "DALE", letter: "E", type: "Vowel", pythagorean: 5, chaldean: 5, plane: "Physical", mode: "Creative" },
+        { position: 11, wordIndex: 3, word: "BECKER", letter: "B", type: "Consonant", pythagorean: 2, chaldean: 2, plane: "Emotional", mode: "Vacillating" },
+        { position: 12, wordIndex: 3, word: "BECKER", letter: "E", type: "Vowel", pythagorean: 5, chaldean: 5, plane: "Physical", mode: "Creative" },
+        { position: 13, wordIndex: 3, word: "BECKER", letter: "C", type: "Consonant", pythagorean: 3, chaldean: 3, plane: "Intuitive", mode: "Grounded" },
+        { position: 14, wordIndex: 3, word: "BECKER", letter: "K", type: "Consonant", pythagorean: 2, chaldean: 2, plane: "Intuitive", mode: "Creative" },
+        { position: 15, wordIndex: 3, word: "BECKER", letter: "E", type: "Vowel", pythagorean: 5, chaldean: 5, plane: "Physical", mode: "Creative" },
+        { position: 16, wordIndex: 3, word: "BECKER", letter: "R", type: "Consonant", pythagorean: 9, chaldean: 2, plane: "Emotional", mode: "Creative" }
       ],
       dailyName: [
-        { position: 1, wordIndex: 1, word: "AN", letter: "A", type: "Vowel", pythagorean: 1, chaldean: 1, plane: "Mental", mode: "Creative" },
-        { position: 2, wordIndex: 1, word: "AN", letter: "N", type: "Consonant", pythagorean: 5, chaldean: 5, plane: "Mental", mode: "Vacillating" }
+        { position: 1, wordIndex: 1, word: "ROBERT", letter: "R", type: "Consonant", pythagorean: 9, chaldean: 2, plane: "Emotional", mode: "Creative" },
+        { position: 2, wordIndex: 1, word: "ROBERT", letter: "O", type: "Vowel", pythagorean: 6, chaldean: 7, plane: "Emotional", mode: "Grounded" },
+        { position: 3, wordIndex: 1, word: "ROBERT", letter: "B", type: "Consonant", pythagorean: 2, chaldean: 2, plane: "Emotional", mode: "Vacillating" },
+        { position: 4, wordIndex: 1, word: "ROBERT", letter: "E", type: "Vowel", pythagorean: 5, chaldean: 5, plane: "Physical", mode: "Creative" },
+        { position: 5, wordIndex: 1, word: "ROBERT", letter: "R", type: "Consonant", pythagorean: 9, chaldean: 2, plane: "Emotional", mode: "Creative" },
+        { position: 6, wordIndex: 1, word: "ROBERT", letter: "T", type: "Consonant", pythagorean: 2, chaldean: 4, plane: "Emotional", mode: "Vacillating" },
+        { position: 7, wordIndex: 2, word: "D", letter: "D", type: "Consonant", pythagorean: 4, chaldean: 4, plane: "Physical", mode: "Grounded" },
+        { position: 8, wordIndex: 3, word: "BECKER", letter: "B", type: "Consonant", pythagorean: 2, chaldean: 2, plane: "Emotional", mode: "Vacillating" },
+        { position: 9, wordIndex: 3, word: "BECKER", letter: "E", type: "Vowel", pythagorean: 5, chaldean: 5, plane: "Physical", mode: "Creative" },
+        { position: 10, wordIndex: 3, word: "BECKER", letter: "C", type: "Consonant", pythagorean: 3, chaldean: 3, plane: "Intuitive", mode: "Grounded" },
+        { position: 11, wordIndex: 3, word: "BECKER", letter: "K", type: "Consonant", pythagorean: 2, chaldean: 2, plane: "Intuitive", mode: "Creative" },
+        { position: 12, wordIndex: 3, word: "BECKER", letter: "E", type: "Vowel", pythagorean: 5, chaldean: 5, plane: "Physical", mode: "Creative" },
+        { position: 13, wordIndex: 3, word: "BECKER", letter: "R", type: "Consonant", pythagorean: 9, chaldean: 2, plane: "Emotional", mode: "Creative" }
       ]
     },
     hero: {
       en: {
-        kicker: "The Lightning Architect · Born Sunday, June 11, 1995 (Yin Wood Pig)",
-        title: "The Lightning Architect Building Stone Foundations",
-        subtitle: "Age 31 yrs, 203 days on Dec 31, 2026 · Modern Pythagorean, Chaldean, Phillips & Lo Shu Kua 1 Compass",
-        p1: 'Born on a solar Sunday (June 11, 1995 · <strong>Yin Wood Pig, Ất Hợi</strong>), <strong>NGUYEN THI KIEU AN</strong> carries a high-voltage paradox: an intensely freedom-loving <button type="button" class="term-link" data-term="life-path">Life Path 23/5</button> electrified by a <button type="button" class="term-link" data-term="birthday">Master 11/2 Birthday</button> and five-fold <button type="button" class="term-link" data-term="hidden-passion">Hidden Passion 5</button> (`33.3%` of her name)—anchored by a legal birth-name <button type="button" class="term-link" data-term="expression">Expression 13/4</button> and doubled <strong>Challenge 4</strong> demanding methodical craft without shortcuts, even though digit <strong>4</strong> appears zero times in both her birthdate and her 15 letters.',
-        p2: 'Her everyday name <strong>An</strong> (<em>安</em>—an ideograph of a woman sheltered beneath a roof, signifying peace and stillness) acts as a remarkable organic counterweight: `AN` vibrates to <strong>6</strong> across both Pythagorean and Chaldean systems (<button type="button" class="term-link" data-term="cross-system-invariance">100% invariant</button>), directly filling <button type="button" class="term-link" data-term="karmic-lessons">Karmic Lesson 6</button>, warming her composed <strong>16/7</strong> outer aura, and resonating with her <strong>Female Kua 1 (Water)</strong> nourishing her <strong>1995 Wood</strong> birth element.',
-        p3: 'On <strong>December 31, 2026</strong>, four clocks pivot simultaneously: exiting her <strong>Formative Cycle 6</strong> (`1995–2026`) into a 27-year <strong>Master 11/2 Productive Cycle (`2027–2053`)</strong>, renewing her executive <strong>Doubled Pinnacle 8 (`2027–2035`)</strong>, and stepping from <strong>Personal Year 9</strong> into a pioneering <strong>Personal Year 1 (2027)</strong> inside a collective <strong>Master Universal Year 11/2</strong>—cradled by a four-year <button type="button" class="term-link" data-term="essence-cycle">Essence 15/6 plateau (Ages 31–34)</button> and emerging <strong>Maturity 36/9</strong>.'
+        kicker: "The Sovereign Catalyst & Mountain Architect · Born March 17, 1965 (Yin Wood Snake)",
+        title: "Built for Disciplined Reinvention, Not Passive Retirement",
+        subtitle: "Age 61 on Dec 31, 2026 · Modern Pythagorean, Chaldean, Lo Shu & Male Kua 8 Gen Mountain Compass",
+        p1: 'Born March 17, 1965 (<strong>Yi Si · Yin Wood Snake</strong>), <strong>ROBERT DALE BECKER</strong> fuses the agile, freedom-seeking intelligence of a double <button type="button" class="term-link" data-term="life-path">Life Path 14/5</button> and <button type="button" class="term-link" data-term="maturity">Maturity 14/5</button> (now in full bloom past age 61) with the executive stature of <button type="button" class="term-link" data-term="birthday">Birthday 17/8</button> (“Star of the Magi”) and the immovable, value-compounding stillness of a <strong>Male Kua 8 (Gen Mountain)</strong> Earth profile.',
+        p2: 'Condensing his daily operating signature from <strong>ROBERT DALE BECKER</strong> to <strong>ROBERT D BECKER</strong> preserves his humanitarian <button type="button" class="term-link" data-term="expression">Expression 45/9</button>, sheds middle-name <strong>DALE (13/4)</strong> drag, awakens an expressive <button type="button" class="term-link" data-term="soul-urge">Soul Urge 12/3</button> (`21/3` straight—mirroring his active Harvest Cycle), elevates his public aura to <button type="button" class="term-link" data-term="master-numbers">Master 33/6 Personality</button>, and locks his <button type="button" class="term-link" data-term="chaldean-system">Chaldean compound</button> directly onto <strong>45/9 (“The Sceptre”)</strong>.',
+        p3: 'Transitioning out of 2026 (`PY 3`) into a crisp three-year <strong>4 → 5 → 6</strong> build–launch–harvest runway across <strong>2027–2029</strong> (ages 61–64), his active <strong>Harvest Cycle 21/3</strong>, <strong>Fourth Pinnacle 6</strong>, and <strong>Challenge 0</strong> converge with two years of <button type="button" class="term-link" data-term="essence-cycle">Essence 16/7</button> (`Mar 2027–Mar 2029`) to strip away ego clutter in 2027 (`PY 13/4`), ignite full Life-Path expansion in 2028 (`PY 14/5`), and crown sovereign stewardship in 2029 (`PY 15/6 · 33/6`).'
       },
       vi: {
-        kicker: "Kiến Trúc Sư Ánh Chớp · Sinh Chủ Nhật 11/06/1995 (Ất Hợi · Mộc)",
-        title: "Kiến Trúc Sư Ánh Chớp Dựng Nền Móng Đá Vững Chãi",
-        subtitle: "31 tuổi 203 ngày tại mốc 31/12/2026 · La bàn Pythagoras, Chaldean, Phillips & Lo Shu Kua 1",
-        p1: 'Sinh vào Chủ Nhật rạng rỡ ánh dương (11/06/1995 · <strong>Ất Hợi, hành Mộc</strong>), <strong>Nguyễn Thị Kiều An</strong> sở hữu nghịch lý cao áp đầy cuốn hút: tinh thần tự do, nhanh nhạy của <button type="button" class="term-link" data-term="life-path">Số Đường Đời 23/5</button> được tiếp điện bởi <button type="button" class="term-link" data-term="birthday">Ngày Sinh Bậc Thầy 11/2</button> và <button type="button" class="term-link" data-term="hidden-passion">Đam Mê Ẩn Giấu 5</button> (`33,3%` tên)—nhưng neo chặt bởi <button type="button" class="term-link" data-term="expression">Sứ Mệnh 13/4</button> và hai lần <strong>Thử Thách 4</strong> đòi hỏi nền móng bài bản không đi đường tắt, dù cả ngày sinh lẫn 15 chữ cái đều hoàn toàn khuyết số <strong>4</strong>.',
-        p2: 'Tên gọi hằng ngày <strong>An</strong> (<em>安</em>—chữ tượng hình người phụ nữ bình yên dưới mái nhà, hàm ý tĩnh tại và che chở) là đối trọng cực kỳ tinh tế: `AN` rung động ở số <strong>6</strong> trên cả hai hệ Pythagoras và Chaldean (<button type="button" class="term-link" data-term="cross-system-invariance">bất biến 100%</button>), bù trực tiếp <button type="button" class="term-link" data-term="karmic-lessons">Bài Học Nghiệp Quả 6</button>, làm mềm vẻ kín đáo <strong>16/7</strong> và hòa quyện cùng <strong>Nữ Kua 1 (Thủy)</strong> tương sinh nuôi dưỡng hành <strong>Mộc (1995)</strong>.',
-        p3: 'Tại mốc <strong>31/12/2026</strong>, bốn bánh răng thời gian cùng chuyển nhịp: khép lại <strong>Giai Đoạn Hình Thành 6</strong> (`1995–2026`) để bước vào 27 năm <strong>Giai Đoạn Kiến Tạo 11/2 (`2027–2053`)</strong>, mở tiếp <strong>Đỉnh Cao 8 thứ hai liên tiếp (`2027–2035`)</strong>, và chuyển từ <strong>Năm Cá Nhân 9</strong> sang <strong>Năm Cá Nhân 1 (2027)</strong> trong lòng <strong>Năm Thế Giới Bậc Thầy 11/2</strong>—được nâng đỡ êm ấm bởi 4 năm <button type="button" class="term-link" data-term="essence-cycle">Tinh Chất 15/6 (Tuổi 31–34)</button> và <strong>Trưởng Thành 36/9</strong>.'
+        kicker: "Nhà Xúc Tác Tự Chủ & Kiến Trúc Sư Sơn Nhạc · Sinh 17/03/1965 (Ất Tỵ · Mộc)",
+        title: "Kiến Tạo Để Tái Sinh Có Kỷ Luật, Không Phải Nghỉ Hưu Thụ Động",
+        subtitle: "61 tuổi tại mốc 31/12/2026 · La bàn Pythagoras, Chaldean, Lo Shu & Phong Thủy Nam Kua 8 Quẻ Cấn",
+        p1: 'Sinh ngày 17/03/1965 (<strong>Ất Tỵ · Âm Mộc</strong>), <strong>ROBERT DALE BECKER</strong> hội tụ trí tuệ linh hoạt, ưa đột phá của bộ đôi <button type="button" class="term-link" data-term="life-path">Đường Đời 14/5</button> và <button type="button" class="term-link" data-term="maturity">Trưởng Thành 14/5</button> (đang nở rộ toàn phần sau tuổi 61) cùng tầm vóc điều hành của <button type="button" class="term-link" data-term="birthday">Ngày Sinh 17/8</button> (“Ngôi Sao Hiền Triết”) và khí chất tĩnh tại, tích lũy giá trị bền bỉ của <strong>Nam Kua 8 (Quẻ Cấn · Núi · Hành Thổ)</strong>.',
+        p2: 'Tinh gọn chữ ký hằng ngày từ <strong>ROBERT DALE BECKER</strong> sang <strong>ROBERT D BECKER</strong> giữ nguyên trọn vẹn <button type="button" class="term-link" data-term="expression">Sứ Mệnh 45/9</button> nhân văn, gỡ bỏ lực cản <strong>DALE (13/4)</strong>, đánh thức <button type="button" class="term-link" data-term="soul-urge">Linh Hồn 12/3</button> sáng tạo (`21/3` cộng thẳng—khớp Giai đoạn Thu hoạch), nâng tầm diện mạo công chúng lên <button type="button" class="term-link" data-term="master-numbers">Nhân Cách Bậc Thầy 33/6</button>, và khóa thẳng <button type="button" class="term-link" data-term="chaldean-system">hợp số Chaldean</button> vào <strong>45/9 (“Quyền Trượng”)</strong>.',
+        p3: 'Rời năm 2026 (`Năm CN 3`) để bước vào đường băng 3 năm cực sắc nét <strong>4 → 5 → 6</strong> (kiến thiết – bứt phá – thu hoạch) giai đoạn <strong>2027–2029</strong> (tuổi 61–64), <strong>Giai Đoạn Thu Hoạch 21/3</strong>, <strong>Đỉnh Cao Thứ Tư 6</strong> và <strong>Thử Thách 0</strong> gặp hai năm <button type="button" class="term-link" data-term="essence-cycle">Tinh Chất 16/7</button> (`03/2027–03/2029`) giúp tinh lọc bản ngã trong năm 2027 (`Năm CN 13/4`), bùng nổ đúng tần số Đường Đời năm 2028 (`14/5`), và kết trái thịnh vượng năm 2029 (`15/6 · 33/6`).'
       }
     },
     overview: {
       resonanceConnector: {
-        ariaLabel: "AN Daily Name Resonances: Filling Karmic Lesson 6 and Activating Master 11/2",
+        ariaLabel: "ROBERT D BECKER Cross-System 45/9 Lock: Pythagorean Expression 45/9 matches Chaldean 45/9 The Sceptre",
         bannerTitle: {
-          en: "Dual Resonance of Daily Name AN:",
-          vi: "Cộng Hưởng Kép Của Tên Gọi AN:"
+          en: "Exact East–West 45/9 Convergence of ROBERT D BECKER:",
+          vi: "Hội Tụ Tuyệt Đối 45/9 Đông – Tây Của ROBERT D BECKER:"
         },
         bannerBody: {
-          en: "AN (A=1, N=5 → 6) directly fills the missing 6 in NGUYEN THI KIEU AN across both Pythagorean & Chaldean systems, while Life Path 5 + AN (6) activates Master 11/2—mirroring her Birthday 11/2 and 2027 Productive Cycle 11/2!",
-          vi: "Tên AN (A=1, N=5 → 6) bù đắp trực tiếp con số 6 bị khuyết trong NGUYEN THI KIEU AN ở cả hai hệ Đông–Tây, đồng thời Đường Đời 5 + AN (6) kích hoạt Bậc Thầy 11/2—đồng điệu hoàn toàn với Ngày Sinh 11/2 và Giai Đoạn 11/2 bắt đầu từ 2027!"
+          en: "Condensing DALE → D drops exactly 9 in both systems, locking Pythagorean Component Expression (33+4+8 = 45/9) and Chaldean Daily Compound (22+4+19 = 45/9 “The Sceptre”) onto the exact same compound while elevating Personality to Master 33/6!",
+          vi: "Rút gọn DALE → D bớt đúng 9 ở cả hai hệ, khóa chặt Sứ Mệnh Pythagoras (33+4+8 = 45/9) và Hợp số Chaldean Hằng Ngày (22+4+19 = 45/9 “Quyền Trượng”) vào cùng một con số đồng thời nâng Nhân Cách lên Bậc Thầy 33/6!"
         },
-        leftLabel: { en: "DAILY OVERLAY · AN", vi: "TÊN THƯỜNG GỌI · AN" },
-        leftValue: "Venus 6 · 100%",
-        centerBadge: "11",
-        rightLabel: { en: "BIRTHDAY & 2027 CYCLE", vi: "NGÀY SINH & CHU KỲ 2027" },
-        rightValue: "Master 11/2"
+        leftLabel: { en: "PYTHAGOREAN EXPR", vi: "SỨ MỆNH PYTHAGORAS" },
+        leftValue: "45/9 (63/9)",
+        centerBadge: "45/9",
+        rightLabel: { en: "CHALDEAN DAILY", vi: "CHALDEAN HẰNG NGÀY" },
+        rightValue: "45/9 Sceptre"
       }
     },
     signatureMatrix: [
       {
         id: "lifepath",
-        metricEn: "Life Path",
+        metricEn: "Life Path Number",
         metricVi: "Số Đường Đời",
-        natal: { label: "23/5 · 32/5 · 14/5", auditId: "life-path", tone: "indigo" },
+        natal: { label: "14/5 · 32/5 · 23/5", auditId: "life-path", tone: "indigo" },
         birth: null,
         daily: null,
-        synthesisEn: "Royal Star 23/5 catalyst (Master 11 kept); consensus Root 5 across all 4 methods",
-        synthesisVi: "Ngôi sao 23/5 lôi cuốn (giữ Bậc Thầy 11); cả 4 cách tính đều quy về gốc 5"
+        synthesisEn: "Karmic Debt 14/5 disciplined freedom; unanimous Root 5 across all 4 methods (23/5 full echo)",
+        synthesisVi: "Nợ Nghiệp 14/5 tự do trong kỷ luật; cả 4 cách tính đều quy về gốc 5 (23/5 cộng đầy đủ)"
       },
       {
         id: "birthday",
-        metricEn: "Birthday / Attitude",
+        metricEn: "Birthday / Sun Attitude",
         metricVi: "Ngày Sinh / Thái Độ",
-        natal: { label: "11/2 Master · Sun 17/8", auditId: "birthday-sun", tone: "indigo" },
+        natal: { label: "17/8 Magi · Sun 11/2", auditId: "birthday-sun", tone: "indigo" },
         birth: null,
         daily: null,
         resonance: true,
-        synthesisEn: "High-voltage intuitive radar (11/2) paired with executive Sun Attitude (17/8)",
-        synthesisVi: "Trực giác nhạy bén Bậc Thầy 11/2 song hành cùng khí chất bản lĩnh 17/8"
+        synthesisEn: "Executive Star of the Magi (17/8) & financial instinct paired with intuitive Sun 11/2",
+        synthesisVi: "Ngôi Sao Hiền Triết (17/8) giàu bản lĩnh tài chính song hành cùng Thái Độ trực giác 11/2"
       },
       {
         id: "expression",
         metricEn: "Expression (Destiny)",
         metricVi: "Số Sứ Mệnh",
         natal: null,
-        birth: { label: "76/13/4 (KD 13)", auditId: "expression-birth", tone: "terracotta" },
-        daily: { label: "6 (Venus · Pure)", auditId: "expression-daily", tone: "jade" },
+        birth: { label: "45/9 (Straight 72/9)", auditId: "expression-birth", tone: "gold" },
+        daily: { label: "45/9 (Straight 63/9)", auditId: "expression-daily", tone: "jade" },
         resonance: true,
-        synthesisEn: "Builder’s no-shortcuts mandate (13/4); daily AN supplies missing Karmic Lesson 6",
-        synthesisVi: "Sứ mệnh kiến tạo bền bỉ không đi đường tắt (13/4); tên AN bù khuyết số 6"
+        synthesisEn: "Preserved 45/9 humanitarian strategist; drops DALE 13/4 drag and locks with Chaldean 45/9",
+        synthesisVi: "Bảo toàn Sứ Mệnh 45/9 nhân văn thực tiễn; gỡ lực cản DALE 13/4 và trùng khớp Chaldean 45/9"
       },
       {
         id: "soulurge",
         metricEn: "Soul Urge (Vowels)",
         metricVi: "Số Linh Hồn",
         natal: null,
-        birth: { label: "24/6 (Y=V) · 26/8", auditId: "soul-birth", tone: "gold" },
-        daily: { label: "1 (A · Decisive)", auditId: "soul-daily", tone: "jade" },
-        synthesisEn: "Warm aesthetic sanctuary (24/6; Y=C yields 26/8); AN adds bold 1 initiative",
-        synthesisVi: "Nội tâm yêu cái đẹp và hòa hợp (24/6; Y=Phụ âm ra 26/8); AN thêm xung lực số 1"
+        birth: { label: "18/9 (Straight 27/9)", auditId: "soul-birth", tone: "gold" },
+        daily: { label: "12/3 (Straight 21/3)", auditId: "soul-daily", tone: "jade" },
+        resonance: true,
+        synthesisEn: "Major Shift (9 → 3): Breaks triple-9 heaviness; activates voice, joy & Harvest Cycle 21/3",
+        synthesisVi: "Chuyển Dịch Lớn (9 → 3): Phá thế ba số 9 nặng nề; kích hoạt tiếng nói, niềm vui & Thu hoạch 21/3"
       },
       {
         id: "personality",
         metricEn: "Personality (Consonants)",
         metricVi: "Số Nhân Cách",
         natal: null,
-        birth: { label: "16/7 (34/7) · 14/5", auditId: "personality-birth", tone: "terracotta" },
-        daily: { label: "5 (N · Magnetic)", auditId: "personality-daily", tone: "jade" },
-        synthesisEn: "Poised, observant 16/7 first impression softened into breezy, approachable 5 via AN",
-        synthesisVi: "Vẻ ngoài điềm tĩnh kín đáo 16/7 được tên AN làm mềm thành nét duyên số 5 cởi mở"
+        birth: { label: "36/9 (Straight 45/9)", auditId: "personality-birth", tone: "gold" },
+        daily: { label: "Master 33/6 (42/6)", auditId: "personality-daily", tone: "indigo" },
+        resonance: true,
+        synthesisEn: "Major Shift (9 → 33/6): Elevates elder-statesman aura to Master Teacher & trusted steward",
+        synthesisVi: "Chuyển Dịch Lớn (9 → 33/6): Nâng phong thái chính khách lên Bậc Thầy Cố Vấn đáng tin cậy"
       },
       {
         id: "maturity",
-        metricEn: "Maturity Number",
-        metricVi: "Số Trưởng Thành",
+        metricEn: "Maturity (Age 61+ Peak)",
+        metricVi: "Số Trưởng Thành (61+)",
         natal: null,
-        birth: { label: "36/9 (Surfacing)", auditId: "maturity-birth", tone: "gold" },
-        daily: { label: "11/2 Activation", auditId: "maturity-daily", tone: "indigo" },
-        resonance: true,
-        synthesisEn: "Freedom (5) + Craft (4) ripens into humanitarian 9; LP 5 + AN 6 echoes Master 11/2",
-        synthesisVi: "Tự do (5) + Kỷ luật (4) chín thành tầm nhìn số 9; 5 + AN (6) cộng hưởng Bậc Thầy 11/2"
+        birth: { label: "14/5 (LP 5 + Expr 9)", auditId: "maturity-birth", tone: "terracotta" },
+        daily: { label: "14/5 (Anti-Retirement)", auditId: "maturity-daily", tone: "terracotta" },
+        synthesisEn: "Active in full bloom past age 61: mirrors Life Path 14/5 for agile, structured reinvention",
+        synthesisVi: "Đang nở rộ toàn phần sau tuổi 61: lặp lại Đường Đời 14/5 cho hành trình tái sinh năng động"
       },
       {
         id: "balance",
         metricEn: "Balance / Rational Thought",
         metricVi: "Cân Bằng / Tư Duy Lý Trí",
         natal: null,
-        birth: { label: "Bal 10/1 · Habit 15/6", auditId: "balance-rt", tone: "gold" },
-        daily: { label: "RT 17/8 (AN) · 18/9", auditId: "balance-rt", tone: "jade" },
-        synthesisEn: "Independent crisis focus (10/1); strategic 17/8 reasoning (AN) & 18/9 (KIEU AN)",
-        synthesisVi: "Ứng biến tự chủ (10/1); tư duy chiến lược 17/8 (AN) & tầm nhìn rộng 18/9 (KIEU AN)"
+        birth: { label: "Bal 15/6 (R.D.B.)", auditId: "balance-rt", tone: "gold" },
+        daily: { label: "RT 5 (14/5 · 50/5)", auditId: "balance-rt", tone: "jade" },
+        synthesisEn: "Calm mediator under stress (15/6); lateral, fox-like strategic intellect (RT 5)",
+        synthesisVi: "Người hòa giải điềm tĩnh khi áp lực (15/6); tư duy chiến lược nhanh nhạy, sắc bén (TD 5)"
       },
       {
         id: "cycles",
-        metricEn: "2026–2027 Inflection",
-        metricVi: "Bước Ngoặt 2026–2027",
-        natal: { label: "Prod 11/2 · Pin 8 · Ch 4", auditId: "temporal-cycles", tone: "indigo" },
-        birth: { label: "Essence 15/6 (31–34)", auditId: "essence-cycle", tone: "gold" },
-        daily: { label: "2026 PY 9 → 2027 PY 1", auditId: "forecast-cycles", tone: "jade" },
-        synthesisEn: "Major multi-cycle pivot: PY 1 in Master UY 11/2 launching 27-yr 11/2 Productive era",
-        synthesisVi: "Bước ngoặt lớn: Năm CN 1 trong Năm TG 11/2, mở đầu 27 năm Giai đoạn Kiến tạo 11/2"
+        metricEn: "2026–2029 Pivot Runway",
+        metricVi: "Đường Băng 2026–2029",
+        natal: { label: "Harv 21/3 · Pin 6 · Ch 0", auditId: "temporal-cycles", tone: "indigo" },
+        birth: { label: "Ess 17/8 → 16/7 → 12/3", auditId: "essence-cycle", tone: "terracotta" },
+        daily: { label: "PY 3 → 13/4 → 14/5 → 15/6", auditId: "forecast-cycles", tone: "jade" },
+        synthesisEn: "Build-launch-harvest escalation: forge the Chariot in 2027 (PY 4), scale in 2028 (PY 5), harvest 2029 (PY 6)",
+        synthesisVi: "Nấc thang kiến thiết–bứt phá–thu hoạch: đóng khung 2027 (CN 4), tăng tốc 2028 (CN 5), gặt hái 2029 (CN 6)"
       },
       {
         id: "chaldean",
-        metricEn: "Chaldean & Feng Shui",
-        metricVi: "Chaldean & Kua 1",
-        natal: { label: "Kua 1 (Water · East)", auditId: "chaldean-audit", tone: "indigo" },
-        birth: { label: "55 → 10/1 (46/37)", auditId: "chaldean-audit", tone: "gold" },
-        daily: { label: "AN 6 (100% Match)", auditId: "chaldean-audit", tone: "jade" },
-        synthesisEn: "Birth 55→10/1 Wheel of Fortune; AN invariant Venus 6; KIEU AN 20/2; NGUYEN AN 31/4",
-        synthesisVi: "Tên khai sinh 55→10/1 Bánh Xe Vận Mệnh; AN bất biến số 6; NGUYEN AN 31/4 vs 11/2"
+        metricEn: "Chaldean & Kua 8",
+        metricVi: "Chaldean & Kua 8",
+        natal: { label: "Kua 8 Gen ☶ (West)", auditId: "chaldean-audit", tone: "gold" },
+        birth: { label: "54/9 (22+13+19)", auditId: "chaldean-audit", tone: "gold" },
+        daily: { label: "45/9 The Sceptre ★", auditId: "chaldean-audit", tone: "jade" },
+        resonance: true,
+        synthesisEn: "Classical upgrade to 45/9 “The Sceptre” + BECKER 19/1 Prince of Heaven + Gen Mountain stillness",
+        synthesisVi: "Nâng cấp lên 45/9 “Quyền Trượng” + họ BECKER 19/1 Hoàng Tử Thiên Đàng + tĩnh tại Quẻ Cấn"
       }
     ],
     bigSix: [
@@ -309,672 +323,582 @@
         tone: "indigo",
         interactiveType: "lifepath-toggle",
         displayHoriz: "32/5",
-        displayComp: "23/5",
-        displayVert: "2012/5",
+        displayComp: "14/5",
+        displayVert: "1985→23/5",
         en: {
-          kicker: "01 · Natal Axis · 1995-06-11",
-          title: "Life Path Number",
-          summary: 'Preserving her Master 11 day in <button type="button" class="term-link" data-term="horizontal-vs-component">component reduction</button> (`6 + 11 + 6`) yields <strong>23/5</strong>—the charismatic Royal Star of the Lion—while straight horizontal summation yields <strong>32/5</strong> and vertical addition gives <strong>2012/5</strong> (note: reducing day 11→2 before summing yields a <strong>14/5</strong> methodological artifact). All four methods converge on Root <strong>5</strong>.',
-          light: "Electrifying curiosity, verbal poise, rapid learning through direct experience, cultural agility, and doors opening through authentic charm and networking.",
-          shadow: "Restlessness, allergy to micromanagement, shiny-object scattering across too many exciting starts, or slipping into impatience when routines drag.",
-          integration: "Entering 2027 (PY 1), treat structure not as a cage but as the launchpad that protects your 5 freedom and multiplies your reach."
+          kicker: "01 · Natal Axis · 1965-03-17",
+          title: "Life Path Number (14/5 Catalyst)",
+          summary: 'Under <button type="button" class="term-link" data-term="horizontal-vs-component">component reduction</button> (`3 + 8 + 3`), Robert’s birth date resolves to <button type="button" class="term-link" data-term="karmic-debts">Karmic Debt 14/5</button>—freedom mastered through chosen structure—while horizontal addition yields <strong>32/5</strong>, full calendar addition echoes <strong>1985 → 23/5</strong> (“Royal Star of the Lion”), and semi-reduced gives <strong>41/5</strong>. Every pathway locks onto Root <strong>5</strong>.',
+          light: "Rapid lateral synthesis, persuasive diplomacy, adaptability, high vitality, and catalyzing bold reinventions where rigid peers stall.",
+          shadow: "Restless impatience with stagnant cages, scattered commitments, or moving on before a high-potential venture compounds fully.",
+          integration: "Entering age 61–64, honor the highest octave of 14/5: freedom powered by self-chosen structure (Bridge 4 & 2027 PY 13/4)."
         },
         vi: {
-          kicker: "01 · Trục Ngày Sinh · 11/06/1995",
-          title: "Số Đường Đời",
-          summary: 'Khi giữ nguyên Ngày Sinh Bậc Thầy 11 theo <button type="button" class="term-link" data-term="horizontal-vs-component">rút gọn từng phần</button> (`6 + 11 + 6`), Kiều An nhận số <strong>23/5</strong>—Ngôi sao Hoàng gia đầy duyên giao tiếp—còn cộng ngang ra <strong>32/5</strong> và cộng dọc ra <strong>2012/5</strong> (lưu ý: nếu rút gọn 11→2 trước khi cộng sẽ hiện biến thể <strong>14/5</strong>). Cả bốn cách đều hội tụ về Số Gốc <strong>5</strong>.',
-          light: "Trí tò mò sống động, giao tiếp cuốn hút, học cực nhanh qua trải nghiệm thực chiến, thích nghi xuất sắc và dễ mở cánh cửa cơ hội nhờ mạng lưới quan hệ.",
-          shadow: "Dễ chán việc lặp lại, dị ứng với sự kiểm soát vi mô, dễ ôm quá nhiều khởi đầu thú vị nhưng thiếu kiên nhẫn ở chặng hoàn thiện.",
-          integration: "Bước vào 2027 (Năm Cá Nhân 1), hãy xem kỷ luật là bệ phóng bảo vệ tự do số 5 chứ không phải chiếc lồng gò bó."
+          kicker: "01 · Trục Ngày Sinh · 17/03/1965",
+          title: "Số Đường Đời (14/5 Nhà Xúc Tác)",
+          summary: 'Theo <button type="button" class="term-link" data-term="horizontal-vs-component">rút gọn từng phần</button> (`3 + 8 + 3`), ngày sinh cho ra <button type="button" class="term-link" data-term="karmic-debts">Nợ Nghiệp 14/5</button>—tự do bền vững qua giới hạn tự chọn—trong khi cộng ngang ra <strong>32/5</strong>, cộng đầy đủ vang vọng <strong>1985 → 23/5</strong> (“Ngôi Sao Hoàng Gia”), và bán rút gọn ra <strong>41/5</strong>. Mọi nhánh đều quy về Số Gốc <strong>5</strong>.',
+          light: "Tổng hợp đa chiều cực nhanh, giao tiếp thuyết phục, thích nghi linh hoạt, sức sống cao và khả năng khởi xướng tái định vị sắc bén.",
+          shadow: "Bồn chồn trước khuôn khổ cứng nhắc, dễ phân tán cam kết hoặc rời cuộc chơi trước khi tài sản kịp cộng hưởng trọn vẹn.",
+          integration: "Bước vào chặng 61–64 tuổi, sống đúng quãng cao nhất của 14/5: tự do được nâng đỡ bởi cấu trúc do chính mình chọn (Cầu nối 4 & Năm 2027)."
         }
       },
       {
         id: "expression",
         auditId: "expression-birth",
         auditIdAlt: "expression-daily",
-        tone: "terracotta",
+        tone: "gold",
         interactiveType: "talent-slider",
-        birthVal: "76/13/4",
-        dailyVal: "6 (AN)",
+        birthVal: "45/9 (72/9)",
+        dailyVal: "45/9 (63/9)",
         sliderConfig: {
-          leftLabel: "13/4 · NGUYEN THI KIEU AN",
-          rightLabel: "6 · Daily Name AN",
-          ariaLabel: "Expression Spectrum 13/4 Craft to 6 Warmth",
+          leftLabel: "45/9 (72/9) · ROBERT DALE BECKER",
+          rightLabel: "45/9 (63/9) · ROBERT D BECKER",
+          ariaLabel: "Expression Preservation Spectrum Birth 72/9 to Daily 63/9",
           lowReadout: {
-            en: "Leaning 13/4 (Deep systems, craft & durable execution)",
-            vi: "Ưu tiên 13/4 (Hệ thống chắc chắn, thi công bền bỉ)"
+            en: "Birth 72/9 (Broad humanitarian strategist with DALE 13/4 grit)",
+            vi: "Khai sinh 72/9 (Chiến lược gia nhân văn kèm độ tôi luyện DALE 13/4)"
           },
           midReadout: {
-            en: "Balanced 13/4 ↔ 6 (Structured craft delivered with warm human grace)",
-            vi: "Giao hòa 13/4 ↔ 6 (Nền móng vững vàng kết hợp sự ấm áp tinh tế)"
+            en: "Unified 45/9 Core (Pragmatic, results-focused humanitarian leadership)",
+            vi: "Lõi 45/9 Đồng Nhất (Lãnh đạo nhân văn thực tiễn, định hướng kết quả)"
           },
           highReadout: {
-            en: "Leaning 6 (Relational trust, beauty & approachable magnetism)",
-            vi: "Ưu tiên số 6 (Gắn kết tin cậy, thẩm mỹ và sức hút gần gũi)"
+            en: "Daily 63/9 + Chaldean 45/9 Sceptre (Streamlined voice, zero 13/4 drag)",
+            vi: "Hằng ngày 63/9 + Chaldean 45/9 Quyền Trượng (Tiếng nói thanh thoát, hết cản 13/4)"
           }
         },
         en: {
-          kicker: "02 · Innate Toolkit · Full Name",
+          kicker: "02 · Innate Toolkit · Preserved 45/9",
           title: "Expression (Destiny) Number",
-          summary: 'Both component (`5+1+1+6`) and straight addition (`76`) lock onto <button type="button" class="term-link" data-term="karmic-debts">Karmic Debt 13/4</button>: a strict rule against shortcuts that turns methodical daily craft into extraordinary, durable outcomes. Daily name <strong>AN</strong> (`6`) injects her missing <strong>6</strong> vibration—softening 4’s grit with Venusian warmth.',
-          light: "Systems architecture, practical problem-solving, dependable follow-through (13/4), paired with aesthetic warmth, client trust, and hospitality (AN 6).",
-          shadow: "Whenever 13/4 tries to wing it or cut corners, progress stalls and forces a redo; meanwhile AN’s 6 makes her magnetic but adds no 4 structure on its own.",
-          integration: "Use AN’s 6 grace to open doors and build loyal teams, then rely on deliberate checklists and weekly sprints to fulfill 13/4 craftsmanship."
+          summary: 'Both birth (`33+4+8 = 45/9`, straight `72/9`) and daily (`33+4+8 = 45/9`, straight `63/9`) signatures preserve <button type="button" class="term-link" data-term="expression">Expression 45/9</button>—a “pragmatic, results-focused 9” uniting humanitarian breadth (`9`) with methodical craft (`4`) and agile curiosity (`5`). Dropping `DALE` sheds `13/4` intermediate drag and locks straight into Chaldean <strong>45/9 (“The Sceptre”)</strong>.',
+          light: "Systems-scale judgment, broad-view statesmanship, results-driven generosity, and elevating standards across teams and ventures.",
+          shadow: "Carrying heavy unspoken obligations for others or dispersing broad vision without anchoring one flagship vehicle at a time.",
+          integration: "Channel 45/9 into executive advisory, deal-bridging, and mentoring where seasoned judgment—not manual grind—is the product."
         },
         vi: {
-          kicker: "02 · Bộ Công Cụ Bẩm Sinh · Họ Tên Đầy Đủ",
-          title: "Số Sứ Mệnh",
-          summary: 'Cả cộng từng phần (`5+1+1+6`) lẫn cộng thẳng (`76`) đều chỉ đúng <button type="button" class="term-link" data-term="karmic-debts">Nợ Nghiệp 13/4</button>: quy luật nghiêm ngặt nói không với đường tắt, nhưng sẽ đền đáp bằng thành quả bền vững phi thường khi đi từng bước chắc chắn. Tên thường gọi <strong>AN</strong> (`6`) bơm trực tiếp năng lượng số <strong>6</strong> ấm áp đang thiếu trong tên khai sinh.',
-          light: "Tư duy hệ thống, năng lực biến ý tưởng thành sản phẩm thực tế bền vững (13/4), hòa quyện cùng gu thẩm mỹ tinh tế và sự tin cậy ấm áp (AN 6).",
-          shadow: "Mỗi khi 13/4 muốn làm nhanh hoặc đốt cháy giai đoạn, việc thường bị chững lại phải làm lại từ đầu; trong khi tên AN (6) tăng duyên nhưng không tự tạo kỷ luật số 4.",
-          integration: "Dùng sự ấm áp của AN (6) để kết nối khách hàng và cộng sự, còn lịch trình cố định và checklist ngắn là công cụ chinh phục 13/4."
+          kicker: "02 · Bộ Công Cụ Bẩm Sinh · Bảo Toàn 45/9",
+          title: "Số Sứ Mệnh (45/9)",
+          summary: 'Cả tên khai sinh (`33+4+8 = 45/9`, thẳng `72/9`) lẫn tên hằng ngày (`33+4+8 = 45/9`, thẳng `63/9`) đều giữ nguyên <button type="button" class="term-link" data-term="expression">Sứ Mệnh 45/9</button>—“số 9 thực tiễn trọng kết quả” kết hợp tầm nhìn nhân văn (`9`), kỷ luật (`4`) và trí tò mò (`5`). Bỏ `DALE` giúp gỡ lực cản `13/4` và khóa trùng khớp Chaldean <strong>45/9 (“Quyền Trượng”)</strong>.',
+          light: "Tư duy ở tầm hệ thống, cốt cách dẫn dắt bao dung, rộng lượng mà thực tế và nâng chuẩn mực chung cho tổ chức lẫn cộng sự.",
+          shadow: "Dễ âm thầm gánh vác kỳ vọng lớn cho người khác hoặc mở tầm nhìn quá rộng mà chưa neo gọn vào một cỗ xe chủ lực.",
+          integration: "Đưa 45/9 vào cố vấn cấp cao, kết nối thương vụ và truyền nghề—nơi bản lĩnh thẩm định chứ không phải lao động tay chân tạo ra giá trị."
         }
       },
       {
         id: "soul-urge",
         auditId: "soul-birth",
         auditIdAlt: "soul-daily",
-        tone: "gold",
+        tone: "jade",
         interactiveType: "vowel-highlight",
-        birthVal: "24/6 (42/6)",
-        dailyVal: "1 (AN)",
+        birthVal: "18/9 (27/9)",
+        dailyVal: "12/3 (21/3)",
         vowelStripLabel: {
-          en: "Birth Vowels (U·Y·E·I·I·E·U·A = 24/6 | Y=C: 26/8) → Daily Vowel (A = 1):",
-          vi: "Nguyên âm Khai sinh (U·Y·E·I·I·E·U·A = 24/6 | Y=PÂ: 26/8) → AN (A = 1):"
+          en: "Birth Vowels (O·E·A·E·E·E = 18/9) → Daily Vowels (O·E·E·E = 12/3 · 21/3):",
+          vi: "Nguyên âm Khai sinh (O·E·A·E·E·E = 18/9) → Hằng ngày (O·E·E·E = 12/3 · 21/3):"
         },
         en: {
-          kicker: "03 · Heart’s Desire · Vowels (Y = Vowel)",
+          kicker: "03 · Heart’s Desire · Major Shift 9 → 3",
           title: "Soul Urge Number",
-          summary: 'Under Vietnamese phonology (`Y` in `uyê`), her <button type="button" class="term-link" data-term="soul-urge">Soul Urge</button> is <strong>24/6</strong> (`42/6` raw)—a tender longing for sanctuary, loyalty, and beauty echoing <strong>An (安)</strong>. Under Decoz’s `Y=Consonant` toggle, it pivots to executive <strong>26/8</strong> (which Decoz flags as brilliant in business strategy yet prone to disorganized personal affairs—mirroring missing `4`). Daily vowel <strong>A (1)</strong> adds decisive spark.',
-          light: "Warmth, tasteful hospitality, loyal devotion (`24/6`), paired with courageous financial stewardship and strategic mastery (`26/8`).",
-          shadow: "Perfectionist expectations or guilt-driven over-giving (`24/6`), or emotional guardedness and neglecting domestic order (`26/8`).",
-          integration: "Synthesize both poles: pursue financial sovereignty (`8`) specifically to protect a peaceful, unhurried sanctuary (`6`)."
+          summary: 'Condensing `DALE` to `D` drops vowels `A(1)+E(5)=6`, shifting Robert’s <button type="button" class="term-link" data-term="soul-urge">Soul Urge</button> from weighty triple-9 idealism (<strong>18/9</strong> / `27/9`) to joyful, communicative <strong>12/3</strong> (straight <strong>21/3</strong>)—mirroring his active <strong>Harvest Period Cycle 21/3</strong> (`2024+`) digit for digit!',
+          light: "Moral integrity and universal meaning (`18/9`) now liberated into storytelling, teaching, wit, visibility, and joyful creative voice (`12/3`).",
+          shadow: "Under triple-9 birth heaviness, silently over-carrying burdens; under active `3`, scattering verbal sparkle across too many channels.",
+          integration: "Let fulfillment flow through sharing earned wisdom aloud—essays, talks, advisory dialogues—rather than carrying responsibility in silence."
         },
         vi: {
-          kicker: "03 · Khát Vọng Nội Tâm · Nguyên Âm (Y = Nguyên Âm)",
+          kicker: "03 · Khát Vọng Nội Tâm · Chuyển Dịch 9 → 3",
           title: "Số Linh Hồn",
-          summary: 'Theo ngữ âm tiếng Việt (`Y` trong vần `uyê`), <button type="button" class="term-link" data-term="soul-urge">Số Linh Hồn</button> là <strong>24/6</strong> (`42/6`)—khao khát tổ ấm an yên, thủy chung và thẩm mỹ đồng điệu chữ <strong>An (安)</strong>. Ở biến thể Decoz `Y=Phụ âm`, chỉ số chuyển sang <strong>26/8</strong> (Decoz lưu ý `26` rất mạnh chiến lược kinh doanh nhưng dễ xuề xòa việc cá nhân—phản chiếu đúng số `4` khuyết). Nguyên âm <strong>A (1)</strong> thêm nét quyết đoán.',
-          light: "Ấm áp, hiếu khách tinh tế, thủy chung (`24/6`) hòa quyện cùng bản lĩnh quản trị tài chính và tầm vóc độc lập (`26/8`).",
-          shadow: "Kỳ vọng cầu toàn hay ôm đồm vì cả nể (`24/6`), hoặc phòng thủ cảm xúc và để đời sống cá nhân thiếu ngăn nắp (`26/8`).",
-          integration: "Hợp nhất hai cực: xây dựng tự chủ tài chính (`8`) để bảo vệ một tổ ấm thư thái (`6`), không đánh đổi bình an lấy hào quang."
+          summary: 'Rút gọn `DALE` thành `D` bỏ hai nguyên âm `A(1)+E(5)=6`, chuyển <button type="button" class="term-link" data-term="soul-urge">Số Linh Hồn</button> từ cụm ba số 9 nặng gánh lý tưởng (<strong>18/9</strong> / `27/9`) sang <strong>12/3</strong> tươi sáng, giàu biểu đạt (cộng thẳng <strong>21/3</strong>)—trùng khớp tuyệt đối với <strong>Giai Đoạn Thu Hoạch 21/3</strong> (`từ 2024`)!',
+          light: "Chính trực và khát vọng cống hiến (`18/9`) nay được giải phóng thành nghệ thuật kể chuyện, truyền dạy, dí dỏm và tiếng nói truyền cảm hứng (`12/3`).",
+          shadow: "Ở nền khai sinh ba số 9 dễ ôm trách nhiệm trong im lặng; ở số `3` năng động cần tránh dàn trải ý tưởng sang quá nhiều kênh cùng lúc.",
+          integration: "Hãy để niềm vui sống đến từ việc cất tiếng chia sẻ trí tuệ tích lũy—viết, diễn thuyết, cố vấn—thay vì gánh nặng âm thầm."
         }
       },
       {
         id: "personality",
         auditId: "personality-birth",
         auditIdAlt: "personality-daily",
-        tone: "terracotta",
+        tone: "indigo",
         interactiveType: "resonance-link",
-        birthVal: "16/7 (34/7)",
-        dailyVal: "5 (AN)",
+        birthVal: "36/9 (45/9)",
+        dailyVal: "Master 33/6",
         resonanceStripText: {
-          en: "Outer Shift: Composed Birth Aura (16/7 | Y=C: 14/5) → Approachable Daily Charm AN (5)",
-          vi: "Chuyển Dịch Diện Mạo: Vẻ Điềm Tĩnh Kín Đáo (16/7 | Y=PÂ: 14/5) → Sức Hút Linh Hoạt AN (5)"
+          en: "Outer Upgrade: Cultivated Statesman (36/9) → Master Teacher & Steward Aura (33/6 · 42/6)",
+          vi: "Nâng Tầm Diện Mạo: Chính Khách Đĩnh Đạc (36/9) → Hào Quang Bậc Thầy Cố Vấn (33/6 · 42/6)"
         },
         en: {
-          kicker: "04 · Outer Persona · Consonants",
+          kicker: "04 · Outer Persona · Master 33/6 Upgrade",
           title: "Personality Number",
-          summary: 'Before people know her well, birth consonants project poised, private, analytical <strong>16/7</strong> (`34/7`, carrying Karmic Debt `16`—"The Tower" ego-renovation; or cosmopolitan <strong>14/5</strong> under `Y=Consonant`). Going daily by <strong>AN</strong> places consonant <strong>N (5)</strong> at the front threshold—projecting immediate warmth and conversational agility.',
-          light: "Dignified poise, refined aesthetic discernment, serene depth (`16/7`), effortlessly warmed by AN’s cosmopolitan sparkle (`5`).",
-          shadow: "Building an emotional moat behind cool analytical skepticism (`16/7`), or appearing restless and elusive when commitments narrow (`14/5`).",
-          integration: "Practice transparent warmth: voice one honest feeling or boundary early instead of withdrawing into silence or changing the subject."
+          summary: 'Dropping consonant `L(3)` shifts his outer interface from dignified, slightly self-contained <strong>36/9</strong> (`45/9`) directly to <button type="button" class="term-link" data-term="master-numbers">Master 33/6</button> (`ROBERT 22 + D 4 + BECKER 7 = 33`; single-digit `15/6`, straight `42/6`)—locking step with <strong>Balance 15/6</strong> and active <strong>Fourth Pinnacle 6</strong>.',
+          light: "Immediate room credibility, protective stewardship, warm mentor magnetism (`33/6`), and calm executive gravitas.",
+          shadow: "Growing so accommodating or protective of others’ crises (`6` + Hidden Passion `2`) that his own flagship priority slides to second place.",
+          integration: "Pair your unmistakable 33/6 trusted-counselor aura with protected morning solo blocks (`Lo Shu 11`) so warmth never erodes authorship."
         },
         vi: {
-          kicker: "04 · Diện Mạo Bên Ngoài · Phụ Âm",
+          kicker: "04 · Diện Mạo Bên Ngoài · Nâng Cấp Bậc Thầy 33/6",
           title: "Số Nhân Cách",
-          summary: "Trước khi thân thiết, phụ âm khai sinh tạo ấn tượng <strong>16/7</strong> điềm đạm, kín đáo, sâu sắc (mang Nợ Nghiệp `16`—sự làm mới bản ngã; hoặc <strong>14/5</strong> linh hoạt nếu `Y=Phụ âm`). Tên gọi hằng ngày <strong>AN</strong> đưa phụ âm <strong>N (5)</strong> ra mặt tiền—tạo ngay thiện cảm cởi mở, hoạt bát.",
-          light: "Phong thái chững chạc, gu thẩm mỹ tinh tế, chiều sâu quan sát (`16/7`), được làm mềm duyên dáng bởi nét hiện đại của số `5`.",
-          shadow: "Dựng hào chắn cảm xúc sau vẻ lạnh lùng phân tích (`16/7`), hoặc dễ tạo cảm giác khó nắm bắt khi cam kết siết chặt (`14/5`).",
-          integration: "Thực hành sự ấm áp minh bạch: nói sớm một cảm xúc hoặc ranh giới thật thay vì rút lui im lặng hay chuyển chủ đề."
+          summary: 'Bỏ phụ âm `L(3)` chuyển diện mạo từ vẻ điềm đạm có phần kín kẽ của <strong>36/9</strong> (`45/9`) thẳng lên <button type="button" class="term-link" data-term="master-numbers">Bậc Thầy 33/6</button> (`ROBERT 22 + D 4 + BECKER 7 = 33`; rút gọn `15/6`, thẳng `42/6`)—đồng bộ hoàn hảo với <strong>Số Cân Bằng 15/6</strong> và <strong>Đỉnh Cao 6</strong>.',
+          light: "Tạo uy tín tin cậy ngay lập tức, phong thái người dẫn đường ấm áp (`33/6`), bản lĩnh bảo trợ và sự đĩnh đạc tự nhiên.",
+          shadow: "Dễ trở nên quá chiều lòng hay lo liệu thay người khác (`6` + Đam mê ẩn `2`) khiến ưu tiên chiến lược của chính mình bị lùi lại.",
+          integration: "Kết hợp hào quang cố vấn 33/6 cùng 90 phút đầu ngày dành riêng cho dự án cốt lõi (`Lo Shu 11`) để sự ấm áp luôn đi cùng tự chủ."
         }
       },
       {
         id: "birthday",
         auditId: "birthday-sun",
-        tone: "indigo",
+        tone: "gold",
         interactiveType: "pair-pill",
-        birthVal: "11/2 Master",
-        dailyVal: "Sun 17/8",
+        birthVal: "17/8 Magi",
+        dailyVal: "Sun 11/2",
         en: {
-          kicker: "05 · Innate Sub-Talent · Born 11th (Sunday · Sun)",
-          title: "Master 11/2 Birthday & Sun 17/8",
-          summary: 'Born on the <strong>11th</strong> on a <strong>Sunday</strong>, she merges a <button type="button" class="term-link" data-term="master-numbers">Master 11/2</button> intuitive conduit with solar weekday warmth and visible confidence—backed by an executive <button type="button" class="term-link" data-term="sun-attitude">Sun Attitude 17/8</button> (`6+11`) that instinctively scans for leverage and practical control during disruption.',
-          light: "Catalytic inspiration, perceptive room-reading, diplomatic grace (`11/2`), plus solar presence, commercial acumen, and fierce resilience (`17/8`).",
-          shadow: "Nervous-system static, deep sensitivity to harsh critique, or blunt `17/8` impatience when events defy control.",
-          integration: "Pair every intuitive flash with one factual check—and pause five full seconds before delivering a pointed critique."
+          kicker: "05 · Innate Executive Sub-Talent · Born 17th",
+          title: "Birthday 17/8 (“Star of the Magi”) & Sun 11/2",
+          summary: 'Born on the <strong>17th</strong>, Robert carries <button type="button" class="term-link" data-term="birthday">Birthday 17/8</button>—fusing `1` initiative, `7` penetration, and `8` material mastery to counterbalance Karmic Lesson `8`—paired with <button type="button" class="term-link" data-term="sun-attitude">Sun Attitude 11/2</button> (`3+8 = 11`, root `2`), granting sharp intuitive reading of people and timing.',
+          light: "Sound financial instinct, executive judgment, enduring legacy ambition (`17/8`), softened by perceptive intuitive timing (`11/2`).",
+          shadow: "Drifting into “benevolent dictator” control when stakes rise, or becoming overly dramatic about money and external status.",
+          integration: "Practice Decoz’s 17/8 key—<em>success through detachment</em>: build boldly, delegate cleanly, and share credit and rewards generously."
         },
         vi: {
-          kicker: "05 · Thiên Phú Bẩm Sinh · Sinh Ngày 11 (Chủ Nhật · Thái Dương)",
-          title: "Ngày Sinh Bậc Thầy 11/2 & Thái Độ 17/8",
-          summary: 'Sinh ngày <strong>11</strong> vào <strong>Chủ Nhật</strong> giúp Kiều An kết hợp trực giác <button type="button" class="term-link" data-term="master-numbers">Bậc Thầy 11/2</button> cùng sự ấm áp, rạng rỡ muốn tỏa sáng bằng thực lực của ngày Thái Dương—đi kèm <button type="button" class="term-link" data-term="sun-attitude">Thái Độ 17/8</button> (`6+11`) nhanh chóng quét đòn bẩy và giải pháp thực tế khi gặp biến cố.',
-          light: "Nguồn cảm hứng dẫn lối, đọc vị tinh tế, ngoại giao duyên dáng (`11/2`) cùng hào quang tự tin, nhạy bén thương mại (`17/8`).",
-          shadow: "Nhiễu loạn thần kinh, dễ tổn thương sâu trước lời phê bình gắt, hoặc sự nóng ruột thẳng thắn của `17/8` khi mất kiểm soát.",
-          integration: "Kiểm chứng mỗi tia trực giác bằng một dữ kiện thực tế—và hít thở chậm 5 giây trước khi đưa ra lời góp ý sắc bén."
+          kicker: "05 · Thiên Phú Điều Hành Bẩm Sinh · Sinh Ngày 17",
+          title: "Ngày Sinh 17/8 (“Ngôi Sao Hiền Triết”) & Thái Độ 11/2",
+          summary: 'Sinh ngày <strong>17</strong>, Robert sở hữu <button type="button" class="term-link" data-term="birthday">Ngày Sinh 17/8</button>—hợp nhất tiên phong (`1`), chiều sâu (`7`) và năng lực tài chính (`8`) để cân bằng Bài học `8`—đi cùng <button type="button" class="term-link" data-term="sun-attitude">Số Thái Độ 11/2</button> (`3+8 = 11`, gốc `2`) giúp đọc vị con người và thời điểm sắc sảo.',
+          light: "Nhạy bén kinh doanh và tài chính, phán đoán độc lập, tầm nhìn để lại di sản (`17/8`), được làm mềm bởi trực giác tinh tế (`11/2`).",
+          shadow: "Dễ rơi vào tâm thế “nhà lãnh đạo độc đoán thiện chí” khi áp lực cao, hoặc quá căng thẳng trước địa vị và kết quả vật chất.",
+          integration: "Thực hành bí quyết 17/8 của Decoz—<em>thành công nhờ sự ung dung</em>: kiến tạo mạnh mẽ, ủy quyền gọn gàng và hào phóng chia sẻ thành quả."
         }
       },
       {
         id: "maturity",
         auditId: "maturity-birth",
         auditIdAlt: "maturity-daily",
-        tone: "gold",
+        tone: "terracotta",
         interactiveType: "activated-meter",
-        birthVal: "36/9",
-        dailyVal: "11/2 (AN)",
-        activationPct: 55,
+        birthVal: "14/5",
+        dailyVal: "Age 61+ Full Bloom",
+        activationPct: 92,
         activationStripLeft: {
-          en: "Age 31 · Emerging (30–35 Window)",
-          vi: "Tuổi 31 · Đang Khởi Mở (Ngưỡng 30–35)"
+          en: "Midlife Ignition (Ages 35–50)",
+          vi: "Khởi Kích Trung Niên (35–50)"
         },
         activationStripRight: {
-          en: "Peak 40s+ · 36/9 Vision",
-          vi: "Độ Chín 40+ · Tầm Nhìn 36/9"
+          en: "Age 61+ · Peak 14/5 Flywheel",
+          vi: "Tuổi 61+ · Đỉnh Cao 14/5"
         },
         en: {
-          kicker: "06 · Emerging Horizon · LP 5 + Expr 4 = 36/9",
-          title: "Maturity Number (Surfacing Now)",
-          summary: 'Summing Life Path (`23/5`) + Expression (`13/4`) yields <button type="button" class="term-link" data-term="maturity">Maturity 36/9</button> (`3` creative voice + `6` compassionate stewardship)—awakening right across ages 30–35 to widen personal freedom and craft into mentorship, artistry, and enduring legacy. Meanwhile, LP `5` + Daily `AN` (`6`) locks onto <strong>Master 11/2</strong>.',
-          light: "Clear-eyed compassion, global perspective, creative generosity, and effortless dignity uplifting circles beyond self-interest.",
-          shadow: "Disillusionment when institutions fall short of high ideals, or emotional exhaustion from over-giving without receiving.",
-          integration: "From 2027 onward, weave a deliberate mentorship, publishing, or community-impact layer into your core vocation."
+          kicker: "06 · Active Mature Flywheel · LP 5 + Expr 9 = 14/5",
+          title: "Maturity Number 14/5 (Anti-Retirement)",
+          summary: 'Summing Life Path (`5`) + Expression (`9`) duplicates his exact natal compound: <button type="button" class="term-link" data-term="maturity">Maturity 14/5</button>. Past age 61, this energy is in full bloom—wired for intellectual renewal, geographic or commercial agility, and active contribution rather than passive slowing down.',
+          light: "Contagious vitality, cultural relevance, fresh horizons, and fearless late-career reinvention backed by decades of earned wisdom.",
+          shadow: "Over-extending commitments or neglecting physical conditioning while chasing exciting new frontiers.",
+          integration: "Keep the body strong and flexible (`14/5` discipline) and focus every bold 2027–2029 pivot inside one disciplined structure."
         },
         vi: {
-          kicker: "06 · Chân Trời Trưởng Thành · ĐĐ 5 + SM 4 = 36/9",
-          title: "Số Trưởng Thành (Đang Khởi Mở)",
-          summary: 'Cộng Đường Đời (`23/5`) + Sứ Mệnh (`13/4`) tạo nên <button type="button" class="term-link" data-term="maturity">Số Trưởng Thành 36/9</button> (`3` tiếng nói sáng tạo + `6` sự chăm lo nhân hậu)—đang trỗi dậy ngay ngưỡng tuổi 30–35 để nâng tầm tự do và tay nghề thành cố vấn, nghệ thuật và di sản cộng đồng. Đồng thời ĐĐ `5` + `AN` (`6`) cộng hưởng <strong>Bậc Thầy 11/2</strong>.',
-          light: "Lòng nhân ái sáng suốt, tầm nhìn rộng mở, sự hào phóng sáng tạo và cốt cách vững vàng lan tỏa giá trị vượt khỏi cái tôi.",
-          shadow: "Dễ hụt hẫng khi thực tế chưa đạt lý tưởng cao đẹp, hoặc kiệt sức cảm xúc nếu cho đi quá nhiều mà quên đón nhận.",
-          integration: "Từ năm 2027, hãy đan cài thêm một lớp cố vấn, viết lách hoặc đóng góp cộng đồng ngay trong sự nghiệp cốt lõi."
+          kicker: "06 · Bánh Đà Trưởng Thành · ĐĐ 5 + SM 9 = 14/5",
+          title: "Số Trưởng Thành 14/5 (Không Nghỉ Hưu Thụ Động)",
+          summary: 'Cộng Đường Đời (`5`) + Sứ Mệnh (`9`) tái hiện đúng hợp số gốc: <button type="button" class="term-link" data-term="maturity">Trưởng Thành 14/5</button>. Sau tuổi 61, nguồn lực này đang nở rộ toàn phần—sinh ra cho sự đổi mới trí tuệ, mở rộng chân trời và đóng góp sôi nổi thay vì thu mình lại.',
+          light: "Năng lượng lan tỏa mạnh mẽ, tư duy luôn cập nhật, mở rộng địa bàn và bản lĩnh tái định vị sự nghiệp trên nền kinh nghiệm dày dặn.",
+          shadow: "Ôm đồm quá nhiều cam kết mới hoặc xem nhẹ việc rèn luyện thể lực khi mải mê chinh phục chân trời mới.",
+          integration: "Duy trì thể chất dẻo dai (`kỷ luật 14/5`) và dồn mọi cú xoay trục 2027–2029 vào một cấu trúc tập trung duy nhất."
         }
       }
     ],
     deepName: {
       subtitle: {
-        en: "Click any letter tile to inspect its Pythagorean, Chaldean, Plane & Mode signature—plus compare AN, KIEU AN, and NGUYEN AN.",
-        vi: "Nhấn vào từng ô chữ cái để xem giá trị Pythagoras, Chaldean, Mặt phẳng & Hành vi—đồng thời đối chiếu AN, KIEU AN và NGUYEN AN."
+        en: "Click any letter tile to inspect its Pythagorean, Chaldean, Plane & Mode signature—and audit every delta from ROBERT DALE BECKER (16) to ROBERT D BECKER (13).",
+        vi: "Nhấn từng ô chữ cái để xem giá trị Pythagoras, Chaldean, Mặt phẳng & Hành vi—và kiểm chứng mọi thay đổi từ ROBERT DALE BECKER (16) sang ROBERT D BECKER (13)."
       },
       divergentFilterLabel: {
-        en: "Chaldean Divergences (G·H·I·T·U·Y)",
-        vi: "Chữ Khác Chaldean (G·H·I·T·U·Y)"
+        en: "Chaldean Divergences (O·R·T · 5 Tiles)",
+        vi: "Chữ Khác Chaldean (O·R·T · 5 Ô)"
       },
       birthRowSummary: {
-        en: "15 letters (8V · 7C with Y=Vowel)",
-        vi: "15 chữ cái (8 NÂ · 7 PÂ với Y=Nguyên âm)"
+        en: "16 letters (6V · 10C · No Y)",
+        vi: "16 chữ cái (6 NÂ · 10 PÂ · Không có Y)"
       },
-      birthRowBadge: "Expr 76/13/4 · SU 24/6 · Pers 16/7",
+      birthRowBadge: "Expr 45/9 · SU 18/9 · Pers 36/9",
       dailyRowSummary: {
-        en: "2 letters (1V · 1C · 50/50 Symmetry)",
-        vi: "2 chữ cái (1 NÂ · 1 PÂ · Cân đối 50/50)"
+        en: "13 letters (4V · 9C · Drops A·L·E = 9)",
+        vi: "13 chữ cái (4 NÂ · 9 PÂ · Bỏ A·L·E = 9)"
       },
-      dailyRowBadge: "Expr 6 · SU 1 · Pers 5 · 100% Match",
+      dailyRowBadge: "Expr 45/9 · SU 12/3 · Pers 33/6 ★",
       inclusionMetaLine: {
-        en: "Hidden Passion 5 (5× = 33.3%!) · Karmic Lessons: 4 & 6 · Subconscious Self: 7",
-        vi: "Đam mê Ẩn giấu 5 (5× = 33,3%!) · Bài học Nghiệp quả: 4 & 6 · Tiềm thức: 7"
+        en: "Birth HP: 2 & 5 (4×) → Daily Sole HP: 2 (4×) · Daily Lessons: 1, 7, 8 · Subconscious Self: 7 → 6",
+        vi: "Đam mê Khai sinh: 2 & 5 (4×) → Hằng ngày: Duy nhất 2 (4×) · Bài học: 1, 7, 8 · Tiềm thức: 7 → 6"
       },
       inclusionLegendBirth: {
-        en: "NGUYEN THI KIEU AN (5× Peak!)",
-        vi: "NGUYEN THI KIEU AN (Đỉnh 5×!)"
+        en: "ROBERT DALE BECKER (Dual 2 & 5 · 16 Letters)",
+        vi: "ROBERT DALE BECKER (Kép 2 & 5 · 16 Chữ)"
       },
       inclusionLegendDaily: {
-        en: "AN (1 · 5 Crisp Overlay)",
-        vi: "AN (Lớp phủ 1 · 5 gọn sáng)"
+        en: "ROBERT D BECKER (Sole HP 2 · 13 Letters)",
+        vi: "ROBERT D BECKER (Duy nhất 2 · 13 Chữ)"
       },
       planesTakeaway: {
-        en: "Strong Mental (40.0%, 31/4) + Strong Intuitive (26.7%, 15/6 — more than double the 11.6% ToolFortune 1M-name benchmark!). Crucially, 93.3% of her name sits in Vacillating (53.3%, Master 38/11) + Creative (40.0%, 31/4) modes, while her lone Grounded letter G (7, 6.7%, Mental Grounded) reveals her native stabilizer: calm solitude, deliberate research, and written framing.",
-        vi: "Nổi trội Trí tuệ (40,0%, 31/4) + Trực giác (26,7%, 15/6 — cao hơn gấp đôi mức trung bình 11,6% của bộ dữ liệu 1 triệu tên ToolFortune!). Đặc biệt, 93,3% tên thuộc nhóm Dao động (53,3%, Bậc Thầy 38/11) + Sáng tạo (40,0%, 31/4), còn chữ Vững chãi duy nhất G (7, 6,7% · Trí tuệ) hé lộ điểm neo bẩm sinh: tĩnh lặng nghiên cứu và viết khung kế hoạch rõ ràng."
+        en: "Emotional Plane leads both signatures (43.8% → 53.8%, sum 39/3), followed by Physical Plane (31.3% → 30.8%, 24/6 → 19/1) and Intuitive Plane (12.5% → 15.4%, sum 5). Dropping A and L removes both Mental Plane letters (12.5% → 0.0%)—reinforcing why written Bridge-4 checklists and NE Fu Wei study rituals sharpen his naturally warm, heart-and-action-led Creative mode (56.3% → 53.8%)!",
+        vi: "Mặt phẳng Cảm xúc dẫn đầu ở cả hai tên (43,8% → 53,8%, tổng 39/3), kế đến là Thể chất (31,3% → 30,8%, 24/6 → 19/1) và Trực giác (12,5% → 15,4%, tổng 5). Bỏ A và L rút hết 2 chữ Trí tuệ (12,5% → 0,0%)—lý giải vì sao checklist Cầu nối 4 và góc nghiên cứu Đông Bắc (Phục Vị) cực kỳ quan trọng để neo vững chế độ Sáng tạo (56,3% → 53,8%) đầy nhiệt huyết!"
       },
       karmicLessonsHeading: {
-        en: "Karmic Lessons (4, 6) — Structural Compensation & Paradox Audit",
-        vi: "Bài Học Nghiệp Quả (4, 6) — Đối Chiếu Nghịch Lý & Bù Đắp"
+        en: "Karmic Lessons (7, 8 → Daily 1, 7, 8) — Compensation & Blind-Spot Audit",
+        vi: "Bài Học Nghiệp Quả (7, 8 → Hằng Ngày 1, 7, 8) — Bù Đắp & Điểm Mù"
       },
       baseline: { 1: 2, 2: 1, 3: 1, 4: 1, 5: 2, 6: 1, 7: 1, 8: 1, 9: 2 },
-      birthInclusion: { 1: 1, 2: 2, 3: 2, 4: 0, 5: 5, 6: 0, 7: 2, 8: 1, 9: 2 },
-      dailyInclusion: { 1: 1, 2: 0, 3: 0, 4: 0, 5: 1, 6: 0, 7: 0, 8: 0, 9: 0 },
-      birthHiddenPassion: [5],
-      dailyHiddenPassion: [1, 5],
-      birthElevated: [2, 3, 5, 7],
-      dailyElevated: [],
+      birthInclusion: { 1: 1, 2: 4, 3: 2, 4: 1, 5: 4, 6: 1, 7: 0, 8: 0, 9: 3 },
+      dailyInclusion: { 1: 0, 2: 4, 3: 1, 4: 1, 5: 3, 6: 1, 7: 0, 8: 0, 9: 3 },
+      birthHiddenPassion: [2, 5],
+      dailyHiddenPassion: [2],
+      birthElevated: [2, 3, 5, 9],
+      dailyElevated: [2, 5, 9],
       karmicLessons: [
         {
-          digit: 4,
+          digit: 7,
           en: {
-            title: "Lesson 4 · The Master-Builder Paradox",
-            desc: "Zero 4s in BOTH her birthdate (1995-06-11) and 15-letter birth name—making budgets, rigid admin, and repetition feel draining early on, until she learns that reliable systems are what actually protect her 5 freedom.",
-            comp: "Directly trained by Expression 13/4, Doubled Challenge 4 (Ages 0–40), Mental Plane Sum 31/4 & 2030 PY 13/4 (22/4)"
+            title: "Lesson 7 · Deep Quiet Research Over Surface Speed",
+            desc: "Absent across both names (0×) and absent from his Pythagorean core—challenging Robert to resist skimming surfaces in kinetic 5 motion and honor quiet, unhurried due diligence before committing.",
+            comp: "Directly supported by natal Lo Shu 7, Birth Subconscious Self 7, BECKER Consonants 16/7 & Ages 62–63 Essence 16/7"
           },
           vi: {
-            title: "Bài học 4 · Nghịch Lý Nhà Kiến Tạo",
-            desc: "Khuyết số 4 ở CẢ ngày sinh (11/06/1995) lẫn 15 chữ cái tên khai sinh—khiến quy trình lặp lại ban đầu dễ gây ngột ngạt, cho tới khi nhận ra hệ thống gọn gàng chính là thứ bảo vệ tự do số 5.",
-            comp: "Được rèn trực tiếp qua Sứ Mệnh 13/4, Thử Thách kép 4 (Tuổi 0–40), Tổng Trí tuệ 31/4 & Năm 2030 (13/4 · 22/4)"
+            title: "Bài học 7 · Chiều Sâu Tĩnh Lặng Thay Vì Lướt Nhanh",
+            desc: "Vắng mặt ở cả hai tên (0×) và không nằm trong lõi Pythagoras—thử thách Robert không để tốc độ số 5 khiến mình lướt qua bề mặt mà cần ưu tiên tĩnh tâm thẩm định sâu trước khi chốt.",
+            comp: "Được nâng đỡ bởi số 7 bẩm sinh trên Lo Shu, Tiềm thức khai sinh 7, Phụ âm BECKER 16/7 & Tinh Chất 16/7 (Tuổi 62–63)"
           }
         },
         {
-          digit: 6,
+          digit: 8,
           en: {
-            title: "Lesson 6 · Boundaries in Devotion",
-            desc: "Zero 6 letters in NGUYEN THI KIEU AN alongside a warm 24/6 Soul Urge—teaching clean boundaries between generous care and over-responsibility so love feels spacious rather than heavy.",
-            comp: "Directly supplied daily by AN (Expression 6), Birth Month 6, Birth Year 24/6, Habit Challenge 15/6 & Essence 15/6 (Ages 31–34)"
+            title: "Lesson 8 · Disciplined Material & Cash-Flow Stewardship",
+            desc: "Zero 8 letters in both names (0×) and empty in the base Lo Shu grid—rewarding clean monthly financial tracking, firm boundaries, and structured asset compounding.",
+            comp: "Decisively counterbalanced by Birthday 17/8 (Star of the Magi), Kua 8 Gen Mountain, BECKER total 26/8 & Productive Period 17/8"
           },
           vi: {
-            title: "Bài học 6 · Ranh Giới Trong Yêu Thương",
-            desc: "Khuyết chữ số 6 trong tên khai sinh nhưng lại mang Linh Hồn 24/6 ấm áp—dạy kỹ năng đặt ranh giới sáng rõ giữa quan tâm chân thành và ôm đồm quá sức.",
-            comp: "Được bù đắp trực tiếp mỗi ngày bởi tên AN (Sứ Mệnh 6), Tháng sinh 6, Năm sinh 24/6 & Tinh Chất 15/6 (Tuổi 31–34)"
+            title: "Bài học 8 · Quản Trị Tài Chính & Ranh Giới Vật Chất",
+            desc: "Không có chữ số 8 ở cả hai tên (0×) và trống ở lưới Lo Shu gốc—khuyến khích theo dõi dòng tiền định kỳ gọn gàng, đặt ranh giới rõ và tích lũy tài sản bền vững.",
+            comp: "Được bù đắp rất mạnh bởi Ngày Sinh 17/8 (Ngôi Sao Hiền Triết), Kua 8 Quẻ Cấn, họ BECKER 26/8 & Giai đoạn Kiến tạo 17/8"
+          }
+        },
+        {
+          digit: 1,
+          en: {
+            title: "Daily Lesson 1 · Protecting Solo Authorship (Drops A)",
+            desc: "Condensing DALE → D removes his sole A(1), adding 1 as an active daily lesson alongside strong 2 (HP) and 6 (Pers/Bal/Pin 4). Guard against over-accommodating others’ agendas before your own flagship priority.",
+            comp: "Effortlessly counterbalanced by natal Lo Shu double-11 (articulate independence), Birthday 17/8 & protected 90-minute morning solo blocks"
+          },
+          vi: {
+            title: "Bài học Hằng Ngày 1 · Bảo Vệ Quyền Chủ Đạo (Bỏ A)",
+            desc: "Rút gọn DALE → D bỏ chữ A(1) duy nhất, thêm bài học số 1 bên cạnh số 2 (Đam mê) và số 6 (Nhân cách/Đỉnh 4) rất mạnh. Tránh quá chiều theo lịch người khác mà chậm đẩy dự án mũi nhọn của mình.",
+            comp: "Cân bằng tự nhiên bằng cặp 11 trên Lo Shu (độc lập hoạt ngôn), Ngày Sinh 17/8 & khung 90 phút đầu ngày dành riêng cho việc cốt lõi"
           }
         }
       ],
       planes: [
-        { key: "mental", labelEn: "Mental Plane (Strong)", labelVi: "Mặt phẳng Trí tuệ (Mạnh)", birthPct: 40, birthSum: "31/4", birthCount: 6, dailyPct: 100, dailySum: "6", dailyCount: 2, color: "indigo" },
-        { key: "intuitive", labelEn: "Intuitive Plane (Strong)", labelVi: "Mặt phẳng Trực giác (Mạnh)", birthPct: 26.7, birthSum: "15/6", birthCount: 4, dailyPct: 0, dailySum: "0", dailyCount: 0, color: "gold" },
-        { key: "emotional", labelEn: "Emotional Plane (Avg)", labelVi: "Mặt phẳng Cảm xúc (TB)", birthPct: 20, birthSum: "20/2", birthCount: 3, dailyPct: 0, dailySum: "0", dailyCount: 0, color: "terracotta" },
-        { key: "physical", labelEn: "Physical Plane (Avg)", labelVi: "Mặt phẳng Thể chất (TB)", birthPct: 13.3, birthSum: "10/1", birthCount: 2, dailyPct: 0, dailySum: "0", dailyCount: 0, color: "jade" }
+        { key: "emotional", labelEn: "Emotional Plane (Lead)", labelVi: "Mặt phẳng Cảm xúc (Chủ đạo)", birthPct: 43.8, birthSum: "39/3", birthCount: 7, dailyPct: 53.8, dailySum: "39/3", dailyCount: 7, color: "terracotta" },
+        { key: "physical", labelEn: "Physical Plane (Strong)", labelVi: "Mặt phẳng Thể chất (Mạnh)", birthPct: 31.3, birthSum: "24/6", birthCount: 5, dailyPct: 30.8, dailySum: "19/1", dailyCount: 4, color: "jade" },
+        { key: "intuitive", labelEn: "Intuitive Plane (Poised)", labelVi: "Mặt phẳng Trực giác (Sắc)", birthPct: 12.5, birthSum: "5", birthCount: 2, dailyPct: 15.4, dailySum: "5", dailyCount: 2, color: "gold" },
+        { key: "mental", labelEn: "Mental Plane (12.5% → 0%)", labelVi: "Mặt phẳng Trí tuệ (12,5% → 0%)", birthPct: 12.5, birthSum: "4", birthCount: 2, dailyPct: 0, dailySum: "0", dailyCount: 0, color: "indigo" }
       ],
       modes: [
-        { key: "vacillating", labelEn: "Vacillating (Adaptable)", labelVi: "Dao động (Linh hoạt)", birthPct: 53.3, birthSum: "38/11", birthCount: 8, dailyPct: 50, dailySum: "5", dailyCount: 1, color: "indigo" },
-        { key: "creative", labelEn: "Creative (Initiating)", labelVi: "Sáng tạo (Khởi xướng)", birthPct: 40, birthSum: "31/4", birthCount: 6, dailyPct: 50, dailySum: "1", dailyCount: 1, color: "jade" },
-        { key: "grounded", labelEn: "Grounded (Steady)", labelVi: "Vững chãi (Kiên định)", birthPct: 6.7, birthSum: "7", birthCount: 1, dailyPct: 0, dailySum: "0", dailyCount: 0, color: "terracotta" }
+        { key: "creative", labelEn: "Creative (Initiating)", labelVi: "Sáng tạo (Khởi xướng)", birthPct: 56.3, birthSum: "50/5", birthCount: 9, dailyPct: 53.8, dailySum: "44/8", dailyCount: 7, color: "jade" },
+        { key: "vacillating", labelEn: "Vacillating (Adaptable)", labelVi: "Dao động (Linh hoạt)", birthPct: 25.0, birthSum: "9", birthCount: 4, dailyPct: 23.1, dailySum: "6", dailyCount: 3, color: "indigo" },
+        { key: "grounded", labelEn: "Grounded (Steady)", labelVi: "Vững chãi (Kiên định)", birthPct: 18.8, birthSum: "13/4", birthCount: 3, dailyPct: 23.1, dailySum: "13/4", dailyCount: 3, color: "terracotta" }
       ],
       culturalLenses: {
         cultural: {
-          labelEn: "Functional Vietnamese: AN (Primary) / KIEU AN",
-          labelVi: "Tên Gọi Việt: AN (Chính) / KIEU AN",
-          btnEn: "Vietnamese: AN / KIEU AN",
-          btnVi: "Tên Việt: AN / KIEU AN",
+          labelEn: "First Name Core: ROBERT (Master 11V · 22C · 33 All)",
+          labelVi: "Lõi Tên Chính: ROBERT (Bậc Thầy 11 NÂ · 22 PÂ · 33 Tổng)",
+          btnEn: "First Name: ROBERT",
+          btnVi: "Tên Chính: ROBERT",
           targetName: "birth",
-          specialPositions: [10, 11, 14, 15],
-          cornerstone: "A (1) / K (2)",
-          firstVowel: "A (1) / I (9)",
-          capstone: "N (5)",
-          en: "Respecting Vietnamese Surname–Middle–Given order, given name <strong>AN</strong> opens with bold, independent Cornerstone & First Vowel <strong>A (1)</strong> (Growth <strong>6</strong>, Rational Thought <strong>17/8</strong>), while compound <strong>KIEU AN</strong> opens with intuitive Master-flavored <strong>K (2)</strong> and humanitarian First Vowel <strong>I (9)</strong> (Growth <strong>25/7</strong>, RT <strong>18/9</strong>). Both close on adaptable Capstone <strong>N (5)</strong>—finishing projects cleanly when variety and clear deadlines stay visible.",
-          vi: "Theo đúng cấu trúc Họ–Đệm–Tên Việt Nam, tên chính <strong>AN</strong> mở đầu bằng chữ đầu & nguyên âm đầu <strong>A (1)</strong> độc lập, chủ động (Tăng trưởng <strong>6</strong>, Tư duy Lý trí <strong>17/8</strong>); còn tên ghép <strong>KIEU AN</strong> mở bằng <strong>K (2)</strong> giàu trực giác và nguyên âm đầu <strong>I (9)</strong> nhân văn (Tăng trưởng <strong>25/7</strong>, Tư duy <strong>18/9</strong>). Cả hai đều khép lại bằng chữ cuối <strong>N (5)</strong> linh hoạt—hoàn tất xuất sắc nhất khi có mốc hạn rõ ràng."
+          specialPositions: [1, 2, 6],
+          cornerstone: "R (9)",
+          firstVowel: "O (6)",
+          capstone: "T (2)",
+          en: "Few given names match the symmetry of <strong>ROBERT</strong>: vowels `O(6)+E(5)` = <strong>Master 11</strong>, consonants `R(9)+B(2)+R(9)+T(2)` = <strong>Master 22</strong>, and total = <strong>Master 33</strong> (`11+22`). <strong>Cornerstone R (9)</strong> launches with intense drive and generosity; <strong>First Vowel O (6)</strong> anchors principled moral boundaries; and <strong>Capstone T (2)</strong> moves briskly—calling for conscious pauses to close loose ends cleanly.",
+          vi: "Rất hiếm tên chính nào cân đối hình học như <strong>ROBERT</strong>: nguyên âm `O(6)+E(5)` = <strong>Bậc Thầy 11</strong>, phụ âm `R(9)+B(2)+R(9)+T(2)` = <strong>Bậc Thầy 22</strong>, tổng = <strong>Bậc Thầy 33</strong> (`11+22`). <strong>Chữ đầu R (9)</strong> khởi sự mạnh mẽ, hào phóng; <strong>Nguyên âm đầu O (6)</strong> giữ cốt cách đạo đức vững vàng; <strong>Chữ cuối T (2)</strong> hành động nhanh—chỉ cần chủ động dừng nhẹ để khóa gọn đầu việc."
         },
         literal: {
-          labelEn: "Western Literal Parser Caveat: NGUYEN…AN",
-          labelVi: "Lưu Ý Máy Tính Phương Tây: NGUYEN…AN",
-          btnEn: "Literal: NGUYEN…AN",
-          btnVi: "Văn bản: NGUYEN…AN",
+          labelEn: "Full Birth Blueprint: ROBERT DALE BECKER (16 Letters)",
+          labelVi: "Họ Tên Khai Sinh: ROBERT DALE BECKER (16 Chữ)",
+          btnEn: "Birth: DALE (13/4)",
+          btnVi: "Khai sinh: DALE (13/4)",
           targetName: "birth",
-          specialPositions: [1, 3, 15],
-          cornerstone: "N (5)",
-          firstVowel: "U (3)",
-          capstone: "N (5)",
-          en: "Naive Western calculators misread surname <strong>NGUYEN</strong> as the first name—yielding Cornerstone <strong>N (5)</strong>, First Vowel <strong>U (3)</strong>, Growth <strong>32/5</strong>, and Rational Thought <strong>16/7</strong>. While useful as an ancestral lineage undertone (the resourceful, expressive Nguyen heritage), personal behavioral analysis belongs strictly to <strong>AN</strong> and <strong>KIEU AN</strong>.",
-          vi: "Các công cụ phương Tây thường đọc nhầm họ <strong>NGUYEN</strong> thành tên chính—cho ra Chữ đầu <strong>N (5)</strong>, Nguyên âm đầu <strong>U (3)</strong>, Tăng trưởng <strong>32/5</strong> và Tư duy <strong>16/7</strong>. Đây chỉ nên xem là âm hưởng dòng tộc; phân tích cá nhân chuẩn xác cần bám sát tên gọi <strong>AN</strong> và <strong>KIEU AN</strong>."
+          specialPositions: [1, 2, 7, 8, 9, 10, 16],
+          cornerstone: "R (9)",
+          firstVowel: "O (6)",
+          capstone: "T (2) / R (9)",
+          en: "Full birth name <strong>ROBERT DALE BECKER</strong> creates a heavyweight triple-9 core (`Expr 45/9 · SU 18/9 · Pers 36/9`) with middle name <strong>DALE</strong> carrying <strong>13/4</strong> friction and surname <strong>BECKER</strong> (`26/8`, Consonants `16/7`) closing on relentless <strong>R (9)</strong>—meaning once his public surname is attached to a commitment, formidable work ethic carries it across the finish line.",
+          vi: "Họ tên khai sinh <strong>ROBERT DALE BECKER</strong> tạo lõi ba số 9 nặng ký (`SM 45/9 · LH 18/9 · NC 36/9`), tên đệm <strong>DALE</strong> mang ma sát <strong>13/4</strong>, còn họ <strong>BECKER</strong> (`26/8`, Phụ âm `16/7`) khép lại bằng chữ <strong>R (9)</strong> bền bỉ—nghĩa là hễ đã gắn danh dự họ BECKER vào một cam kết, nội lực kiên cường sẽ đưa nó về đích."
         },
         daily: {
-          labelEn: "Daily Signature: AN (vs. KIEU AN & NGUYEN AN)",
-          labelVi: "Chữ Ký Hằng Ngày: AN (đối chiếu KIEU AN & NGUYEN AN)",
-          btnEn: "Daily Overlay: AN",
-          btnVi: "Thường gọi: AN",
+          labelEn: "Daily Operating Signature: ROBERT D BECKER (13 Letters)",
+          labelVi: "Chữ Ký Hằng Ngày: ROBERT D BECKER (13 Chữ)",
+          btnEn: "Daily: D (4) · 33/6",
+          btnVi: "Hằng ngày: D (4) · 33/6",
           targetName: "daily",
-          specialPositions: [1, 2],
-          cornerstone: "A (1)",
-          firstVowel: "A (1)",
-          capstone: "N (5)",
-          en: "In <strong>AN</strong> (`A1 + N5 = 6`), every single letter does double duty: <strong>A</strong> is both Cornerstone and First Vowel (decisive creative spark), <strong>N</strong> is Capstone (breezy finish), and their sum <strong>6</strong> fills Karmic Lesson 6! For deeper authority, <strong>KIEU AN</strong> vibrates at contemplative <strong>25/7</strong> (SU 9, Pers 7), while professional short name <strong>NGUYEN AN</strong> unlocks Pythagorean <strong>Master 11/2</strong> (`38/11`)—contrasted with Chaldean <strong>31/4</strong>.",
-          vi: "Trong tên <strong>AN</strong> (`A1 + N5 = 6`), hai chữ cái vận hành vô cùng tinh gọn: <strong>A</strong> vừa là chữ đầu vừa là nguyên âm đầu (khởi xướng quyết đoán), <strong>N</strong> là chữ cuối (uyển chuyển), và tổng <strong>6</strong> lấp đầy Bài học Nghiệp quả 6! Khi cần chiều sâu học thuật, <strong>KIEU AN</strong> mang rung động <strong>25/7</strong> (LH 9, NC 7); còn chữ ký <strong>NGUYEN AN</strong> mở khóa <strong>Bậc Thầy 11/2</strong> (`38/11`) ở Pythagoras—đối lập thú vị với <strong>31/4</strong> ở Chaldean."
+          specialPositions: [1, 2, 6, 7, 13],
+          cornerstone: "R (9)",
+          firstVowel: "O (6)",
+          capstone: "T (2) / R (9)",
+          en: "Condensing <strong>DALE → D (4)</strong> drops `A(1)+L(3)+E(5) = 9`, preserving <strong>45/9</strong> Expression while unlocking the classical <strong>3–6–9 harmonic triad</strong> (`Soul Urge 12/3 · Master 33/6 Personality · Expression 45/9`) and locking Chaldean <strong>45/9 (“The Sceptre”)</strong>. Keep spelling uniform (`Robert D. Becker` / `ROBERT D BECKER`) across all professional assets.",
+          vi: "Tinh gọn <strong>DALE → D (4)</strong> bớt đúng `A(1)+L(3)+E(5) = 9`, bảo toàn Sứ Mệnh <strong>45/9</strong> đồng thời mở khóa <strong>tam giác hài hòa 3–6–9</strong> (`Linh Hồn 12/3 · Nhân Cách 33/6 · Sứ Mệnh 45/9`) và chốt Chaldean <strong>45/9 (“Quyền Trượng”)</strong>. Hãy dùng nhất quán trên mọi hồ sơ, chữ ký email và danh thiếp."
         }
       },
-      etymologyHeading: {
-        en: "Sino-Vietnamese (Hán-Việt) Cultural Etymology · Nguyễn Thị Kiều An",
-        vi: "Ngữ Nghĩa Hán-Việt & Văn Hóa Tên Gọi · Nguyễn Thị Kiều An"
-      },
-      etymologySubtitle: {
-        en: "“Graceful, refined woman of the Nguyễn lineage who dwells in and radiates peace” — 15 letters summing to 76 → 13/4.",
-        vi: "“Người con gái thanh tao, yêu kiều của dòng họ Nguyễn, sống trong bình an và lan tỏa sự tĩnh tại” — 15 chữ cái tổng 76 → 13/4."
-      },
-      etymology: [
-        {
-          word: "NGUYEN",
-          hanViet: "Nguyễn (阮)",
-          letters: "N5 G7 U3 Y7 E5 N5",
-          rawRoot: "32 → 5",
-          en: "Vietnam’s largest surname (~31.5%–40% of the population); historically linked to dynastic houses and folklorically tied to nguyên / nguồn (origin, source).",
-          vi: "Dòng họ lớn nhất Việt Nam (~31,5%–40% dân số); gắn với lịch sử triều đại và âm hưởng dân gian về nguyên / nguồn (cội nguồn, khởi nguyên)."
-        },
-        {
-          word: "THI",
-          hanViet: "Thị (氏)",
-          letters: "T2 H8 I9",
-          rawRoot: "19 → 10/1",
-          en: "Archaic Sino-Vietnamese lineage marker (“clan, woman of the hereditary house”) bridging family ancestry and personal given name.",
-          vi: "Chữ đệm dòng tộc cổ điển (“thị tộc, người nữ thuộc gia tộc”) nối liền cội nguồn gia đình với bản sắc tên gọi cá nhân."
-        },
-        {
-          word: "KIEU",
-          hanViet: "Kiều (嬌 / 翹)",
-          letters: "K2 I9 E5 U3",
-          rawRoot: "19 → 10/1",
-          en: "Graceful, delicate, refined beauty (thanh tao, yêu kiều), cherished feminine elegance, poise, and quiet eminence.",
-          vi: "Vẻ đẹp thanh tao, yêu kiều, dịu dàng mà nổi bật khí chất quý phái và sự tinh tế."
-        },
-        {
-          word: "AN",
-          hanViet: "An (安)",
-          letters: "A1 N5",
-          rawRoot: "6 → 6",
-          en: "Ideograph of a woman (女) sheltered beneath a roof (宀): peace, stillness (tĩnh 靜), safety, and domestic sanctuary—mirroring Soul Urge 24/6 & Venus 6.",
-          vi: "Chữ tượng hình người phụ nữ (女) bình yên dưới mái nhà (宀): an lành, tĩnh tại (靜), che chở và tổ ấm—đồng điệu tuyệt đối với Linh Hồn 24/6 & Sao Kim 6."
-        }
-      ],
-      variantsHeading: {
-        en: "Five-Signature Identity Comparator (Legal · Daily · Brand · International · Personal Core)",
-        vi: "Bảng Đối Chiếu 5 Tầng Chữ Ký (Pháp Lý · Hằng Ngày · Thương Hiệu · Quốc Tế · Lõi Cá Nhân)"
-      },
-      variantsSubtitle: {
-        en: "Compare how each spoken or written signature shifts Pythagorean Expression/Soul/Personality and Chaldean Destiny.",
-        vi: "So sánh cách từng tầng tên gọi dịch chuyển tần số Sứ Mệnh / Linh Hồn / Nhân Cách (Pythagoras) và Chaldean."
-      },
-      variantsWarning: {
-        en: "Strategic Guardrail for NGUYEN AN: Use on international stages and keynotes for its Pythagorean Master 11/2 magnetism, but never solo on commercial contracts or pricing without NGUYEN THI KIEU AN legal backing—preventing Chaldean 31/4 (The Recluse) from pulling you into isolation or underpricing.",
-        vi: "Lưu ý chiến lược cho NGUYEN AN: Rất rạng rỡ trên sân khấu quốc tế và diễn thuyết nhờ Bậc Thầy 11/2 (Pythagoras), nhưng không nên dùng đơn lẻ cho hợp đồng thương mại hay định giá mà thiếu nền pháp lý NGUYEN THI KIEU AN—tránh năng lượng ẩn sĩ 31/4 (Chaldean) kéo vào sự cô độc hoặc định giá thấp."
-      },
-      nameVariants: [
-        {
-          signature: "NGUYEN THI KIEU AN",
-          roleEn: "Legal Birth Blueprint (15 letters)",
-          roleVi: "Họ Tên Khai Sinh Pháp Lý (15 chữ)",
-          pythExpr: "13/4 (76 · KD 13)",
-          pythSu: "24/6 (Y=V) · 26/8",
-          pythPers: "16/7 (Y=V) · 14/5",
-          chaldean: "55 → 10/1 · 46/37",
-          effectEn: "Permanent foundation, no-shortcuts craft (13/4) & auspicious partnership backing (37) for deeds and equity contracts.",
-          effectVi: "Nền móng vĩnh cửu, kỷ luật không đi đường tắt (13/4) & cát vận hợp tác (37) cho giấy tờ, tài sản và hợp đồng."
-        },
-        {
-          signature: "AN",
-          roleEn: "Daily Spoken Name (2 letters)",
-          roleVi: "Tên Gọi Hằng Ngày (2 chữ)",
-          pythExpr: "6 (Pure)",
-          pythSu: "1 (A)",
-          pythPers: "5 (N)",
-          chaldean: "6 (Venus · 100%)",
-          effectEn: "Primary balm: heals Karmic Lesson 6; wraps bold agency (1) and agile charm (5) in warm magnetic grace.",
-          effectVi: "Liều thuốc cân bằng: lấp đầy Bài học 6; bọc xung lực tự chủ (1) và nét duyên linh hoạt (5) trong sự ấm áp.",
-          highlight: true
-        },
-        {
-          signature: "KIEU AN",
-          roleEn: "Compound Given / Brand (6 letters)",
-          roleVi: "Tên Ghép / Thương Hiệu (6 chữ)",
-          pythExpr: "7 (25/7)",
-          pythSu: "9 (18/9)",
-          pythPers: "7",
-          chaldean: "20/2 (Awakening)",
-          effectEn: "Contemplative depth: double-7 specialist prestige + humanitarian 9 heart; ideal for editorial, design & advisory.",
-          effectVi: "Chiều sâu chuyên gia: song thất (7–7) tinh tường + trái tim nhân văn (9); lý tưởng cho viết lách, thiết kế, cố vấn."
-        },
-        {
-          signature: "NGUYEN AN",
-          roleEn: "Short International Signature (8 letters)",
-          roleVi: "Chữ Ký Ngắn Quốc Tế (8 chữ)",
-          pythExpr: "11/2 (38/11 ★)",
-          pythSu: "7 (16/7) · 9",
-          pythPers: "13/4 (22/4) · 11/2",
-          chaldean: "31/4 (The Recluse)",
-          effectEn: "High-contrast trade-off: unleashes Master 11/2 charisma on stage, yet carries solitary, cautious Chaldean 31/4.",
-          effectVi: "Tương phản mạnh: bùng sáng sức hút Bậc Thầy 11/2 trên sân khấu, nhưng mang năng lượng ẩn sĩ 31/4 ở Chaldean."
-        },
-        {
-          signature: "THI KIEU AN",
-          roleEn: "Middle + Given Core (9 letters)",
-          roleVi: "Đệm + Tên Lõi Cá Nhân (9 chữ)",
-          pythExpr: "8 (44/8)",
-          pythSu: "18/9 (27/9)",
-          pythPers: "8 (17/8)",
-          chaldean: "30/3 (Mental Clarity)",
-          effectEn: "Executive personal core: double-8 authority backed by 44 structure & 9 idealism; watch 30/3 detachment from commerce.",
-          effectVi: "Lõi điều hành mạnh mẽ: song bát (8–8) thực thi kết hợp nền 44 & lý tưởng 9; tránh để 30/3 quá tách rời thương mại."
-        }
-      ],
       subCards: [
         {
           id: "bridges",
           auditId: "bridges-audit",
           en: {
             kicker: "Inner Harmonizers · Decoz Bridges",
-            title: "Bridge Numbers: LP–Expr (1) · SU–Pers (1 | 3) · LP–Bday (3)",
-            body: '<button type="button" class="term-link" data-term="bridges">LP–Expression Bridge 1</button> (`|5−4|`) is crystal clear: claim full self-ownership over your goals so `4` routines serve <em>your</em> `5` autonomy. <strong>SU–Personality Bridge 1</strong> (`|6−7|` Y=V; or <strong>3</strong> Y=C `|8−5|`) invites speaking warmth plainly instead of waiting behind `16/7` reserve. <strong>LP–Birthday Bridge 3</strong> (`|5−2|`) channels `11/2` insights into weekly publishing, speaking, and humor.'
+            title: "Bridges: LP–Expr (4) · SU–Pers (0 → Daily 3)",
+            body: '<button type="button" class="term-link" data-term="bridges">LP–Expression Bridge 4</button> (`|9−5|`) is the master key across both names: written systems, fixed routines, and methodical follow-through turn `5` agility into lasting `9` legacy. Meanwhile, shifting to `ROBERT D BECKER` opens <strong>SU–Personality Bridge 3</strong> (`|6−3|`, up from `0`)—making storytelling, teaching, and visible voice the exact bridge uniting his `3` heart and `33/6` mentor aura.'
           },
           vi: {
             kicker: "Nhịp Cầu Dung Hòa · Chỉ Số Cầu Nối",
-            title: "Số Cầu Nối: ĐĐ–SM (1) · LH–NC (1 | 3) · ĐĐ–NS (3)",
-            body: '<button type="button" class="term-link" data-term="bridges">Cầu Nối Đường Đời–Sứ Mệnh 1</button> (`|5−4|`) rất rõ ràng: hãy làm chủ hoàn toàn mục tiêu để nề nếp `4` phục vụ chính tự do `5` của bạn. <strong>Cầu Nối Linh Hồn–Nhân Cách 1</strong> (`|6−7|` Y=NÂ; hoặc <strong>3</strong> Y=PÂ) khuyên chủ động bày tỏ thiện cảm thay vì ẩn sau lớp vỏ `16/7`. <strong>Cầu Nối ĐĐ–NS 3</strong> (`|5−2|`) biến trực giác `11/2` thành bài viết, lời nói và sáng tạo.'
+            title: "Cầu Nối: ĐĐ–SM (4) · LH–NC (0 → Hằng Ngày 3)",
+            body: '<button type="button" class="term-link" data-term="bridges">Cầu Nối Đường Đời–Sứ Mệnh 4</button> (`|9−5|`) là chìa khóa chung của cả hai tên: hệ thống viết ra giấy, nhịp sinh hoạt cố định và kỷ luật hoàn tất sẽ chuyển hóa sự linh hoạt số `5` thành di sản số `9`. Đổi sang `ROBERT D BECKER` mở ra <strong>Cầu Nối Linh Hồn–Nhân Cách 3</strong> (`|6−3|`, thay vì `0`)—đưa diễn đạt, giảng dạy và hiện diện công khai thành nhịp cầu hòa điệu trái tim số `3` với hào quang `33/6`.'
           }
         },
         {
           id: "balance",
           auditId: "balance-rt",
           en: {
-            kicker: "Stress-Response & Habit Anchor · Initials N-T-K-A",
-            title: "Balance 10/1 (Two-Person Council) & Habit 15/6",
-            body: 'Under acute pressure, <button type="button" class="term-link" data-term="balance">Balance 10/1</button> (`N5+T2+K2+A1`) triggers intense solo self-reliance—often going silent right when trusted counsel would halve your stress. Counteract lonely martyrdom with a pre-committed <strong>“Two-Person Council”</strong> before major crisis pivots. Meanwhile, <strong>Habit Challenge 15/6</strong> (`15` letters) seeks safety via domestic beauty and appreciation—offer help within explicit boundaries.'
+            kicker: "Stress-Response Anchor · Initials R-D-B",
+            title: "Balance Number 15/6 (Calm Steward Under Pressure)",
+            body: 'Identical across both names, <button type="button" class="term-link" data-term="balance">Balance 15/6</button> (`R9+D4+B2`) stabilizes acute tension through calm human ownership, eloquent mediation (`15`), and principled care—keeping double-`5` from bolting and natal `7` from over-detaching. Watch only against over-functioning by absorbing others’ emergencies at the expense of your own reserves.'
           },
           vi: {
-            kicker: "La Bàn Ứng Biến & Neo Thói Quen · N-T-K-A",
-            title: "Số Cân Bằng 10/1 (Hội Đồng 2 Người) & Thói Quen 15/6",
-            body: 'Khi gặp sóng gió, <button type="button" class="term-link" data-term="balance">Số Cân Bằng 10/1</button> (`N5+T2+K2+A1`) bật phản xạ tự gánh vác một mình và dễ im lặng đúng lúc lời khuyên tin cậy có thể giảm nửa áp lực. Hãy lập sẵn một <strong>“Hội đồng 2 người tin cậy”</strong> để trao đổi trước mọi quyết định khủng hoảng. Còn <strong>Điểm Neo Thói Quen 15/6</strong> (`15` chữ) tìm bình an qua tổ ấm đẹp và sự ghi nhận—hãy giúp đỡ trong ranh giới rõ ràng.'
+            kicker: "La Bàn Ứng Biến · Chữ Đầu R-D-B",
+            title: "Số Cân Bằng 15/6 (Người Điều Hòa Điềm Tĩnh)",
+            body: 'Giữ nguyên ở cả hai tên, <button type="button" class="term-link" data-term="balance">Số Cân Bằng 15/6</button> (`R9+D4+B2`) giúp Robert hóa giải khủng hoảng bằng sự bình tĩnh nhận trách nhiệm, khả năng thuyết phục ấm áp (`15`) và cái nhìn thấu tình đạt lý—giữ bộ đôi `5` khỏi nóng vội rút lui. Chỉ cần tránh ôm luôn việc khẩn cấp của người khác làm cạn nguồn lực bản thân.'
           }
         },
         {
           id: "rational-thought",
           auditId: "balance-rt",
           en: {
-            kicker: "Cognitive Architecture · Managing Impatience (A→N + RT 8/9)",
-            title: "Rational Thought: 17/8 (AN) · 18/9 (KIEU AN) · 16/7 (NGUYEN)",
-            body: '<button type="button" class="term-link" data-term="rational-thought">Rational Thought 17/8</button> (`AN: 6+11`) grasps complex systems so rapidly it can feel startled—and impatient—when cautious peers slow execution down, while <strong>18/9</strong> (`KIEU AN`) waits quietly for everyone to speak before spotting overlooked loopholes by elimination. Pair this executive radar with unanimous <strong>Capstone N (5)</strong> written documentation so swift leaps become clean operational steps.'
+            kicker: "Cognitive Architecture · ROBERT (33/6) + Day 17 (8)",
+            title: "Rational Thought 5 (Lateral Fox-Like Strategist)",
+            body: 'Every variant (`6+8=14/5`, `33+17=50/5`, `33+8=41/5`) resolves to <button type="button" class="term-link" data-term="rational-thought">Rational Thought 5</button>—which Decoz describes as having “the cunning of a fox”: fast, unconventional, and skilled at finding angles linear planners miss. Anchor this swift intellect with concise written decision memos (`Bridge 4`) so debate never outruns dull operational verification.'
           },
           vi: {
-            kicker: "Cấu Trúc Tư Duy · Điều Tiết Nóng Ruột (A→N + TD 8/9)",
-            title: "Tư Duy Lý Trí: 17/8 (AN) · 18/9 (KIEU AN) · 16/7 (NGUYEN)",
-            body: '<button type="button" class="term-link" data-term="rational-thought">Tư Duy Lý Trí 17/8</button> (`AN: 6+11`) nắm bắt hệ thống phức tạp nhanh đến mức dễ mất kiên nhẫn khi đồng đội thận trọng đi chậm, còn <strong>18/9</strong> (`KIEU AN`) lặng lẽ lắng nghe mọi người phát biểu rồi chỉ ra đúng kẽ hở bằng phương pháp loại trừ. Hãy ghép bộ radar sắc bén này với năng khiếu ghi chép của <strong>Chữ cuối N (5)</strong> để bước nhảy ý tưởng hóa thành quy trình rõ ràng.'
+            kicker: "Cấu Trúc Tư Duy · ROBERT (33/6) + Ngày 17 (8)",
+            title: "Tư Duy Lý Trí 5 (Chiến Lược Gia Đa Chiều Nhanh Nhạy)",
+            body: 'Mọi phép kiểm chứng (`6+8=14/5`, `33+17=50/5`, `33+8=41/5`) đều cho ra <button type="button" class="term-link" data-term="rational-thought">Tư Duy Lý Trí 5</button>—được Decoz ví như “sự tinh anh của cáo”: sắc bén dưới áp lực, dám thử góc nhìn phi tuyến và xoay xở cực tốt trong tình huống hẹp. Neo trí tuệ nhanh nhạy này bằng bản ghi nhớ quyết định ngắn (`Cầu nối 4`) để không bỏ sót chi tiết vận hành.'
           }
         },
         {
           id: "subconscious-self",
           auditId: "inclusion-audit",
           en: {
-            kicker: "Crisis Readiness · 9 − 2 Karmic Lessons (4, 6)",
-            title: "Subconscious Self: 7 (Narrate Your Quiet Resets)",
-            body: 'With 7 of 9 digits active in <strong>NGUYEN THI KIEU AN</strong>, <button type="button" class="term-link" data-term="subconscious-self">Subconscious Self 7</button> brings rare cool composure in emergencies—stepping inward to scan patterns rather than panicking. Its shadow is seeming chilly during hard weeks: <strong>narrate your quiet reset aloud</strong> (“I need two hours alone to think clearly, then I’ll come back to talk”) so loved ones feel respected rather than locked out.'
+            kicker: "Crisis Reflex Shift · Birth 7 → Daily 6",
+            title: "Subconscious Self: 7 (Analyst) → 6 (Protective Guardian)",
+            body: 'Under `ROBERT DALE BECKER` (`9 − 2`), <button type="button" class="term-link" data-term="subconscious-self">Subconscious Self 7</button> steps back coolly to diagnose root mechanics privately before speaking. Under `ROBERT D BECKER` (`9 − 3`), the active crisis reflex warms to <strong>6</strong>—steadying the room, rallying trusted allies, and taking protective stewardship in lockstep with Balance `15/6` and Fourth Pinnacle `6`.'
           },
           vi: {
-            kicker: "Bản Năng Ứng Biến · 9 − 2 Bài Học Nghiệp Quả (4, 6)",
-            title: "Số Tiềm Thức: 7 (Gọi Tên Khoảng Lặng Tái Tạo)",
-            body: 'Sở hữu 7 trên 9 chữ số trong tên khai sinh, <button type="button" class="term-link" data-term="subconscious-self">Số Tiềm Thức 7</button> mang lại sự điềm tĩnh hiếm có giữa biến cố—lùi vào bên trong phân tích thay vì hoảng loạn. Để tránh vô tình gây cảm giác lạnh nhạt khi căng thẳng, hãy <strong>nói rõ nhu cầu tĩnh lặng</strong> (“Mình cần hai tiếng ở một mình để nghĩ cho thông rồi sẽ quay lại trao đổi”) giúp người thân luôn thấy được tôn trọng.'
+            kicker: "Chuyển Dịch Phản Xạ Khủng Hoảng · Khai Sinh 7 → Hằng Ngày 6",
+            title: "Số Tiềm Thức: 7 (Phân Tích) → 6 (Người Che Chở Vững Vàng)",
+            body: 'Ở tên khai sinh (`9 − 2`), <button type="button" class="term-link" data-term="subconscious-self">Số Tiềm Thức 7</button> phản xạ bằng cách lùi lại quan sát lạnh lùng để phân tích gốc rễ trước khi lên tiếng. Ở tên hằng ngày (`9 − 3`), phản xạ làm ấm lên thành <strong>6</strong>—trấn an tập thể, quy tụ đồng minh tin cậy và đứng ra bảo trợ, đồng nhịp hoàn toàn với Cân Bằng `15/6` và Đỉnh Cao `6`.'
           }
         }
       ]
     },
     grid: {
       subtitle: {
-        en: "Phillips 3×3 (1995-06-11) · Natal 1–5–9 Determination Arrow · Full Name fills 2, 3, 7, 8 leaving ONLY 4 empty · Plus Lo Shu & Female Kua 1 (Water / East Group).",
-        vi: "Lưới Phillips 3×3 (11/06/1995) · Mũi tên Quyết tâm 1–5–9 · Tên khai sinh lấp đầy 2, 3, 7, 8 chỉ để trống duy nhất số 4 · Đối chiếu Lo Shu & Nữ Kua 1 (Thủy · Đông Tứ Mệnh)."
+        en: "Phillips 3×3 (1965-03-17) · Three Complete Natal Arrows (3–6–9, 1–5–9, 3–5–7) & Zero Empty Arrows · Plus Lo Shu Central Cross & Male Kua 8 Gen Mountain (West Group).",
+        vi: "Lưới Phillips 3×3 (17/03/1965) · Ba Mũi Tên Bẩm Sinh Đầy Đủ (3–6–9, 1–5–9, 3–5–7) & Không Có Mũi Tên Trống · Đối Chiếu Lo Shu & Nam Kua 8 Quẻ Cấn (Tây Tứ Mệnh)."
       },
       svgFooter: {
-        en: "Tap any cell for bilingual insight · One natal zero (06) sits outside grid · Lo Shu: 9–5–1 Complete, 4–3–8 Empty",
-        vi: "Nhấn từng ô để xem luận giải · Một số 0 (06) nằm ngoài lưới · Lo Shu: Đủ 9–5–1 (Ý chí), Trống 4–3–8 (Kế hoạch)"
+        en: "Tap any cell for bilingual insight · One natal zero (03) sits outside grid · Lo Shu: 3–5–7 & 9–5–1 Complete (Zero Empty)",
+        vi: "Nhấn từng ô để xem luận giải · Một số 0 (03) nằm ngoài lưới · Lo Shu: Đủ 3–5–7 & 9–5–1 (0 Mũi Tên Trống)"
       },
       arrowsCardHeading: {
-        en: "Arrows of Individuality & Lo Shu / Kua 1 Alignment",
-        vi: "Các Mũi Tên Cá Tính & Phong Thủy Lo Shu / Kua 1"
+        en: "Arrows of Individuality & Lo Shu / Kua 8 Alignment",
+        vi: "Các Mũi Tên Cá Tính & Phong Thủy Lo Shu / Kua 8"
       },
       arrowsAbsenceBadge: {
-        en: "0 Phillips Absence Arrows · Kua 1 (East)",
-        vi: "0 Mũi Tên Trống (Phillips) · Kua 1 (Đông)"
+        en: "0 Absence Arrows · Kua 8 (West)",
+        vi: "0 Mũi Tên Trống · Kua 8 (Tây)"
       },
       loadGaugeHeading: {
-        en: "Grid Load Relief Gauge (NGUYEN THI KIEU AN → AN)",
-        vi: "Thước Giảm Tải Năng Lượng (Tên Khai Sinh → AN)"
+        en: "Grid Load Relief Gauge (ROBERT DALE BECKER → ROBERT D BECKER)",
+        vi: "Thước Giảm Tải Năng Lượng (ROBERT DALE BECKER → ROBERT D BECKER)"
       },
       loadGaugeSummary: {
-        en: "Overlaying her full 15-letter birth name populates 8 of 9 cells (only 4 empty) but pushes digit 5 to an intense 6× and digit 9 to 4×. Daily name AN keeps 1–5–9 Determination glowing while relieving 5 back to agile 2× and 9 back to balanced 2×.",
-        vi: "Chồng đủ 15 chữ cái tên khai sinh lấp đầy 8/9 ô (chỉ khuyết số 4) nhưng đẩy số 5 lên tới 6× quá tải và số 9 lên 4×. Tên thường gọi AN giữ sáng Mũi tên Quyết tâm 1–5–9 đồng thời hạ nhiệt số 5 về mức 2× linh hoạt và số 9 về 2× cân bằng."
+        en: "Overlaying his full birth name fills missing cells 2 and 4 (unlocking Planner 1–2–3, Practicality 1–4–7, and Willpower 4–5–6) while pushing digit 5 to 5×. Condensing DALE → D keeps all six arrows intact while relieving 5 (5×→4×), 3 (3×→2×), and 1 (3×→2×).",
+        vi: "Chồng tên khai sinh lấp đầy ô 2 và 4 (mở khóa Mũi tên Kế hoạch 1–2–3, Thực tiễn 1–4–7 và Ý chí 4–5–6) nhưng đẩy ô 5 lên 5×. Rút gọn DALE → D vẫn giữ nguyên cả sáu mũi tên đồng thời giảm tải ô 5 (5×→4×), ô 3 (3×→2×) và ô 1 (3×→2×)."
       },
       loadReliefMetrics: [
         {
-          label: { en: "Digit 5 Load (Restless Motion)", vi: "Cường độ số 5 (Tự do / Biến động)" },
-          fromCount: 6,
-          toCount: 2,
+          label: { en: "Digit 5 Load (Kinetic Restlessness)", vi: "Cường độ số 5 (Nhịp Biến Động)" },
+          fromCount: 5,
+          toCount: 4,
           maxCount: 6,
-          readout: { en: "6× → 2× (Agile & Centered)", vi: "6× → 2× (Linh hoạt, vững tâm)" },
+          readout: { en: "5× → 4× (Steadier Focus)", vi: "5× → 4× (Tập trung vững hơn)" },
           fromTone: "terracotta",
           toTone: "jade"
         },
         {
-          label: { en: "Digit 9 Load (Idealist Pressure)", vi: "Cường độ số 9 (Áp lực Lý tưởng)" },
-          fromCount: 4,
+          label: { en: "Digit 3 Load (Creative Scatter)", vi: "Cường độ số 3 (Phân Tán Ý Tưởng)" },
+          fromCount: 3,
           toCount: 2,
           maxCount: 6,
-          readout: { en: "4× → 2× (Grounded Vision)", vi: "4× → 2× (Lý tưởng thực tế)" },
+          readout: { en: "3× → 2× (Crisp Voice)", vi: "3× → 2× (Biểu đạt sắc gọn)" },
+          fromTone: "gold",
+          toTone: "jade"
+        },
+        {
+          label: { en: "Digit 1 Load (Solo Friction)", vi: "Cường độ số 1 (Căng Thẳng Cá Nhân)" },
+          fromCount: 3,
+          toCount: 2,
+          maxCount: 6,
+          readout: { en: "3× → 2× (Balanced Double-11)", vi: "3× → 2× (Cặp 11 cân bằng đẹp)" },
           fromTone: "gold",
           toTone: "jade"
         }
       ],
       cells: {
         1: {
-          natal: 3,
+          natal: 2,
           birthAdded: 1,
-          dailyAdded: 1,
+          dailyAdded: 0,
           plane: "Practical",
-          en: { title: "Digit 1 · Triple-1 Articulate Profile (111 + Centered 5)", natalDesc: "In Phillips & Lê Đỗ Quỳnh Hương’s teaching, Triple 1 (111) splits into articulate communicators vs. reserved introverts when the Soul Plane is empty. Because your grid centers on a healthy single 5, you land decisively in the vivacious, articulate, magnetic group!", overlayDesc: "Both NGUYEN THI KIEU AN and AN add A (+1 → 4×), sharpening decisive voice—pair swift speech with calm pauses during sensitive talks." },
-          vi: { title: "Số 1 · Bộ Ba 111 Hoạt Ngôn (Nhờ Trục Tâm Số 5)", natalDesc: "Theo Phillips & Lê Đỗ Quỳnh Hương, bộ ba 111 chia làm hai nhóm: hoạt ngôn cuốn hút và nội tâm khép kín (khi trục Cảm xúc trống). Nhờ có số 5 nằm ngay chính tâm, Kiều An thuộc rõ nhóm hoạt ngôn, duyên dáng và giàu sức hút!", overlayDesc: "Cả tên khai sinh và tên AN đều thêm chữ A (+1 → 4×), tăng bản lĩnh diễn đạt—chỉ cần giữ nhịp thở chậm khi tranh luận." }
+          en: { title: "Digit 1 · Balanced Double-11 Articulate Authority", natalDesc: "Double 1 (11 — 2×) sits at the classical optimum: articulate oral communication, poised independence, and grounded self-direction—anchored in both the 1–5–9 Determination Arrow and Lo Shu 9–5–1 Will Plane.", overlayDesc: "Birth name adds A (+1 → 3×); daily ROBERT D BECKER preserves the pristine natal 11 balance (2×), counterbalancing Daily Karmic Lesson 1." },
+          vi: { title: "Số 1 · Cặp Đôi 11 Hoạt Ngôn & Độc Lập Cân Bằng", natalDesc: "Hai số 1 (11 — 2×) là điểm cân bằng vàng: giao tiếp mạch lạc, tự chủ vững vàng và bản lĩnh rõ ràng—neo trọn trong Mũi tên Quyết tâm 1–5–9 lẫn Trục Ý chí 9–5–1.", overlayDesc: "Tên khai sinh thêm A (+1 → 3×); tên hằng ngày giữ nguyên cặp 11 bẩm sinh (2×) rất đẹp, bù đắp tự nhiên cho Bài học số 1 hằng ngày." }
         },
         2: {
           natal: 0,
-          birthAdded: 2,
-          dailyAdded: 0,
+          birthAdded: 4,
+          dailyAdded: 4,
           plane: "Emotional",
-          en: { title: "Digit 2 · Unlocked Intuitive Sensitivity", natalDesc: "Absent in raw birthdate digits (0×), yet powerfully carried by her Master 11/2 Birthday & Mulank 2 (Moon) in Lo Shu!", overlayDesc: "NGUYEN THI KIEU AN adds T, K (+2 → 2×), activating balanced intuition and unlocking both the 1–2–3 Planner and 2–5–8 Emotional Balance Arrows." },
-          vi: { title: "Số 2 · Trực Giác Được Đánh Thức", natalDesc: "Không hiện trực tiếp trên chữ số rời ngày sinh (0×), nhưng được mang cực mạnh qua Ngày Sinh 11/2 và Mulank 2 (Mặt Trăng) trong Lo Shu!", overlayDesc: "Tên khai sinh thêm T, K (+2 → 2×), cân bằng cảm xúc tinh tế và mở khóa cả Mũi tên Kế hoạch 1–2–3 lẫn Cân bằng Cảm xúc 2–5–8." }
+          en: { title: "Digit 2 · Unlocked Diplomacy & Hidden Passion Anchor", natalDesc: "Absent in raw birthdate digits (0×) and empty in Southwest Lo Shu (Earth)—inviting deliberate 3-second pauses and diplomatic listening before replying.", overlayDesc: "Both ROBERT DALE BECKER and ROBERT D BECKER add B, T, B, K (+4 → 4×), elevating 2 to his sole daily Hidden Passion and unlocking the 1–2–3 Planner Arrow." },
+          vi: { title: "Số 2 · Ngoại Giao & Đam Mê Ẩn Giấu Từ Tên Gọi", natalDesc: "Khuyết trên chữ số ngày sinh (0×) và trống tại cung Tây Nam Lo Shu (Thổ)—nhắc nhở thực hành khoảng dừng 3 giây lắng nghe tinh tế trước khi phản hồi.", overlayDesc: "Cả hai tên đều bổ sung B, T, B, K (+4 → 4×), đưa số 2 lên thành Đam mê Ẩn giấu duy nhất ở tên hằng ngày và mở Mũi tên Kế hoạch 1–2–3." }
         },
         3: {
-          natal: 0,
+          natal: 1,
           birthAdded: 2,
-          dailyAdded: 0,
+          dailyAdded: 1,
           plane: "Mental",
-          en: { title: "Digit 3 · Creative Ideation via Birth Name", natalDesc: "Absent in birthdate (0×) and empty inside the Lo Shu 4–3–8 Thought/Planning Plane—inviting intentional creative synthesis.", overlayDesc: "NGUYEN THI KIEU AN supplies U, U (+2 → 2×), unlocking the 3–6–9 Intellect, 1–2–3 Planner, and 3–5–7 Spirituality Arrows." },
-          vi: { title: "Số 3 · Tia Sáng Ý Tưởng Từ Tên Khai Sinh", natalDesc: "Khuyết ở ngày sinh (0×) và thuộc trục trống 4–3–8 (Kế hoạch) của Lo Shu—mời gọi sự rèn luyện chủ động khả năng hệ thống hóa ý tưởng.", overlayDesc: "Tên khai sinh bổ sung hai chữ U (+2 → 2×), mở khóa liền ba mũi tên Trí tuệ (3–6–9), Kế hoạch (1–2–3) và Tâm linh (3–5–7)." }
+          en: { title: "Digit 3 · Creative Ideation & Buoyancy", natalDesc: "Single 3 (1×) anchors his complete 3–6–9 Intellect and 3–5–7 Spirituality/Emotional Balance Arrows—supplying buoyant conceptual clarity and verbal wit.", overlayDesc: "Birth name adds L, C (+2 → 3×); daily ROBERT D BECKER trims L (+1 → 2×), refining creative output to match Daily Soul Urge 12/3 and Harvest 21/3." },
+          vi: { title: "Số 3 · Tư Duy Sáng Tạo & Sự Nhanh Nhạy", natalDesc: "Một số 3 (1×) giữ vai trò trụ cột cho cả Mũi tên Trí tuệ 3–6–9 lẫn Cân bằng Cảm xúc 3–5–7—mang lại sự minh mẫn, lạc quan và duyên ăn nói.", overlayDesc: "Tên khai sinh thêm L, C (+2 → 3×); tên hằng ngày bỏ L (+1 → 2×), giúp tiếng nói sáng tạo gọn sắc hơn và đồng nhịp Linh Hồn 12/3 – Thu hoạch 21/3." }
         },
         4: {
           natal: 0,
-          birthAdded: 0,
-          dailyAdded: 0,
+          birthAdded: 1,
+          dailyAdded: 1,
           plane: "Practical",
-          en: { title: "Digit 4 · The Sole Remaining Empty Cell", natalDesc: "Zero 4s in birthdate, birth name, AND daily name (0×)! Vietnamese numerology explicitly links an unbridged empty 4 to last-minute rushing (“nước đến chân mới nhảy”)—mirroring Lo Shu’s empty 4–3–8 Planning Plane.", overlayDesc: "Mastered through Expression 13/4, Doubled Challenge 4, tidy schedules, and even incorporating D, M, or V in project names/handles as a symbolic anchor." },
-          vi: { title: "Số 4 · Ô Khuyết Duy Nhất Toàn Biểu Đồ", natalDesc: "Trống số 4 ở cả ngày sinh, tên khai sinh lẫn tên gọi AN (0×)! Nhân số học Việt Nam chỉ rõ ô 4 trống dễ dẫn tới thói quen “nước đến chân mới nhảy”—khớp trục trống 4–3–8 của Lo Shu.", overlayDesc: "Hóa giải bằng Sứ Mệnh 13/4, Thử Thách kép 4, lịch trình cụ thể—thậm chí điểm thêm chữ D, M hoặc V vào tên dự án/tài khoản làm điểm neo biểu tượng." }
+          en: { title: "Digit 4 · The Unlocking Key (One Digit From Golden Raj Yog)", natalDesc: "Absent in raw birthdate digits (0×) and empty in Southeast Lo Shu—one digit shy of completing Golden Raj Yog (4–5–6). Directly bridged by Bridge 4 and 2027 Personal Year 13/4.", overlayDesc: "Both names add D (+1 → 1×), unlocking Practicality (1–4–7) and Willpower (4–5–6)—while dropping DALE releases 13/4 drag and preserves clean 4 structure." },
+          vi: { title: "Số 4 · Chìa Khóa Mở Mạch Thịnh Vượng (Thiếu 1 Bước Đến 4–5–6)", natalDesc: "Khuyết ở ngày sinh (0×) và trống cung Đông Nam Lo Shu—chỉ thiếu đúng 1 chữ số để khép kín trục Hoàng Kim 4–5–6. Được nối trực tiếp bằng Cầu nối 4 và Năm CN 2027 (13/4).", overlayDesc: "Cả hai tên đều thêm D (+1 → 1×), mở khóa Thực tiễn (1–4–7) và Ý chí (4–5–6)—riêng rút gọn DALE→D giữ vững nền 4 sạch gọn mà gỡ lực cản 13/4." }
         },
         5: {
           natal: 1,
-          birthAdded: 5,
-          dailyAdded: 1,
+          birthAdded: 4,
+          dailyAdded: 3,
           plane: "Emotional",
-          en: { title: "Digit 5 · Centered Axis of Freedom", natalDesc: "Single 5 (1×) at the exact geometric center—anchoring warm emotional equilibrium, unlocking the articulate 111 profile, and preventing any Phillips Arrow of Absence.", overlayDesc: "NGUYEN THI KIEU AN floods cell 5 to 6× (extreme restlessness!). Daily AN adds just one N → 2×, restoring poised, focused agility." },
-          vi: { title: "Số 5 · Trục Tâm Tự Do & Linh Hoạt", natalDesc: "Một số 5 (1×) tọa ngay chính tâm lưới—giữ cân bằng cảm xúc, kích hoạt nhóm 111 hoạt ngôn và hóa giải hoàn toàn mọi Mũi tên Trống theo Phillips.", overlayDesc: "Tên khai sinh đẩy ô 5 lên tận 6× (quá tải năng lượng di chuyển!). Tên AN chỉ thêm một chữ N → 2×, trả lại sự linh hoạt điềm tĩnh." }
+          en: { title: "Digit 5 · Centered Hub of the Cross", natalDesc: "Single 5 (1×) sits at the exact center—enabling both 1–5–9 Determination and 3–5–7 Emotional Balance, reinforced to 55* under Life Path 14/5.", overlayDesc: "Birth name adds four E’s (+4 → 5× restless overload); daily ROBERT D BECKER drops one E (+3 → 4×), stabilizing momentum ahead of 2028 PY 14/5." },
+          vi: { title: "Số 5 · Trục Tâm Chữ Thập Năng Lượng", natalDesc: "Một số 5 (1×) tọa ngay chính tâm—kích hoạt đồng thời Mũi tên Quyết tâm 1–5–9 và Cảm xúc 3–5–7, được nhân đôi thành 55* qua Đường Đời 14/5.", overlayDesc: "Tên khai sinh thêm bốn chữ E (+4 → 5× dễ bồn chồn); tên hằng ngày giảm một chữ E (+3 → 4×), giữ nhịp ổn định trước năm bứt tốc 2028 (14/5)." }
         },
         6: {
           natal: 1,
-          birthAdded: 0,
-          dailyAdded: 0,
+          birthAdded: 1,
+          dailyAdded: 1,
           plane: "Mental",
-          en: { title: "Digit 6 · Creative Heart Anchor", natalDesc: "Single 6 (1×) from June (06): natural appreciation for beauty, loyal home life, and creative imagination without suffocating worry.", overlayDesc: "Zero 6 letters appear in either name, yet AN totals 6 (Venus)—feeding this cell’s warmth indirectly every time her name is spoken." },
-          vi: { title: "Số 6 · Điểm Neo Sáng Tạo & Tổ Ấm", natalDesc: "Một số 6 (1×) từ tháng 06: khiếu thẩm mỹ tự nhiên, sự gắn kết gia đình và trí tưởng tượng sáng tạo ấm áp.", overlayDesc: "Cả hai tên không có chữ cái giá trị 6, nhưng tổng tên AN đúng bằng 6 (Sao Kim)—truyền hơi ấm nuôi dưỡng ô số 6 mỗi ngày." }
+          en: { title: "Digit 6 · Steward & Mentor Anchor", natalDesc: "Single 6 (1×) anchors his natal 3–6–9 Intellect Arrow and echoes Northwest Metal stewardship, active Fourth Pinnacle 6, and Balance 15/6.", overlayDesc: "Both names supply First Vowel O (+1 → 2×), reinforcing principled moral boundaries and mentor-grade reliability (Daily Personality 33/6)." },
+          vi: { title: "Số 6 · Điểm Neo Bảo Trợ & Cố Vấn", natalDesc: "Một số 6 (1×) khóa chặt Mũi tên Trí tuệ 3–6–9 bẩm sinh và cộng hưởng cùng cung Tây Bắc (Kim), Đỉnh Cao 6 và Số Cân Bằng 15/6.", overlayDesc: "Cả hai tên đều thêm Nguyên âm đầu O (+1 → 2×), củng cố chuẩn mực đạo đức vững vàng và độ tin cậy bậc thầy (Nhân Cách 33/6)." }
         },
         7: {
-          natal: 0,
-          birthAdded: 2,
+          natal: 1,
+          birthAdded: 0,
           dailyAdded: 0,
           plane: "Practical",
-          en: { title: "Digit 7 · Discernment Unlocked by Name", natalDesc: "Absent in natal birthdate (0×): wisdom is cultivated through conscious curiosity and direct experience rather than passive caution.", overlayDesc: "NGUYEN THI KIEU AN adds G, Y (+2 → 2×), activating sharp analytical poise and unlocking the 3–5–7 Spirituality and 7–8–9 Activity Arrows." },
-          vi: { title: "Số 7 · Minh Triết Khai Mở Từ Tên Khai Sinh", natalDesc: "Khuyết ở ngày sinh (0×): trí tuệ trưởng thành từ trải nghiệm sống trực tiếp và tinh thần tự vấn tỉnh thức.", overlayDesc: "Tên khai sinh thêm G, Y (+2 → 2×), đánh thức trực quan phân tích sắc sảo và mở Mũi tên Tâm linh (3–5–7) cùng Hoạt động (7–8–9)." }
+          en: { title: "Digit 7 · Natal Reflective Discernment", natalDesc: "Single 7 (1×) from birth day 17 completes the 3–5–7 Arrow and softens Pythagorean Karmic Lesson 7—granting quiet analytical resilience earned through real experience.", overlayDesc: "Zero 7 letters appear in either name (stays 1×)—making deliberate quiet audits (2027–2029 Essence 16/7) his sharpest wisdom edge." },
+          vi: { title: "Số 7 · Minh Triết Chiêm Nghiệm Bẩm Sinh", natalDesc: "Một số 7 (1×) từ ngày sinh 17 khép kín Mũi tên 3–5–7 và làm dịu Bài học Nghiệp quả 7—ban tặng chiều sâu phân tích được tôi luyện qua trải nghiệm.", overlayDesc: "Cả hai tên không có chữ số 7 (giữ nguyên 1×)—khiến các nhịp tĩnh lặng rà soát (Tinh Chất 16/7 giai đoạn 2027–2029) trở thành lợi thế lớn nhất." }
         },
         8: {
           natal: 0,
-          birthAdded: 1,
+          birthAdded: 0,
           dailyAdded: 0,
           plane: "Emotional",
-          en: { title: "Digit 8 · Commercial Precision via H", natalDesc: "Absent in raw birthdate digits (0×), yet vividly activated by her Attitude 17/8 and Doubled Pinnacle 8 (Ages 0–40)!", overlayDesc: "Birth name letter H (+1 → 1×) anchors executive focus and completes the 2–5–8 Emotional Balance and 7–8–9 Activity Arrows." },
-          vi: { title: "Số 8 · Bản Lĩnh Thực Thi Từ Chữ H", natalDesc: "Khuyết trên lưới thô ngày sinh (0×), nhưng lại bừng sáng qua Thái Độ 17/8 và hai Đỉnh Cao 8 liên tiếp (Tuổi 0–40)!", overlayDesc: "Chữ H trong tên khai sinh (+1 → 1×) neo chặt tư duy điều hành, hoàn thiện Mũi tên Cân bằng Cảm xúc (2–5–8) và Hoạt động (7–8–9)." }
+          en: { title: "Digit 8 · Activated via Birthday 17/8 & Kua 8", natalDesc: "Absent in raw birthdate digits and letters (0×), yet powerfully populated in his Lo Shu Overlay (+8 Driver/Kua 8) to complete the 8–1–6 Practical Execution Plane!", overlayDesc: "Anchor this executive 8 deliberately through monthly cash-flow tracking and a tidy Northeast (Fu Wei) financial ledger corner." },
+          vi: { title: "Số 8 · Kích Hoạt Qua Ngày Sinh 17/8 & Kua 8", natalDesc: "Vắng mặt ở chữ số rời và chữ cái (0×), nhưng bừng sáng trong Lớp phủ Lo Shu (+8 Ngày sinh/Kua 8) để hoàn thiện Trục Thực thi 8–1–6!", overlayDesc: "Neo chắc tần số điều hành 8 bằng bảng dòng tiền định kỳ hằng tháng và góc sổ sách gọn gàng hướng Đông Bắc (Phục Vị)." }
         },
         9: {
-          natal: 2,
-          birthAdded: 2,
-          dailyAdded: 0,
+          natal: 1,
+          birthAdded: 3,
+          dailyAdded: 3,
           plane: "Mental",
-          en: { title: "Digit 9 · Double-9 High Idealism (99)", natalDesc: "Double 9 (99 — 2×) signals fierce ethical idealism and serious thinking. Paired with 111, Lê Đỗ Quỳnh Hương cautions that lofty expectations can outrun practical reality unless tempered with warm patience for human imperfection.", overlayDesc: "NGUYEN THI KIEU AN adds I, I (+2 → 4×, perfectionist pressure); daily AN keeps natal 2× crisp and grounded alongside Maturity 9." },
-          vi: { title: "Số 9 · Cặp Đôi 99 Lý Tưởng Cao (99)", natalDesc: "Hai số 9 (99 — 2×) biểu trưng cho lý tưởng đạo đức cao và tư duy nghiêm túc. Khi đi cùng 111, Lê Đỗ Quỳnh Hương lưu ý kỳ vọng quá cao có thể vượt xa thực tế nếu thiếu sự bao dung với nét chưa hoàn hảo của con người.", overlayDesc: "Tên khai sinh thêm hai chữ I (+2 → 4×, dễ tạo áp lực cầu toàn); tên AN giữ nguyên mức 2× sáng rõ, song hành cùng Số Trưởng Thành 9." }
+          en: { title: "Digit 9 · Humanitarian Vision & Finisher Drive", natalDesc: "Single 9 (1×) crowns both the 3–6–9 Intellect and 1–5–9 Determination Arrows—bringing high-altitude perspective and dignified humanitarian reach.", overlayDesc: "Three R’s (+3 → 4×) supply Cornerstone & full-name Capstone stamina—channel into broad Expression 45/9 impact without over-carrying minor battles." },
+          vi: { title: "Số 9 · Tầm Nhìn Nhân Văn & Nội Lực Về Đích", natalDesc: "Một số 9 (1×) đứng đỉnh cả Mũi tên Trí tuệ 3–6–9 lẫn Quyết tâm 1–5–9—mang lại tầm nhìn bao quát và giá trị phụng sự cao đẹp.", overlayDesc: "Ba chữ R (+3 → 4×) tiếp sức cho cả Chữ đầu lẫn Chữ cuối họ tên—hãy hướng vào tầm ảnh hưởng Sứ Mệnh 45/9 thay vì ôm những tranh chấp nhỏ." }
         }
       },
       arrows: [
+        {
+          id: "3-6-9",
+          cells: [3, 6, 9],
+          alwaysActive: true,
+          tone: "gold",
+          en: { name: "Arrow of the Intellect (Natal 3–6–9)", desc: "Natal Strength (3, 6, 9): Sharp conceptual memory, strategic synthesis, and natural leadership across big-picture advisory domains." },
+          vi: { name: "Mũi Tên Trí Tuệ (Bẩm Sinh 3–6–9)", desc: "Sức mạnh bẩm sinh (3, 6, 9): Trí nhớ chiến lược sắc bén, năng lực tổng hợp hệ thống và bản lĩnh cố vấn ở tầm cao." }
+        },
         {
           id: "1-5-9",
           cells: [1, 5, 9],
           alwaysActive: true,
           tone: "indigo",
-          en: { name: "Arrow of Determination (Natal · Lo Shu 9–5–1 Willpower)", desc: "Natal Strength (111, 5, 99): Persistent, enterprising willpower linking self-expression (1), freedom (5), and ambitious vision (9). Reinforced across BOTH Phillips and Lo Shu!" },
-          vi: { name: "Mũi Tên Quyết Tâm (Bẩm Sinh · Lo Shu 9–5–1 Ý Chí)", desc: "Sức mạnh bẩm sinh (111, 5, 99): Ý chí bền bỉ và tinh thần khởi xướng nối liền bản sắc (1), tự do (5) và lý tưởng lớn (9). Đồng nhất trên cả Phillips lẫn Lo Shu!" }
+          en: { name: "Arrow of Determination (Natal · Lo Shu 9–5–1 Willpower)", desc: "Natal Strength (11, 5, 9): Unites articulate initiative (11), centered adaptability (5), and ambitious vision (9) into sustained follow-through." },
+          vi: { name: "Mũi Tên Quyết Tâm (Bẩm Sinh · Lo Shu 9–5–1 Ý Chí)", desc: "Sức mạnh bẩm sinh (11, 5, 9): Kết nối khởi xướng mạch lạc (11), tự do trung tâm (5) và tầm nhìn lớn (9) thành sức bền thực thi." }
         },
         {
-          id: "3-6-9",
-          cells: [3, 6, 9],
-          alwaysActive: false,
-          tone: "gold",
-          en: { name: "Arrow of the Intellect (Unlocked by Birth Name)", desc: "Unlocked via +U, U (3×2): Connects memory/creativity (3), aesthetic synthesis (6), and high idealism (9) into razor-sharp conceptual leadership." },
-          vi: { name: "Mũi Tên Trí Tuệ (Mở Qua Tên Khai Sinh)", desc: "Kích hoạt nhờ hai chữ U (số 3): Kết nối trí nhớ sáng tạo (3), thẩm mỹ (6) và lý tưởng (9) thành năng lực tư duy chiến lược sắc bén." }
-        },
-        {
-          id: "2-5-8",
-          cells: [2, 5, 8],
-          alwaysActive: false,
+          id: "3-5-7",
+          cells: [3, 5, 7],
+          alwaysActive: true,
           tone: "jade",
-          en: { name: "Arrow of Emotional Balance (Unlocked by Birth Name)", desc: "Unlocked via T, K (2×2) & H (8): Stabilizes 11/2 emotional sensitivity with centered 5 freedom and grounded 8 self-respect." },
-          vi: { name: "Mũi Tên Cân Bằng Cảm Xúc (Mở Qua Tên Khai Sinh)", desc: "Kích hoạt nhờ T, K (số 2) & H (số 8): Điều hòa độ nhạy cảm 11/2 cùng trục tự do số 5 và bản lĩnh tự tôn số 8." }
+          en: { name: "Arrow of Emotional Balance / Spirituality (Natal · Lo Shu 3–5–7)", desc: "Natal Strength (3, 5, 7): Deep emotional intelligence, relational empathy, and intuitive poise—humanizing his 17/8 executive authority." },
+          vi: { name: "Mũi Tên Cân Bằng Cảm Xúc / Tâm Linh (Bẩm Sinh · Lo Shu 3–5–7)", desc: "Sức mạnh bẩm sinh (3, 5, 7): Trí tuệ cảm xúc sâu sắc, sự thấu cảm và phong thái điềm tĩnh—làm mềm uy quyền 17/8." }
         },
         {
           id: "1-2-3",
           cells: [1, 2, 3],
           alwaysActive: false,
           tone: "jade",
-          en: { name: "Arrow of the Planner (Unlocked by Birth Name)", desc: "Unlocked via T, K (2) & U, U (3): Bridges Lo Shu’s empty 4–3–8 Planning gap by giving her conceptual order—pair with Kua 1 auspicious directions (SE, E, S, N)." },
-          vi: { name: "Mũi Tên Kế Hoạch (Mở Qua Tên Khai Sinh)", desc: "Kích hoạt nhờ T, K (2) & U, U (3): Giúp bù đắp trục trống 4–3–8 trong Lo Shu bằng khả năng hoạch định—kết hợp tốt với hướng cát Kua 1 (ĐN, Đ, N, B)." }
+          en: { name: "Arrow of the Planner (Unlocked by Name +2)", desc: "Unlocked via B, T, B, K (2×4): Connects articulate self-direction (11), diplomatic listening (2), and creative synthesis (3) into structured planning." },
+          vi: { name: "Mũi Tên Kế Hoạch (Mở Qua Tên +2)", desc: "Kích hoạt nhờ B, T, B, K (2×4): Nối liền tự chủ (11), ngoại giao tinh tế (2) và sáng tạo (3) thành khả năng hoạch định rõ ràng." }
         },
         {
-          id: "7-8-9",
-          cells: [7, 8, 9],
+          id: "4-5-6",
+          cells: [4, 5, 6],
           alwaysActive: false,
           tone: "gold",
-          en: { name: "Arrow of Activity (Unlocked by Birth Name)", desc: "Unlocked via G, Y (7) & H (8): Translates analytical insight (7) and executive courage (8) into visible real-world momentum (9)." },
-          vi: { name: "Mũi Tên Hoạt Động (Mở Qua Tên Khai Sinh)", desc: "Kích hoạt nhờ G, Y (7) & H (8): Biến chiều sâu phân tích (7) và bản lĩnh điều hành (8) thành hành động thực tế quyết liệt (9)." }
+          en: { name: "Arrow of Willpower / Golden Raj Yog (Unlocked by D = 4)", desc: "Unlocked via D (4): Closes the exact missing 4 link—echoing 2027 PY 4 behaviorally completing his Lo Shu Golden Raj Yog (4–5–6) prosperity diagonal!" },
+          vi: { name: "Mũi Tên Ý Chí / Hoàng Kim (Mở Nhờ Chữ D = 4)", desc: "Kích hoạt nhờ chữ D (4): Khép đúng mắt xích số 4 còn thiếu—đồng điệu với Năm CN 2027 (4) hoàn thiện trục thịnh vượng Lo Shu 4–5–6!" }
         }
       ],
       loShu: {
         heading: {
-          en: "Lo Shu Magic Square & Female Kua 1 Eight Mansions (Ba Zhai) Compass",
-          vi: "Lưới Ma Phương Lo Shu & La Bàn Bát Trạch Nữ Kua 1 (Khảm Thủy)"
+          en: "Lo Shu Magic Square & Male Kua 8 Gen Mountain (Ba Zhai) Compass",
+          vi: "Lưới Ma Phương Lo Shu & La Bàn Bát Trạch Nam Kua 8 (Quẻ Cấn · Thổ)"
         },
         subtitle: {
-          en: "Chinese–Vedic spatial cosmology uniting Mulank 2 (Moon), Bhagyank 5 (Mercury), 1995 Yin Wood Pig (Ất Hợi · post-Li Chun), and East-Group Female Kua 1 (Kan ☵).",
-          vi: "Vũ trụ học không gian Đông–Ấn kết hợp Mulank 2 (Mặt Trăng), Bhagyank 5 (Sao Thủy), năm 1995 Ất Hợi (Âm Mộc · sau Lập Xuân) và Nữ Kua 1 (Khảm ☵ · Đông Tứ Mệnh)."
+          en: "Chinese–Vedic spatial geometry uniting Driver 8 (17/8), Conductor 5 (14/5), 1965 Yin Wood Snake (Yi Si · post-Feb 4 Li Chun), and West-Group Male Kua 8 (Gen ☶ Mountain).",
+          vi: "Hình học không gian Đông phương kết hợp Driver 8 (17/8), Conductor 5 (14/5), năm 1965 Ất Tỵ (Âm Mộc · sau Lập Xuân 04/02) và Nam Kua 8 (Quẻ Cấn ☶ · Tây Tứ Mệnh)."
         },
         auditId: "chaldean-audit",
-        auditBtnLabel: { en: "Lo Shu & Kua 1 Math", vi: "Kiểm Chứng Lo Shu & Kua 1" },
-        mulankLabel: { en: "Mulank 2 (Moon · Intuition)", vi: "Mulank 2 (Mặt Trăng · Trực giác)" },
-        bhagyankLabel: { en: "Bhagyank 5 (Mercury · Commerce)", vi: "Bhagyank 5 (Sao Thủy · Thương mại)" },
-        kuaNumber: 1,
-        kuaBadge: { en: "Female Kua 1 · Kan ☵ (Water · East Group)", vi: "Nữ Kua 1 · Quẻ Khảm ☵ (Thủy · Đông Tứ Mệnh)" },
+        auditBtnLabel: { en: "Lo Shu & Kua 8 Math", vi: "Kiểm Chứng Lo Shu & Kua 8" },
+        mulankLabel: { en: "Driver 8 (Birthday 17/8 · Authority)", vi: "Driver 8 (Ngày Sinh 17/8 · Bản Lĩnh)" },
+        bhagyankLabel: { en: "Conductor 5 (Life Path 14/5 · Agility)", vi: "Conductor 5 (Đường Đời 14/5 · Linh Hoạt)" },
+        kuaNumber: 8,
+        kuaBadge: { en: "Male Kua 8 · Gen ☶ Mountain (Earth · West Group)", vi: "Nam Kua 8 · Quẻ Cấn ☶ Núi (Thổ · Tây Tứ Mệnh)" },
         kuaCenter: {
-          trigram: "KAN ☵",
-          kuaTitle: "KUA 1",
-          elementGroup: { en: "Water · East", vi: "Thủy · Đông" },
-          ariaLabel: "Female Kua 1 Eight Mansions Compass Rose",
-          tone: "indigo"
+          trigram: "GEN ☶",
+          kuaTitle: "KUA 8",
+          elementGroup: { en: "Earth · West", vi: "Thổ · Tây" },
+          ariaLabel: "Male Kua 8 Gen Mountain Eight Mansions Compass Rose",
+          tone: "gold"
         },
-        kuaFormula: "1995 → 9+5 = 14 → 5; 5+5 = 10 → Kua 1",
+        kuaFormula: "1965 → 6+5=11→2; 10−2 = Kua 8 (Check: 11−3 = 8)",
         birthPillarLabel: {
-          en: "1995 Yin Wood Pig (乙亥 / Ất Hợi) · Na Yin: Mountain-Top Fire (山頭火)",
-          vi: "1995 Ất Hợi (Âm Mộc · Lợn Rừng) · Nạp Âm: Sơn Đầu Hỏa (山頭火)"
+          en: "1965 Yin Wood Snake (乙巳 / Ất Tỵ) · Li Chun Verified Feb 4, 1965 (00:46 UTC)",
+          vi: "1965 Ất Tỵ (Âm Mộc · Rắn) · Xác Thực Lập Xuân 04/02/1965 (08:46 CST)"
         },
         synergySummary: {
-          en: "Elemental Synergy: Water (Kua 1) directly nourishes Wood (1995 Birth Element), while Indian Lo Shu honors Mulank 2 + Bhagyank 5 as the auspicious “Mother & Son” alliance for intuition, advisory, banking, and real estate. In 2027, the Yin Fire Goat forms a supportive Half Wood Three-Harmony triad with her 1995 Pig!",
-          vi: "Tương Sinh Ngũ Hành: Thủy (Kua 1) sinh trực tiếp Mộc (Bản mệnh 1995), còn Lo Shu Ấn Độ tôn vinh cặp Mulank 2 + Bhagyank 5 là tổ hợp cát tường “Mẹ & Con” cho trực giác, tư vấn, tài chính và bất động sản. Năm 2027 (Đinh Mùi) còn tạo Bán Tam Hợp Mộc nâng đỡ tuổi Ất Hợi 1995!"
+          en: "Rare Double-Win Alignment: Two of Robert’s three missing Lo Shu squares—2 (Southwest · Earth) and 8 (Northeast · Earth)—sit directly inside his Auspicious West Group palaces (SW = Sheng Qi #1 Wealth, NE = Fu Wei #4 Study)! Meanwhile, keep Southeast (Jue Ming · missing 4) serene with calm Water accents, and feed Wood 4 via a timber desk, fixed weekly ledger, and one healthy green plant in the East (draining Liu Sha).",
+          vi: "Lợi Thế Kép Hiếm Có: Hai trong ba ô Lo Shu khuyết—số 2 (Tây Nam · Thổ) và số 8 (Đông Bắc · Thổ)—nằm trọn ngay hai cung Cát Tây Tứ Mệnh (Tây Nam = Sinh Khí #1 Tài Lộc, Đông Bắc = Phục Vị #4 Nghiên Cứu)! Riêng Đông Nam (Tuyệt Mệnh · khuyết 4) giữ yên tĩnh với sắc Thủy (xanh navy/xám đá), còn Mộc số 4 được nuôi qua bàn gỗ tự nhiên, sổ kế hoạch tuần và một chậu cây xanh hướng Đông (hóa giải Lục Sát)."
         },
         colHeaders: {
           en: ["Wood · Thought", "Fire · Will", "Earth · Action"],
@@ -985,256 +909,299 @@
           vi: ["Trí tuệ", "Cảm xúc", "Thực tiễn"]
         },
         planeHighlights: [
-          { type: "col", index: 0, status: "empty", tone: "terracotta" },
-          { type: "col", index: 1, status: "complete", tone: "jade" }
+          { type: "row", index: 1, status: "complete", tone: "jade" },
+          { type: "col", index: 1, status: "complete", tone: "indigo" },
+          { type: "row", index: 2, status: "complete", tone: "gold" }
         ],
         svgFooter: {
-          en: "* Includes Mulank 2, Bhagyank 5 & Kua 1 · 9–5–1 Will Complete · 4–3–8 Thought Empty",
-          vi: "* Bao gồm Mulank 2, Bhagyank 5 & Kua 1 · Cột giữa 9–5–1 Đủ · Cột trái 4–3–8 Trống"
+          en: "* Includes +LP 5 & +Kua/Driver 8 · Complete 3–5–7 & 9–5–1 Cross · Overlay 8–1–6 Practical Complete · 0 Empty Arrows",
+          vi: "* Gồm +ĐĐ 5 & +Kua/Driver 8 · Đủ Chữ Thập 3–5–7 & 9–5–1 · Lớp phủ hoàn thiện 8–1–6 · 0 Mũi Tên Trống"
         },
         completePlaneLabel: {
-          en: "Complete 9–5–1 Willpower Plane (99 · 55* · 1111*)",
-          vi: "Hoàn Chỉnh Trục Ý Chí 9–5–1 (99 · 55* · 1111*)"
+          en: "Central Cross (3–5–7 Emotional + 9–5–1 Will) & Overlay 8–1–6 Practical",
+          vi: "Chữ Thập Trung Tâm (3–5–7 Cảm Xúc + 9–5–1 Ý Chí) & Lớp Phủ 8–1–6 Thực Tiễn"
         },
         emptyPlaneLabel: {
-          en: "Empty 4–3–8 Thought/Planning Plane (0/3 — Externalize onto Paper)",
-          vi: "Trống Trục Kế Hoạch 4–3–8 (0/3 — Hiện Thực Hóa Lên Giấy)"
+          en: "0 Empty Arrows · Missing 2 (SW), 4 (SE), 8 (NE) — 1 Digit Shy of Golden 4–5–6",
+          vi: "0 Mũi Tên Trống · Khuyết 2 (TN), 4 (ĐN), 8 (ĐB) — Thiếu 1 Bước Đến Hoàng Kim 4–5–6"
         },
         cells: {
-          4: { cell: 4, display: "", noteEn: "Missing 4", noteVi: "Khuyết 4" },
-          9: { cell: 9, display: "99", noteEn: "DOB Ideals", noteVi: "Lý tưởng" },
-          2: { cell: 2, display: "2*", noteEn: "Mulank 2", noteVi: "Mulank 2" },
-          3: { cell: 3, display: "", noteEn: "Empty 3", noteVi: "Trống 3" },
-          5: { cell: 5, display: "55*", noteEn: "DOB+Bhag 5", noteVi: "NS+Bhag 5" },
-          7: { cell: 7, display: "", noteEn: "Empty 7", noteVi: "Trống 7" },
-          8: { cell: 8, display: "", noteEn: "Empty 8", noteVi: "Trống 8" },
-          1: { cell: 1, display: "1111*", noteEn: "DOB+Kua 1", noteVi: "NS+Kua 1" },
-          6: { cell: 6, display: "6", noteEn: "Helpful 6", noteVi: "Quý nhân 6" }
+          4: { cell: 4, display: "", noteEn: "Missing 4 (Wood)", noteVi: "Khuyết 4 (Mộc)" },
+          9: { cell: 9, display: "9", noteEn: "DOB Vision", noteVi: "Tầm nhìn 9" },
+          2: { cell: 2, display: "", noteEn: "Missing 2 (Earth)", noteVi: "Khuyết 2 (Thổ)" },
+          3: { cell: 3, display: "3", noteEn: "DOB Creative", noteVi: "Sáng tạo 3" },
+          5: { cell: 5, display: "55*", noteEn: "DOB + LP 5", noteVi: "NS + ĐĐ 5" },
+          7: { cell: 7, display: "7", noteEn: "DOB Depth", noteVi: "Chiều sâu 7" },
+          8: { cell: 8, display: "8*", noteEn: "+Kua/Drv 8", noteVi: "+Kua/Drv 8" },
+          1: { cell: 1, display: "11", noteEn: "Double-11", noteVi: "Cặp đôi 11" },
+          6: { cell: 6, display: "6", noteEn: "Steward 6", noteVi: "Bảo trợ 6" }
         },
         directions: [
-          { code: "SE", dirEn: "Southeast", dirVi: "Đông Nam", star: "Sheng Qi", starSubEn: "#1 Wealth/Desk", starSubVi: "#1 Sinh Khí", useEn: "Primary Desk Facing — #1 Supreme Auspicious (Yang Wood): career momentum, mentors & income growth.", useVi: "Hướng bàn làm việc #1 — Sinh Khí (Dương Mộc): thăng tiến sự nghiệp, quý nhân và tài lộc.", auspicious: true, rank: 1 },
-          { code: "E", dirEn: "East", dirVi: "Đông", star: "Tian Yi", starSubEn: "Health/Bed", starSubVi: "Thiên Y", useEn: "Primary Bed Headboard (Yang Earth): deep physical recovery, steadiness & supportive allies.", useVi: "Hướng đầu giường ngủ — Thiên Y (Dương Thổ): phục hồi sức khỏe, an tâm và gặp thầy gặp thuốc.", auspicious: true, rank: 2 },
-          { code: "S", dirEn: "South", dirVi: "Nam", star: "Yan Nian", starSubEn: "Love/Poise", starSubVi: "Diên Niên", useEn: "Dining, Living & Couples Alignment (Yang Metal): long-term relational harmony & executive poise.", useVi: "Phòng khách, bàn ăn & tình cảm — Diên Niên (Dương Kim): gắn kết bền lâu và phong thái vững vàng.", auspicious: true, rank: 3 },
-          { code: "N", dirEn: "North", dirVi: "Bắc", star: "Fu Wei", starSubEn: "Study/Calm", starSubVi: "Phục Vị", useEn: "Quiet Study & Meditation (Yin Wood): reading, journaling, and settling Master 11 mental static.", useVi: "Góc đọc sách & thiền định — Phục Vị (Âm Mộc): tĩnh tâm, viết lách và làm dịu nhiễu động số 11.", auspicious: true, rank: 4 },
-          { code: "W", dirEn: "West", dirVi: "Tây", star: "Huo Hai", starSubEn: "Avoid", starSubVi: "Họa Hại", useEn: "Minor mishaps & friction — assign to storage, closets, or low-activity utility zones.", useVi: "Họa Hại — ưu tiên làm kho chứa đồ, tủ quần áo hoặc khu vực ít sinh hoạt.", auspicious: false },
-          { code: "NE", dirEn: "Northeast", dirVi: "Đông Bắc", star: "Wu Gui", starSubEn: "Avoid", starSubVi: "Ngũ Quỷ", useEn: "Five Ghosts (mental static) — avoid facing NE at your desk or bed headboard.", useVi: "Ngũ Quỷ — tránh quay mặt bàn làm việc hoặc kê đầu giường về hướng Đông Bắc.", auspicious: false },
-          { code: "NW", dirEn: "Northwest", dirVi: "Tây Bắc", star: "Liu Sha", starSubEn: "Avoid", starSubVi: "Lục Sát", useEn: "Six Killings (relational disarray) — relegate to laundry, bathroom, or utility functions.", useVi: "Lục Sát — phù hợp đặt khu vực phụ, phòng giặt hoặc nhà vệ sinh.", auspicious: false },
-          { code: "SW", dirEn: "Southwest", dirVi: "Tây Nam", star: "Jue Ming", starSubEn: "Avoid", starSubVi: "Tuyệt Mệnh", useEn: "Draining sector — avoid facing SW for work or sleep; always prioritize daylight & ergonomics first.", useVi: "Tuyệt Mệnh — tránh quay bàn làm việc/đầu giường về Tây Nam; luôn ưu tiên ánh sáng và công thái học trước tiên.", auspicious: false }
+          { code: "SW", dirEn: "Southwest (202.5°–247.5°)", dirVi: "Tây Nam (202.5°–247.5°)", star: "Sheng Qi", starSubEn: "#1 Desk/Wealth", starSubVi: "#1 Sinh Khí", useEn: "Primary Executive Desk Facing & Pivot Command Hub (2027: 6 White star; angle 218°–247.5° to avoid narrow SW1 Tai Sui). Earth/paired accents replenish missing Lo Shu 2.", useVi: "Hướng bàn làm việc #1 & Trung tâm điều hành (2027 có sao 6 Bạch; xoay 218°–247.5° tránh cung Thái Tuế hẹp). Chất liệu Thổ/đồ đôi bổ sung Lo Shu số 2.", auspicious: true, rank: 1 },
+          { code: "NW", dirEn: "Northwest (292.5°–337.5°)", dirVi: "Tây Bắc (292.5°–337.5°)", star: "Tian Yi", starSubEn: "#2 Bed/Health", starSubVi: "#2 Thiên Y", useEn: "Primary Bed Headboard & Recovery Vault — 2027 Double Synergy with auspicious annual 1 White star protecting physical vitality across PY 4.", useVi: "Hướng đầu giường chính & Phục hồi thể lực — Cộng hưởng kép 2027 cùng sao 1 Bạch cát lành bảo vệ sức bền suốt Năm CN 4.", auspicious: true, rank: 2 },
+          { code: "W", dirEn: "West (247.5°–292.5°)", dirVi: "Tây (247.5°–292.5°)", star: "Yan Nian", starSubEn: "#3 Alliances", starSubVi: "#3 Diên Niên", useEn: "Couples Bed Option, Dining Table & Key Negotiations (sit east facing West). 2027 Note: avoid noisy wall drilling/renovation in West (Three Killings).", useVi: "Hướng phòng ăn, đàm phán đối tác & tình cảm (ngồi phía Đông nhìn về Tây). Lưu ý 2027: tránh khoan đục sửa chữa ồn ào hướng Tây (Tam Sát).", auspicious: true, rank: 3 },
+          { code: "NE", dirEn: "Northeast (22.5°–67.5°)", dirVi: "Đông Bắc (22.5°–67.5°)", star: "Fu Wei", starSubEn: "#4 Study/Gen", starSubVi: "#4 Phục Vị", useEn: "Deep-Work Writing Desk & Monthly Financial Ledger (personal Gen palace; stone/quartz cue replenishes Lo Shu 8). 2027 Note: keep undisturbed from heavy construction (Year Breaker).", useVi: "Góc viết lách sâu & Sổ tài chính hằng tháng (bản cung Quẻ Cấn; đá thạch anh/gốm bổ sung Lo Shu 8). Lưu ý 2027: không động thổ/sửa lớn hướng ĐB (Tuế Phá).", auspicious: true, rank: 4 },
+          { code: "S", dirEn: "South (157.5°–202.5°)", dirVi: "Nam (157.5°–202.5°)", star: "Huo Hai", starSubEn: "Avoid (Metal)", starSubVi: "Họa Hại", useEn: "Mildest inauspicious (Earth star: minor administrative drag) — assign to pantry or utility; drain gently with Metal (white, gray, brass).", useVi: "Họa Hại (sao Thổ: chậm trễ nhỏ) — bố trí kho, tủ phụ; tiết giảm nhẹ nhàng bằng hành Kim (trắng, xám, đồng).", auspicious: false },
+          { code: "E", dirEn: "East (67.5°–112.5°)", dirVi: "Đông (67.5°–112.5°)", star: "Liu Sha", starSubEn: "Avoid (Wood)", starSubVi: "Lục Sát", useEn: "Moderate inauspicious (Water star: office politics/distractions) — drain peacefully with one thriving green indoor plant (Wood), which also feeds missing 4!", useVi: "Lục Sát (sao Thủy: thị phi/phân tâm) — hóa giải êm ái bằng một chậu cây xanh tươi (Mộc), đồng thời nuôi dưỡng năng lượng số 4 khuyết!", auspicious: false },
+          { code: "N", dirEn: "North (337.5°–22.5°)", dirVi: "Bắc (337.5°–22.5°)", star: "Wu Gui", starSubEn: "Avoid (Earth)", starSubVi: "Ngũ Quỷ", useEn: "Severe inauspicious (Fire star: sudden friction/mistrust) — keep bed headboard and stove away from North; drain steadily with Earth (ceramic, stone, beige).", useVi: "Ngũ Quỷ (sao Hỏa: xung đột bất ngờ) — tránh kê đầu giường/bếp hướng Bắc; tiết giảm ổn định bằng hành Thổ (gốm, đá, màu be ấm).", auspicious: false },
+          { code: "SE", dirEn: "Southeast (112.5°–157.5°)", dirVi: "Đông Nam (112.5°–157.5°)", star: "Jue Ming", starSubEn: "Avoid (Water)", starSubVi: "Tuyệt Mệnh", useEn: "Most severe (Metal star) — never face SE for desk or bed; assign to tidy storage/bath and drain with calm Water (navy/slate textiles), excluding Metal.", useVi: "Tuyệt Mệnh (sao Kim) — tuyệt đối tránh quay bàn làm việc/đầu giường về ĐN; giữ gọn làm kho/nhà tắm và tiết giảm bằng Thủy (xanh navy/xám đá), bỏ đồ Kim loại.", auspicious: false }
         ],
         spatialNote: {
-          en: "Practical Framing: Pair SE/E/S/N spatial orientation with calm Water & living Wood textures (plants, wood grain, blues, greens, whites)—always prioritizing natural daylight, fresh air, and ergonomics first.",
-          vi: "Ứng dụng thực tế: Kết hợp hướng Đông Nam/Đông/Nam/Bắc cùng chất liệu Thủy & Mộc dịu mắt (cây xanh, gỗ tự nhiên, xanh lam, xanh lá, trắng)—luôn đặt ánh sáng tự nhiên, thông gió và công thái học lên hàng đầu."
+          en: "Form School First: Solid wall behind chair and headboard, clear doorway sightline, natural light, and clean airflow always precede compass tuning.",
+          vi: "Ưu Tiên Loan Đầu Trước: Tựa lưng tường vững cho ghế và giường, tầm nhìn thoáng ra cửa, ánh sáng tự nhiên và thông gió tốt luôn đứng trước việc xoay hướng la bàn."
         }
       }
     },
     mastersAndKarmic: {
       subtitle: {
-        en: "Master 11/2 is her signature lifetime frequency—supercharged in 2027 as she enters a 27-year Master 11/2 Productive Cycle—while Master 22/4 awakens in 2030 to bridge her missing 4.",
-        vi: "Bậc Thầy 11/2 là tần số chủ đạo suốt đời của Kiều An—bùng sáng từ 2027 khi bước vào 27 năm Giai đoạn Kiến tạo 11/2—còn Bậc Thầy 22/4 trỗi dậy năm 2030 để xây cầu cho số 4."
+        en: "ROBERT encodes a rare 11–22–33 Master Triad inside a single given name—culminating in Daily Personality Master 33/6—balanced by three high-leverage Karmic Debt mastery keys (14/5, 13/4, 16/7).",
+        vi: "Tên chính ROBERT mang bộ ba Bậc Thầy cực hiếm 11–22–33—đỉnh điểm ở Nhân Cách Hằng Ngày 33/6—được cân bằng bởi ba chìa khóa Nợ Nghiệp đòn bẩy cao (14/5, 13/4, 16/7)."
       },
-      masterOrder: ["11", "22"],
+      masterOrder: ["33", "22", "11"],
       masters: {
-        "11": {
-          compound: "11/2",
-          root: 2,
-          auditId: "birthday-sun",
+        "33": {
+          compound: "33/6",
+          root: 6,
+          auditId: "personality-daily",
           tone: "indigo",
-          shortLabel: { en: "Illuminator", vi: "Khai Sáng" },
+          shortLabel: { en: "Teacher", vi: "Bậc Thầy Dẫn Dắt" },
           en: {
-            name: "Master Illuminator (11/2)",
-            locations: "Birthday 11/2 · 2nd Productive Period (2027–2053) · Vacillating Mode (38/11) · Daily AN Maturity Activation (5+6=11) · NGUYEN AN Expr (11/2) · 2027 UY · 2028 PY · Oct 2027 PM",
-            lowTitle: "0% · Grounded Daily Anchor (Root 2)",
-            lowGuidance: "Protect nervous-system calm: step away from constant notifications, choose unhurried 1-on-1 conversations, hydrate, and honor Root 2’s quiet diplomacy before reacting.",
-            midTitle: "50% · Balanced Synthesis (2 ↔ 11)",
-            midGuidance: "Channel your rapid room-reading radar into creative direction, strategy, or brand intuition—letting calm 2 listening keep 11’s lightning clear and collaborative.",
-            highTitle: "100% · High-Voltage Octave (Master 11)",
-            highGuidance: "Step onto the 2027 stage as an inspiring visionary and cultural bridge: your prescient sense of timing, beauty, and human truth illuminates rooms effortlessly when anchored by daily 4 habits."
+            name: "Master Teacher & Steward (33/6)",
+            locations: "First Name ROBERT Total (33) · Daily Personality ROBERT D BECKER (22+4+7 = 33/6) · 2029 Unreduced Personal Year (33/6)",
+            lowTitle: "0% · Grounded Daily Anchor (Root 6)",
+            lowGuidance: "Protect simple domestic harmony and honest boundaries: say no cleanly to unaligned emergencies so your generosity always flows from genuine fullness rather than duty.",
+            midTitle: "50% · Balanced Synthesis (6 ↔ 33)",
+            midGuidance: "Step comfortably into advisory leadership, executive mentorship, and family stewardship—using your calm Balance 15/6 composure to steady high-stakes rooms.",
+            highTitle: "100% · High-Voltage Octave (Master 33)",
+            highGuidance: "Radiate the crown octave of ROBERT D BECKER: guiding leaders and enterprises through reinvention with discriminating love, zero ego martyrdom, and lasting institutional impact (peaking in 2029!)."
           },
           vi: {
-            name: "Người Khai Sáng Bậc Thầy (11/2)",
-            locations: "Ngày Sinh 11/2 · Giai Đoạn Kiến Tạo 27 năm (2027–2053) · Chế độ Dao động (38/11) · Kích hoạt AN (5+6=11) · Sứ mệnh NGUYEN AN (11/2) · Năm TG 2027 · Năm CN 2028",
-            lowTitle: "0% · Điểm Neo Thường Nhật (Số Gốc 2)",
-            lowGuidance: "Bảo vệ sự êm dịu của hệ thần kinh: tách khỏi màn hình và tin nhắn dày đặc, ưu tiên trò chuyện sâu 1-1 và lắng nghe nhịp ngoại giao nhẹ nhàng của số 2.",
-            midTitle: "50% · Nhịp Điều Hòa Cân Bằng (2 ↔ 11)",
-            midGuidance: "Đưa khả năng đọc vị xu hướng và tâm lý người đối diện vào chiến lược thương hiệu, thiết kế hoặc tư vấn—dùng sự tinh tế của số 2 để làm sáng rõ tia chớp trực giác số 11.",
-            highTitle: "100% · Quãng Cao Áp Khai Sáng (Bậc Thầy 11)",
-            highGuidance: "Tỏa sáng từ năm 2027 trong vai trò người dẫn nhịp và truyền cảm hứng: cảm quan nhạy bén về thời điểm, cái đẹp và lòng người sẽ tạo sức hút tự nhiên khi được neo bằng thói quen số 4."
+            name: "Bậc Thầy Cố Vấn & Bảo Trợ (33/6)",
+            locations: "Tổng Tên Chính ROBERT (33) · Nhân Cách Hằng Ngày ROBERT D BECKER (22+4+7 = 33/6) · Năm Cá Nhân 2029 Chưa Rút Gọn (33/6)",
+            lowTitle: "0% · Điểm Neo Thường Nhật (Số Gốc 6)",
+            lowGuidance: "Giữ tổ ấm hài hòa và ranh giới rõ ràng: từ chối khéo những việc khẩn cấp ngoài trọng tâm để lòng tốt luôn xuất phát từ sự sung mãn chứ không phải gánh nặng.",
+            midTitle: "50% · Nhịp Điều Hòa Cân Bằng (6 ↔ 33)",
+            midGuidance: "Đảm nhận tự nhiên vai trò cố vấn chiến lược, người dẫn dắt và trụ cột tin cậy—dùng sự điềm tĩnh của Số Cân Bằng 15/6 để trấn an những bàn đàm phán lớn.",
+            highTitle: "100% · Quãng Cao Áp Dẫn Dắt (Bậc Thầy 33)",
+            highGuidance: "Tỏa sáng quãng đỉnh cao của ROBERT D BECKER: dẫn dắt con người và doanh nghiệp vượt qua chuyển đổi bằng tình yêu thương tỉnh thức, không tự hy sinh cực đoan (đỉnh điểm năm 2029!)."
           }
         },
         "22": {
           compound: "22/4",
           root: 4,
-          auditId: "forecast-cycles",
+          auditId: "expression-daily",
           tone: "gold",
           shortLabel: { en: "Builder", vi: "Kiến Tạo" },
           en: {
             name: "Master Builder (22/4)",
-            locations: "2030 Personal Year (Age 35 · Master Day 11 kept: 6+11+5 = 22/4) · Nov 2027 Universal Month (11+11 = 22/4)",
+            locations: "ROBERT Consonants (22) · Chaldean ROBERT (22/4) · 3rd Pinnacle (Ages 41–49, 2006–2014) · 2027 Latent 11+11=22 Harmonic",
             lowTitle: "0% · Grounded Daily Anchor (Root 4)",
-            lowGuidance: "Honor simple, repeatable foundations: one clear morning checklist, clean financial tracking, and finishing one priority block before opening the next exciting idea.",
+            lowGuidance: "Honor one fixed morning routine, one clean monthly cash-flow sheet, and finishing foundational deliverables cleanly without shortcuts (Bridge 4 & 2027 PY 4).",
             midTitle: "50% · Balanced Synthesis (4 ↔ 22)",
-            midGuidance: "Treat 2027–2029 as the architectural studio preparing for 2030: document playbooks, standardize workflows, and build repeatable craft around your best 5/11 gifts.",
+            midGuidance: "Translate decades of 3rd-Pinnacle 22/4 executive lessons into lean, repeatable advisory frameworks—verifying every adviser’s facts cleanly (Chaldean 22 caution).",
             highTitle: "100% · High-Voltage Octave (Master 22)",
-            highGuidance: "At age 35 (2030), Master 22/4 meets your 13/4 Expression and Essence 13/4—the golden window to scale a visionary concept into an enduring institution or flagship brand."
+            highGuidance: "Harness 2027’s latent Sun 11 + UY 11 = 22 harmonic to forge the steel chassis of your Chariot—turning visionary 45/9 ideas into scalable, durable structures."
           },
           vi: {
             name: "Kiến Trúc Sư Bậc Thầy (22/4)",
-            locations: "Năm Cá Nhân 2030 (Tuổi 35 · giữ Ngày 11: 6+11+5 = 22/4) · Tháng Thế Giới 11/2027 (11+11 = 22/4)",
+            locations: "Phụ Âm ROBERT (22) · Chaldean ROBERT (22/4) · Đỉnh Cao 3 (Tuổi 41–49, 2006–2014) · Cộng Hưởng Ẩn 2027 (11+11=22)",
             lowTitle: "0% · Điểm Neo Thường Nhật (Số Gốc 4)",
-            lowGuidance: "Tôn trọng những nền nếp đơn giản mà bền: một danh sách 3 việc cốt lõi buổi sáng, sổ sách tài chính rõ ràng và hoàn tất trọn vẹn từng khối việc trước khi mở ý tưởng mới.",
+            lowGuidance: "Giữ một khung giờ sáng cố định, một bảng dòng tiền gọn gàng mỗi tháng và hoàn tất trọn vẹn nền móng không đi đường tắt (Cầu nối 4 & Năm CN 2027).",
             midTitle: "50% · Nhịp Điều Hòa Cân Bằng (4 ↔ 22)",
-            midGuidance: "Xem giai đoạn 2027–2029 là xưởng chuẩn bị bản vẽ cho năm 2030: quy chuẩn hóa quy trình, đóng gói tri thức và xây hệ thống vận hành quanh thế mạnh 5/11.",
+            midGuidance: "Đóng gói kinh nghiệm điều hành từ Đỉnh Cao 3 (22/4) thành quy trình cố vấn tinh gọn, dễ lặp lại—và luôn kiểm chứng dữ kiện thực tế kỹ lưỡng (lưu ý Chaldean 22).",
             highTitle: "100% · Quãng Cao Áp Kiến Tạo (Bậc Thầy 22)",
-            highGuidance: "Ở tuổi 35 (năm 2030), Bậc Thầy 22/4 giao thoa cùng Sứ Mệnh 13/4 và Tinh Chất 13/4—thời khắc vàng để biến tầm nhìn sáng tạo thành thương hiệu hoặc sự nghiệp trường tồn."
+            highGuidance: "Tận dụng cộng hưởng ẩn Thái Độ 11 + Năm TG 11 = 22 trong năm 2027 để rèn khung thép cho Cỗ Xe Chuyển Đổi—biến tầm nhìn 45/9 thành cấu trúc trường tồn."
+          }
+        },
+        "11": {
+          compound: "11/2",
+          root: 2,
+          auditId: "birthday-sun",
+          tone: "jade",
+          shortLabel: { en: "Illuminator", vi: "Khai Sáng" },
+          en: {
+            name: "Master Illuminator (11/2)",
+            locations: "ROBERT Vowels (11) · Sun Attitude (11/2) · 1st & 2nd Pinnacles (Ages 0–40) · 2027 Universal Year (11/2) · Jul 2027 PM (11/2) · Age 65 Essence (11/2)",
+            lowTitle: "0% · Grounded Daily Anchor (Root 2)",
+            lowGuidance: "Use Hidden Passion 2’s diplomatic listening and a 3-second pause before replying—letting calm patience prevent nervous static.",
+            midTitle: "50% · Balanced Synthesis (2 ↔ 11)",
+            midGuidance: "Align your intuitive radar with 2027’s cooperative Universal Year 11/2 to spot high-trust joint ventures, mentors, and strategic alliances (peaking July 2027).",
+            highTitle: "100% · High-Voltage Octave (Master 11)",
+            highGuidance: "Synthesize forty years of Master 11 Pinnacle training into effortless room-reading and visionary counsel—turning flashes of insight into concrete action steps."
+          },
+          vi: {
+            name: "Người Khai Sáng Bậc Thầy (11/2)",
+            locations: "Nguyên Âm ROBERT (11) · Thái Độ (11/2) · Đỉnh Cao 1 & 2 (Tuổi 0–40) · Năm TG 2027 (11/2) · Tháng 7/2027 (11/2) · Tinh Chất Tuổi 65 (11/2)",
+            lowTitle: "0% · Điểm Neo Thường Nhật (Số Gốc 2)",
+            lowGuidance: "Phát huy khả năng lắng nghe ngoại giao của Đam mê 2 cùng khoảng dừng 3 giây trước khi trả lời—giữ hệ thần kinh êm dịu, sáng suốt.",
+            midTitle: "50% · Nhịp Điều Hòa Cân Bằng (2 ↔ 11)",
+            midGuidance: "Hòa nhịp trực giác vào Năm Thế Giới hợp tác 11/2 (2027) để nhận diện chuẩn xác đối tác chiến lược và liên minh tin cậy (nổi bật vào Tháng 7/2027).",
+            highTitle: "100% · Quãng Cao Áp Khai Sáng (Bậc Thầy 11)",
+            highGuidance: "Chưng cất bốn thập kỷ rèn luyện qua hai Đỉnh Cao 11 thành khả năng đọc vị sắc bén—chuyển hóa từng tia sáng trực giác thành bước đi thực tế rõ ràng."
           }
         }
       },
       natalAuditHeading: {
-        en: "Birthdate vs. Name Karmic Audit — Clear Methodological Separation",
-        vi: "Kiểm Chứng Nợ Nghiệp Ngày Sinh & Tên — Tách Bạch Rõ Ràng"
+        en: "High-Leverage Mastery Tests — Karmic Debts (14/5 · 13/4 · 16/7) & Chaldean 19/1 Contrast",
+        vi: "Các Bài Thi Đòn Bẩy Cao — Nợ Nghiệp (14/5 · 13/4 · 16/7) & Đối Chiếu Chaldean 19/1"
       },
       natalAuditBody: {
-        en: "Her natal birthdate (1995-06-11) carries ZERO intrinsic Karmic Debts when Master 11 is preserved (23/5, 32/5, 2012/5, Day 11/2, Sun 17/8). Her primary growth arena enters through Birth Expression 13/4 and Birth Personality 16/7 (or 14/5 under Y=Consonant)—empowering invitations to trade shortcuts and armor for durable mastery and authenticity.",
-        vi: "Ngày sinh 11/06/1995 hoàn toàn KHÔNG có Nợ Nghiệp gốc khi giữ nguyên Bậc Thầy 11 (23/5, 32/5, 2012/5, Ngày 11/2, Thái độ 17/8). Các điểm rèn luyện chính nằm ở Sứ Mệnh 13/4 và Nhân Cách 16/7 (hoặc 14/5 nếu Y=Phụ âm)—những lời mời gọi tích cực để đổi sự vội vàng và lớp vỏ phòng thủ lấy bản lĩnh bền vững."
+        en: "Audited transparently across Robert’s core numbers, name segments, and 2027–2029 timing: Karmic Debts are never punitive fate—they are recurring mastery levers that yield outsized sovereignty when met directly with chosen limits (14/5), zero-shortcut craft (13/4), and voluntary ego pruning (16/7).",
+        vi: "Kiểm chứng minh bạch trên lõi số, từng phần tên và vận trình 2027–2029: Nợ Nghiệp không bao giờ là định mệnh trừng phạt—mà là đòn bẩy trưởng thành mang lại tự chủ vượt trội khi đối diện thẳng bằng giới hạn tự chọn (14/5), làm chuẩn không đi tắt (13/4) và buông bỏ bản ngã chủ động (16/7)."
       },
       karmicDebts: [
         {
-          compound: "13/4",
-          tierEn: "Primary Core · Expression & 2030 Convergence",
-          tierVi: "Cốt Lõi Chính · Sứ Mệnh & Hội Tụ 2030",
-          auditId: "expression-birth",
+          compound: "14/5",
+          tierEn: "Primary Core · Life Path, Maturity & 2028 PY",
+          tierVi: "Cốt Lõi Chính · Đường Đời, Trưởng Thành & Năm 2028",
+          auditId: "life-path",
           en: {
-            archetype: "The Builder’s Mandate (Zero Shortcuts)",
-            locations: "Full Birth Name Expression (76 → 13/4) · Age 35 Essence (2030–2031) · 2030 Standard Personal Year",
-            body: "Not bad luck—a high-standards rule of craft. Whenever she tries to wing it or rush an outcome, friction forces a redo. Conversely, breaking bold 5/11 ambitions into methodical daily steps transforms 13/4 into an unstoppable engine of lasting prestige."
+            archetype: "Mastery of Chosen Limits (Structured Freedom)",
+            locations: "Life Path (14/5) · Maturity (14/5) · Rational Thought sum (6+8=14) · 2028 PY (14/5) · Oct 2027 Peak Month (14/5)",
+            body: "Install deliberate boundaries before external circumstances impose them. Practicing moderation across commitments, energy, and appetites turns agile 5 versatility into compounding leverage—especially during Oct 2027 and full-throttle 2028."
           },
           vi: {
-            archetype: "Mệnh Lệnh Kiến Tạo (Không Đi Đường Tắt)",
-            locations: "Số Sứ Mệnh Khai Sinh (76 → 13/4) · Tinh Chất Tuổi 35 (2030–2031) · Năm Cá Nhân 2030",
-            body: "Tuyệt đối không phải vận xui—mà là tiêu chuẩn khắt khe của người thợ bậc thầy. Hễ muốn làm tắt hay đốt cháy giai đoạn, tiến độ sẽ chững lại để đòi làm kỹ hơn. Ngược lại, khi chia mục tiêu lớn thành từng bước kỷ luật mỗi ngày, 13/4 tạo nên thành tựu cực kỳ bền vững."
+            archetype: "Làm Chủ Giới Hạn Tự Chọn (Tự Do Có Kỷ Luật)",
+            locations: "Đường Đời (14/5) · Trưởng Thành (14/5) · Tổng Tư Duy Lý Trí (14) · Năm CN 2028 (14/5) · Tháng 10/2027 (14/5)",
+            body: "Chủ động thiết lập ranh giới trước khi hoàn cảnh bên ngoài buộc phải làm vậy. Điều độ trong cam kết và nhịp sống sẽ biến sự linh hoạt số 5 thành đòn bẩy sinh lời bền vững—đặc biệt vào Tháng 10/2027 và năm bứt tốc 2028."
+          }
+        },
+        {
+          compound: "13/4",
+          tierEn: "Transitional Build · Lifted by DALE→D · 2027 PY",
+          tierVi: "Chuyển Giao Kiến Thiết · Gỡ Nhờ DALE→D · Năm 2027",
+          auditId: "expression-birth",
+          en: {
+            archetype: "Mastery of No-Shortcut Execution",
+            locations: "Birth Middle DALE (13/4 — lifted by D) · 2027 Personal Year (13/4) · Sep 2027 Personal Month (13/4)",
+            body: "Focus on one core foundation at a time and honor unglamorous follow-through. Condensing DALE → D lifts active 13/4 drag from his daily signature right as 2027 PY 13/4 arrives to forge his new Chariot cleanly without shortcuts."
+          },
+          vi: {
+            archetype: "Làm Chủ Thực Thi Không Đường Tắt",
+            locations: "Tên đệm khai sinh DALE (13/4 — gỡ bằng D) · Năm CN 2027 (13/4) · Tháng 9/2027 (13/4)",
+            body: "Tập trung vào một nền móng cốt lõi tại một thời điểm và tôn trọng từng bước hoàn thiện vững chắc. Rút gọn DALE → D gỡ lực cản 13/4 khỏi chữ ký hằng ngày ngay lúc Năm CN 2027 (13/4) đến để đóng khung cỗ xe mới."
           }
         },
         {
           compound: "16/7",
-          tierEn: "Primary Core (Component) · Future 3rd Pinnacle",
-          tierVi: "Cốt Lõi (Từng Phần) · Đỉnh Cao 3 (Tuổi 41–49)",
-          auditId: "personality-birth",
+          tierEn: "Active Timing & Lineage · Ages 62–63 Essence",
+          tierVi: "Đang Kích Hoạt · Tinh Chất Tuổi 62–63 & Họ BECKER",
+          auditId: "essence-cycle",
           en: {
-            archetype: "The Phoenix of Authentic Truth",
-            locations: "Birth Personality Component (Y=Vowel: 8+1+2+5 = 16/7) · 3rd Pinnacle (Ages 41–49, 2036–2044)",
-            body: "Dissolves brittle appearances and guarded pride so genuine depth can shine. Daily name AN (`5`) immediately eases social armor, while embracing candid self-reflection prepares her smoothly for the deeply transformative 2036–2044 Pinnacle 3."
+            archetype: "Mastery of Voluntary Reinvention (Ego-Free Audit)",
+            locations: "BECKER Consonants (16/7) · Ages 62–63 Essence (Mar 2027 – Mar 2029) · Dec 2027 Month (16/7)",
+            body: "Practice proactive humility—inviting candid counsel and retiring outdated titles, illusions, or ego attachments voluntarily before upheaval forces a reset. Paired with Kua 8 stillness, 16/7 keeps 2028’s rapid expansion completely ego-proof."
           },
           vi: {
-            archetype: "Phượng Hoàng Của Sự Chân Thật",
-            locations: "Nhân Cách Từng Phần (Y=Nguyên âm: 16/7) · Đỉnh Cao 3 (Tuổi 41–49, 2036–2044)",
-            body: "Tháo gỡ những lớp vỏ phòng thủ hay kỳ vọng hình thức để trí tuệ chân thật tỏa sáng. Tên gọi AN (`5`) làm dịu ngay sự kín kẽ ban đầu, còn thói quen tự soi chiếu trung thực giúp Kiều An bước vào Đỉnh Cao 3 (2036–2044) đầy nhẹ nhõm và thăng hoa."
+            archetype: "Làm Chủ Tái Sinh Tự Nguyện (Rà Soát Không Bản Ngã)",
+            locations: "Phụ âm họ BECKER (16/7) · Tinh Chất Tuổi 62–63 (03/2027–03/2029) · Tháng 12/2027 (16/7)",
+            body: "Chủ động khiêm tốn—lắng nghe góp ý thẳng thắn và tự nguyện khép lại danh xưng hay thói quen cũ trước khi biến cố ép phải thay đổi. Đi cùng sự tĩnh tại Kua 8, 16/7 giúp cú tăng tốc 2028 hoàn toàn vững tâm, không lệch hướng."
           }
         },
         {
-          compound: "14/5",
-          tierEn: "Methodological Variant · Future Transit",
-          tierVi: "Biến Thể Học Thuật · Chu Kỳ Tuổi 38–39",
-          auditId: "life-path",
+          compound: "19/1",
+          tierEn: "East–West Chaldean Contrast Only (BECKER)",
+          tierVi: "Đối Chiếu Đông–Tây Chaldean (Họ BECKER)",
+          auditId: "chaldean-audit",
           en: {
-            archetype: "Freedom Through Temperance",
-            locations: "Single-Digit LP Variant (6+2+6 = 14/5) · Y=Consonant Personality (14/5) · Ages 38–39 Essence (2033–2035)",
-            body: "Spotlights the classic 5 lesson: real liberty comes from conscious self-regulation, not restless overextension. Choosing fewer, higher-impact commitments keeps her energy vibrant, grounded, and magnetic."
+            archetype: "“The Prince of Heaven” (Honor Through Shared Credit)",
+            locations: "Absent in Pythagorean core · Chaldean Surname BECKER (19/10/1)",
+            body: "Cheiro’s Chaldean system celebrates 19 as “The Prince of Heaven” (honor, esteem, triumph), while Western Pythagorean lore warns 19/1 against stubborn isolation. Pair natural leadership with clean delegation and generous credit-sharing."
           },
           vi: {
-            archetype: "Tự Do Qua Sự Điều Độ",
-            locations: "Biến thể Đường Đời rút gọn (14/5) · Nhân Cách Y=Phụ âm (14/5) · Tinh Chất Tuổi 38–39 (2033–2035)",
-            body: "Nhấn mạnh bài học kinh điển của số 5: tự do đích thực đến từ sự tiết chế thông minh chứ không phải ôm đồm dàn trải. Chọn ít việc nhưng chất lượng cao giúp năng lượng luôn tươi mới và bứt phá."
+            archetype: "“Hoàng Tử Thiên Đàng” (Danh Dự Qua Sẻ Chia)",
+            locations: "Không có trong lõi Pythagoras · Họ BECKER theo Chaldean (19/10/1)",
+            body: "Chaldean của Cheiro tôn vinh 19 là “Hoàng Tử Thiên Đàng” (uy tín, vinh quang, thắng lợi), còn Pythagoras nhắc tránh sự cô độc cố chấp. Hãy kết hợp uy thế lãnh đạo tự nhiên với ủy quyền sáng suốt và chia sẻ công trạng hào phóng."
           }
         }
       ]
     },
     temporal: {
       kicker: {
-        en: "Section 06 · Macro & Micro Clocks (1995–2067)",
-        vi: "Phần 06 · Dòng Thời Gian & Chu Kỳ Chữ Cái (1995–2067)"
+        en: "Section 06 · Macro & Micro Clocks (1965–2045)",
+        vi: "Phần 06 · Dòng Thời Gian & Chu Kỳ Chữ Cái (1965–2045)"
       },
       subtitle: {
-        en: "Scrub from birth through age 72 to see her 2026–2027 multi-cycle pivot: entering her 27-year Master 11/2 Productive Period & Doubled Pinnacle 8 inside a 4-year Essence 15/6 plateau.",
-        vi: "Kéo thanh tuổi từ 0 đến 72 để quan sát bước ngoặt đa chu kỳ 2026–2027: mở đầu 27 năm Giai đoạn Kiến tạo 11/2 và Đỉnh Cao 8 thứ hai trên nền 4 năm Tinh Chất 15/6."
+        en: "Scrub from birth through age 80 to explore his rare triple-Master Pinnacle ascent (11 → 11 → 22), active Fourth Pinnacle 6, Harvest Cycle 21/3 (2024+), and Ages 60–66 Essence Transits.",
+        vi: "Kéo thanh tuổi từ 0 đến 80 để theo dõi chuỗi ba Đỉnh Cao Bậc Thầy hiếm có (11 → 11 → 22), Đỉnh Cao 6 đang hoạt động, Giai đoạn Thu hoạch 21/3 (từ 2024) và Chuyển vận Tinh Chất tuổi 60–66."
       },
-      maxAge: 72,
-      ageTicks: [0, 10, 20, 31, 40, 49, 58, 72],
-      essenceBandStartAge: 31,
-      essenceBandEndAge: 35,
-      essenceBandLabel: "15/6 → 13/4",
+      maxAge: 80,
+      ageTicks: [0, 15, 31, 40, 49, 59, 62, 70, 80],
+      essenceBandStartAge: 61,
+      essenceBandEndAge: 66,
+      essenceBandLabel: "17/8 → 16/7 → 12/3 → 11/2",
       preEssenceBarLabel: {
-        en: "Ages 0–30 · Formative 6 & Age-30 Master 11",
-        vi: "Tuổi 0–30 · Hình thành 6 & Tuổi 30 Bậc Thầy 11"
+        en: "Ages 0–60 · Triple Master Pinnacles (11→11→22) → Harvest 21/3 (Age 59)",
+        vi: "Tuổi 0–60 · Ba Đỉnh Cao Bậc Thầy (11→11→22) → Thu Hoạch 21/3 (Tuổi 59)"
       },
       essenceTableHeading: {
-        en: "Progressive Letter Transits & Essence Cycles (Ages 28–42 · 2023–2038)",
-        vi: "Bảng Chuyển Vận Chữ Cái & Chu Kỳ Tinh Chất (Tuổi 28–42 · 2023–2038)"
+        en: "Progressive Letter Transits & Essence Cycles (Ages 60–66 · 2025–2032)",
+        vi: "Bảng Chuyển Vận Chữ Cái & Chu Kỳ Tinh Chất (Tuổi 60–66 · 2025–2032)"
       },
       essenceTableNote: {
-        en: "Switch Cultural (AN/THIKIEU/NGUYEN) ↔ Compound (KIEUAN/THI/NGUYEN) above — watch both systems CONVERGE at Ages 38–40 (14/5 & 20/2)!",
-        vi: "Chuyển đổi giữa Tên Chính (AN/THIKIEU/NGUYEN) và Tên Ghép (KIEUAN/THI/NGUYEN) phía trên — cả hai hệ HỘI TỤ tại Tuổi 38–40 (14/5 & 20/2)!"
+        en: "Toggle Classical Birth Blueprint (ROBERT / DALE / BECKER) ↔ Daily Undertone Overlay (ROBERT / D / BECKER) above to inspect the D(4) harmonic (15/6 at 62–63 & Master 11 at 64)!",
+        vi: "Chuyển đổi giữa Bản Khai Sinh Chuẩn (ROBERT / DALE / BECKER) ↔ Lớp Phủ Hằng Ngày (ROBERT / D / BECKER) phía trên để xem cộng hưởng D(4) (15/6 tuổi 62–63 & Bậc Thầy 11 tuổi 64)!"
       },
       presets: [
-        { age: 30, en: "Age 30 (Master 11)", vi: "Tuổi 30 (Bậc Thầy 11)" },
-        { age: 31, en: "Age 31 (Now · Dec 2026)", vi: "Tuổi 31 (Hiện tại · 12/2026)" },
-        { age: 32, en: "Age 32 (2027 Pivot)", vi: "Tuổi 32 (Bước ngoặt 2027)" },
-        { age: 35, en: "Age 35 (2030 · 13/4 & 22/4)", vi: "Tuổi 35 (2030 · 13/4 & 22/4)" },
-        { age: 37, en: "Age 37 (G7 Grounding)", vi: "Tuổi 37 (Chuyển G7 Vững)" },
-        { age: 42, en: "Age 42 (16/7 Sync)", vi: "Tuổi 42 (Khớp 16/7)" }
+        { age: 32, en: "Age 32 (Prod 17/8)", vi: "Tuổi 32 (Kiến tạo 17/8)" },
+        { age: 45, en: "Age 45 (Pin 22/4)", vi: "Tuổi 45 (Đỉnh 22/4)" },
+        { age: 59, en: "Age 59 (Harvest 21/3)", vi: "Tuổi 59 (Thu hoạch 21/3)" },
+        { age: 61, en: "Age 61 (Now · Dec 2026)", vi: "Tuổi 61 (Hiện tại · 12/2026)" },
+        { age: 62, en: "Age 62 (2027 · Ess 16/7)", vi: "Tuổi 62 (2027 · TC 16/7)" },
+        { age: 64, en: "Age 64 (2029 · Ess 12/3)", vi: "Tuổi 64 (2029 · TC 12/3)" }
       ],
       transitConfig: {
         cultural: {
           label: {
-            en: "Functional Vietnamese (AN / THIKIEU / NGUYEN)",
-            vi: "Chuẩn Tên Việt (AN / THIKIEU / NGUYEN)"
+            en: "Classical Birth Blueprint (ROBERT / DALE / BECKER)",
+            vi: "Bản Khai Sinh Chuẩn (ROBERT / DALE / BECKER)"
           },
           physical: [
-            { letter: "A", value: 1 },
-            { letter: "N", value: 5 }
+            { letter: "R", value: 9 },
+            { letter: "O", value: 6 },
+            { letter: "B", value: 2 },
+            { letter: "E", value: 5 },
+            { letter: "R", value: 9 },
+            { letter: "T", value: 2 }
           ],
           mental: [
-            { letter: "T", value: 2 },
-            { letter: "H", value: 8 },
-            { letter: "I", value: 9 },
-            { letter: "K", value: 2 },
-            { letter: "I", value: 9 },
-            { letter: "E", value: 5 },
-            { letter: "U", value: 3 }
+            { letter: "D", value: 4 },
+            { letter: "A", value: 1 },
+            { letter: "L", value: 3 },
+            { letter: "E", value: 5 }
           ],
           spiritual: [
-            { letter: "N", value: 5 },
-            { letter: "G", value: 7 },
-            { letter: "U", value: 3 },
-            { letter: "Y", value: 7 },
+            { letter: "B", value: 2 },
             { letter: "E", value: 5 },
-            { letter: "N", value: 5 }
+            { letter: "C", value: 3 },
+            { letter: "K", value: 2 },
+            { letter: "E", value: 5 },
+            { letter: "R", value: 9 }
           ]
         },
         literal: {
           label: {
-            en: "Compound Given (KIEUAN / THI / NGUYEN)",
-            vi: "Tên Ghép (KIEUAN / THI / NGUYEN)"
+            en: "Daily Undertone Overlay (ROBERT / D / BECKER)",
+            vi: "Lớp Phủ Hằng Ngày (ROBERT / D / BECKER)"
           },
           physical: [
-            { letter: "K", value: 2 },
-            { letter: "I", value: 9 },
+            { letter: "R", value: 9 },
+            { letter: "O", value: 6 },
+            { letter: "B", value: 2 },
             { letter: "E", value: 5 },
-            { letter: "U", value: 3 },
-            { letter: "A", value: 1 },
-            { letter: "N", value: 5 }
+            { letter: "R", value: 9 },
+            { letter: "T", value: 2 }
           ],
           mental: [
-            { letter: "T", value: 2 },
-            { letter: "H", value: 8 },
-            { letter: "I", value: 9 }
+            { letter: "D", value: 4 }
           ],
           spiritual: [
-            { letter: "N", value: 5 },
-            { letter: "G", value: 7 },
-            { letter: "U", value: 3 },
-            { letter: "Y", value: 7 },
+            { letter: "B", value: 2 },
             { letter: "E", value: 5 },
-            { letter: "N", value: 5 }
+            { letter: "C", value: 3 },
+            { letter: "K", value: 2 },
+            { letter: "E", value: 5 },
+            { letter: "R", value: 9 }
           ]
         }
       },
@@ -1243,35 +1210,35 @@
           id: 1,
           start: 0,
           end: 31,
-          num: "6",
-          years: "1995–2026",
-          nameEn: "Formative Period (Month 06)",
-          nameVi: "Giai Đoạn Hình Thành (Tháng 06)",
-          descEn: "Rooted in family expectations, aesthetic curiosity, and early lessons around balancing personal freedom (5) with loyal responsibility (6).",
-          descVi: "Gắn với nền tảng gia đình, gu thẩm mỹ và những bài học đầu đời về cân bằng tự do cá nhân (5) với trách nhiệm thân tình (6)."
+          num: "3",
+          years: "1965–1996",
+          nameEn: "Formative Period (Month 03)",
+          nameVi: "Giai Đoạn Hình Thành (Tháng 03)",
+          descEn: "Social agility, imagination, creative exploration, and learning to channel verbal energy and curiosity without scattering.",
+          descVi: "Sự linh hoạt xã hội, trí tưởng tượng phong phú, thử nghiệm sáng tạo và bài học định hướng năng lượng giao tiếp không bị dàn trải."
         },
         {
           id: 2,
-          start: 31,
+          start: 32,
           end: 58,
-          num: "11/2",
-          years: "2027–2053",
-          isHighlight: true,
-          nameEn: "Productive Period (Day 11 — ENTERING NOW)",
-          nameVi: "Giai Đoạn Kiến Tạo (Ngày 11 — ĐANG MỞ RA)",
-          descEn: "A 27-year Master 11/2 ascent! Both the 36−LP rule (age 31) and Decoz’s PY-1 rule converge on 2027, governed by the classical principle “inspiration received, revelation owed”—channeling intuitive brilliance into visible leadership and strategic partnerships.",
-          descVi: "Hành trình 27 năm mang tần số Bậc Thầy 11/2! Cả quy tắc 36−ĐĐ (tuổi 31) lẫn quy tắc Năm CN 1 của Decoz đều hội tụ ngay năm 2027, vận hành theo nguyên lý cổ điển “nhận cảm hứng thì phải trao ánh sáng”—chuyển hóa trực giác thành dẫn dắt và hợp tác đỉnh cao."
+          num: "17/8",
+          years: "1997–2023",
+          nameEn: "Productive Period (Day 17 → 8)",
+          nameVi: "Giai Đoạn Kiến Tạo (Ngày 17 → 8)",
+          descEn: "27-year executive climb (PY 1 entry in 1997 at age 32): commercial risk, financial testing, leadership authority, and earning durable stature.",
+          descVi: "27 năm đỉnh cao thực chiến (mở từ Năm CN 1 năm 1997, tuổi 32): tôi luyện bản lĩnh kinh doanh, thử thách tài chính và dựng vị thế bền vững."
         },
         {
           id: 3,
-          start: 58,
-          end: 72,
-          num: "24/6",
-          years: "2054+",
-          nameEn: "Harvest Period (Year 1995 → 24/6)",
-          nameVi: "Giai Đoạn Thu Hoạch (Năm 1995 → 24/6)",
-          descEn: "Warm, prosperous, family-and-community stewardship—enjoying the aesthetic beauty, harmony, and mentoring legacy built across her Master 11/2 prime.",
-          descVi: "Hậu vận ấm áp, thịnh vượng và thanh tao—tận hưởng tổ ấm mỹ mãn và di sản cố vấn được vun đắp suốt giai đoạn 11/2 rực rỡ."
+          start: 59,
+          end: 80,
+          num: "21/3",
+          years: "2024 onward",
+          isHighlight: true,
+          nameEn: "Harvest Period (Year 1965 → 21/3 · ACTIVE)",
+          nameVi: "Giai Đoạn Thu Hoạch (Năm 1965 → 21/3 · HIỆN TẠI)",
+          descEn: "Opened at age 59 in 2024 (PY 1): Creative Legacy and Voice! Reaping prior decades’ wisdom through teaching, visible expression, and joyful vitality—mirrored identically by Daily Soul Urge 21/3.",
+          descVi: "Mở từ tuổi 59 năm 2024 (Năm CN 1): Di Sản Sáng Tạo & Tiếng Nói! Gặt hái trí tuệ tích lũy qua cố vấn, diễn đạt, truyền cảm hứng và sức sống rạng rỡ—khớp tuyệt đối Linh Hồn Hằng Ngày 21/3."
         }
       ],
       pinnacles: [
@@ -1279,43 +1246,42 @@
           id: 1,
           start: 0,
           end: 31,
-          num: "17/8",
-          years: "1995–2026",
-          formula: "M(6) + D(11) = 17 → 8",
-          descEn: "Early immersion in ambition, financial competence, self-reliance, and proving practical capability under pressure.",
-          descVi: "Sớm rèn bản lĩnh thực tế, năng lực tài chính, tính tự lập và khẳng định giá trị bản thân qua thành tựu cụ thể."
+          num: "11/2",
+          years: "1965–1996",
+          formula: "M(3) + D(8) = 11 (Master)",
+          descEn: "First Master 11/2 crucible: high-voltage intuitive awakening tempered by restless Challenge 5 testing freedom’s boundaries.",
+          descVi: "Đỉnh Cao Bậc Thầy 11/2 đầu tiên: thức tỉnh trực giác cường độ cao đi cùng Thử Thách 5 thử nghiệm ranh giới tự do."
         },
         {
           id: 2,
           start: 32,
           end: 40,
-          num: "17/8",
-          years: "2027–2035",
-          isHighlight: true,
-          formula: "D(11) + Y(6) = 17 → 8",
-          descEn: "Doubled Pinnacle 8! A powerhouse nine-year executive chapter for scaling commercial authority, brand equity, and material mastery—now backed by Master 11/2 wisdom.",
-          descVi: "Đỉnh Cao 8 thứ hai liên tiếp! Chín năm vàng son để bứt phá quyền lực nghề nghiệp, xây dựng tài sản và thương hiệu—lần này được dẫn đường bởi trí tuệ Bậc Thầy 11/2."
+          num: "11/2",
+          years: "1997–2005",
+          formula: "D(8) + Y(3) = 11 (Master)",
+          descEn: "Second consecutive Master 11/2 phase: converting heightened intuition and sensitivity into steady commercial direction.",
+          descVi: "Đỉnh Cao 11/2 thứ hai liên tiếp: chuyển hóa trực giác nhạy bén thành định hướng nghề nghiệp vững chắc."
         },
         {
           id: 3,
           start: 41,
           end: 49,
-          num: "16/7",
-          years: "2036–2044",
-          isKarmic: true,
-          formula: "P1(8) + P2(8) = 16 → 7",
-          descEn: "Deep spiritual and intellectual distillation: shedding surface busyness to author original philosophy, specialist mastery, and authentic inner peace.",
-          descVi: "Giai đoạn chưng cất chiều sâu trí tuệ và tâm linh: gạn lọc sự bận rộn hình thức để đạt tới chuyên môn độc bản và bình an nội tại đích thực."
+          num: "22/4",
+          years: "2006–2014",
+          formula: "P1(11) + P2(11) = 22 (Master)",
+          descEn: "Master Builder 22/4 culmination (triple-Master sequence 11→11→22!): translating ambitious vision into tangible systems under high responsibility.",
+          descVi: "Đỉnh Cao Kiến Tạo 22/4 (chuỗi ba Bậc Thầy hiếm gặp 11→11→22!): hiện thực hóa tầm nhìn lớn thành hệ thống thực tế dưới áp lực trách nhiệm cao."
         },
         {
           id: 4,
           start: 50,
-          end: 72,
-          num: "12/3",
-          years: "2045+",
-          formula: "M(6) + Y(6) = 12 → 3",
-          descEn: "Joyful creative bloom: writing, speaking, cultural patronage, travel, and expressive vitality in her 50s and beyond.",
-          descVi: "Mùa nở rộ sáng tạo đầy niềm vui: viết lách, diễn thuyết, nghệ thuật, du lịch và sức sống rạng rỡ từ tuổi 50 trở đi."
+          end: 80,
+          num: "6",
+          years: "2015 onward",
+          isHighlight: true,
+          formula: "M(3) + Y(3) = 6 (ACTIVE)",
+          descEn: "Resolution chord of his symphony: Discriminating Stewardship! Centering on trusted advisory service, home harmony, financial steadiness, and giving from earned fullness.",
+          descVi: "Hợp âm viên mãn của bản giao hưởng cuộc đời: Bảo Trợ Tỉnh Thức! Quy tụ cố vấn uy tín, tổ ấm bình yên, tài chính vững vàng và trao đi từ sự sung mãn."
         }
       ],
       challenges: [
@@ -1323,422 +1289,334 @@
           id: 1,
           start: 0,
           end: 31,
-          num: "4",
-          formula: "|M(6) − D(2)| = 4",
-          descEn: "Early friction with rigid rules, patience, and methodical follow-through—teaching that structure empowers freedom.",
-          descVi: "Cọ xát ban đầu với khuôn khổ, sự kiên nhẫn và tính quy củ—dạy bài học rằng nền nếp giúp bảo vệ tự do."
+          num: "5",
+          formula: "|M(3) − D(8)| = 5",
+          descEn: "Learning self-directed freedom versus impulsive escape across early adulthood.",
+          descVi: "Bài học phân biệt tự do có chủ đích với sự bốc đồng thoát ly trong giai đoạn trẻ."
         },
         {
           id: 2,
           start: 32,
           end: 40,
-          num: "4",
-          isHighlight: true,
-          formula: "|D(2) − Y(6)| = 4",
-          descEn: "Doubled Challenge 4 (mirroring Pinnacle 2): Mastering repeatable operations, healthy work rhythms, and steady execution alongside bold 8 expansion.",
-          descVi: "Thử Thách 4 lặp đôi (song hành Đỉnh Cao 8): Làm chủ quy trình bền vững, nhịp làm việc điều độ và năng lực thi công vững vàng khi mở rộng quy mô."
+          num: "5",
+          formula: "|D(8) − Y(3)| = 5",
+          descEn: "Second Challenge 5: anchoring rapid career pivoting with disciplined focus.",
+          descVi: "Thử Thách 5 lần hai: giữ kỷ luật tập trung giữa những bước chuyển nghề nghiệp nhanh."
         },
         {
           id: 3,
           start: 41,
           end: 49,
           num: "0",
-          formula: "|C1(4) − C2(4)| = 0",
-          descEn: "Main Challenge 0 (The Challenge of All Challenges): Per Decoz and Goodwin, 0 never means “zero obstacles”—it is a symbolic substitute for 9 (the whole spectrum 1–9), testing conscious discernment so she chooses which mastery to refine rather than drifting.",
-          descVi: "Thử Thách Chính số 0 (Thử Thách Của Mọi Thử Thách): Theo Decoz và Goodwin, số 0 không bao giờ có nghĩa là “không có trở ngại”—nó đại diện cho phổ toàn phần của số 9 (1–9), thử thách khả năng chọn lọc tỉnh thức thay vì bị phân tán."
+          formula: "|C1(5) − C2(5)| = 0",
+          descEn: "Main Challenge 0 (Challenge of Sovereign Choice): full-spectrum awareness across digits 1–9 where conscious steering replaces autopilot.",
+          descVi: "Thử Thách Chính số 0 (Thử Thách Của Lựa Chọn Tự Chủ): toàn phổ nhận thức 1–9, nơi sự cầm lái tỉnh thức thay thế phản xạ cũ."
         },
         {
           id: 4,
           start: 50,
-          end: 72,
+          end: 80,
           num: "0",
-          formula: "|M(6) − Y(6)| = 0",
-          descEn: "Doubled Challenge 0 (Full-Spectrum Discernment): Mirrors the Main Challenge—spacious mature sovereignty across all lessons 1–9, where wisdom comes from deliberate choice rather than external friction.",
-          descVi: "Thử Thách 0 thứ hai (Tự Tại Toàn Phổ): Song hành cùng Thử Thách Chính—sự tự chủ chín muồi trên cả phổ bài học 1–9, nơi trí tuệ đến từ lựa chọn có ý thức thay vì va đập ngoại cảnh."
+          isHighlight: true,
+          formula: "|M(3) − Y(3)| = 0 (ACTIVE)",
+          descEn: "Doubled Challenge 0 paired with Fourth Pinnacle 6: complete free-will latitude—and full accountability—to design his mature legacy intentionally.",
+          descVi: "Thử Thách 0 thứ hai song hành Đỉnh Cao 6: toàn quyền tự do lựa chọn—và trách nhiệm trọn vẹn—để chủ động thiết kế di sản giai đoạn chín muồi."
         }
       ],
       essenceWindow: [
         {
-          age: 28,
-          span: "Jun 2023 – Jun 2024",
-          essence: "19/1",
-          isKarmic: true,
-          titleEn: "Autonomous Threshold (19/1 · Alt Master 22)",
-          titleVi: "Ngưỡng Tự Lập (19/1 · Tên Ghép Bậc Thầy 22)",
-          descEn: "N(5)+I(9)+N(5) = 19/1 (Compound Alt: I9+H8+N5 = Master 22!): Testing self-reliance alongside large-scale ambitions; breaking out of inherited molds.",
-          descVi: "N(5)+I(9)+N(5) = 19/1 (Tên Ghép: I9+H8+N5 = Bậc Thầy 22!): Tôi luyện bản lĩnh tự chủ song hành cùng khát vọng quy mô lớn; bước ra khỏi khuôn mẫu cũ."
+          age: 60,
+          span: "Mar 2025 – Mar 2026",
+          essence: "17/8",
+          titleEn: "Executive Peak (17/8 · Birthday Echo)",
+          titleVi: "Đỉnh Điều Hành (17/8 · Vang Vọng Ngày Sinh)",
+          descEn: "R(9)+E(5)+C(3) = 17/8: Mirrors Birthday 17/8; consolidating prior commercial achievements as Harvest Cycle 21/3 takes root.",
+          descVi: "R(9)+E(5)+C(3) = 17/8: Trùng Ngày Sinh 17/8; củng cố thành quả thương mại trước đó khi Giai đoạn Thu hoạch 21/3 bén rễ."
         },
         {
-          age: 29,
-          span: "Jun 2024 – Jun 2025",
-          essence: "19/1",
-          isKarmic: true,
-          titleEn: "Sovereign Reset (19/1 · Alt 23/5 Starts)",
-          titleVi: "Khởi Động Tự Chủ (19/1 · Mở 23/5)",
-          descEn: "N(5)+I(9)+N(5) = 19/10/1 (Compound Alt opens a 7-yr 23/5 freedom plateau): Learning self-reliance without isolation; clearing old 20s scripts.",
-          descVi: "N(5)+I(9)+N(5) = 19/10/1 (Tên Ghép mở cao nguyên 7 năm 23/5): Rèn bản lĩnh độc lập mà không cô lập; khép lại kịch bản cũ của tuổi 20."
+          age: 61,
+          span: "Mar 2026 – Mar 2027",
+          essence: "17/8",
+          titleEn: "Closing Prior Commercial Era (17/8 · Anchor Age)",
+          titleVi: "Khép Chương Thương Mại Cũ (17/8 · Tuổi Hiện Tại)",
+          descEn: "R(9 Yr 7/9)+E(5 Yr 2/5)+C(3 Yr 3/3) = 17/8 (Daily D4 undertone: 16/7): High executive drive wrapping up legacy chapters and selecting 2027’s flagship vehicle.",
+          descVi: "R(9 Năm 7/9)+E(5 Năm 2/5)+C(3 Năm 3/3) = 17/8 (Lớp phủ D4: 16/7): Nội lực điều hành cao gói gọn chương cũ và chọn cỗ xe chủ lực cho 2027."
         },
         {
-          age: 30,
-          span: "Jun 2025 – Jun 2026",
-          essence: "11/2",
-          isMaster: true,
-          titleEn: "Master 11/2 Awakening",
-          titleVi: "Thức Tỉnh Bậc Thầy 11/2",
-          descEn: "A(1)+E(5)+N(5) = 11/2 (Alt 23/5): High-voltage intuitive insights previewing her 27-year Master 11/2 Productive Cycle.",
-          descVi: "A(1)+E(5)+N(5) = 11/2 (Tên Ghép 23/5): Những tia sáng trực giác mạnh mẽ báo trước Giai đoạn Kiến tạo 27 năm 11/2."
-        },
-        {
-          age: 31,
-          span: "Jun 2026 – Jun 2027",
-          essence: "15/6",
-          titleEn: "4-Yr Sanctuary Plateau (Yr 1/4)",
-          titleVi: "Cao Nguyên Ấm Áp 15/6 (Năm 1/4)",
-          descEn: "N(5)+E(5)+N(5) = 15/6 (Alt 23/5): Magnetic charm, love, aesthetic home/brand building cushioning the PY 9→1 handover.",
-          descVi: "N(5)+E(5)+N(5) = 15/6 (Tên Ghép 23/5): Sức hút hài hòa, tình cảm và thẩm mỹ nâng đỡ nhịp chuyển giao Năm CN 9→1."
-        },
-        {
-          age: 32,
-          span: "Jun 2027 – Jun 2028",
-          essence: "15/6",
-          titleEn: "Harmonic Expansion (Yr 2/4)",
-          titleVi: "Mở Rộng Hài Hòa (Năm 2/4)",
-          descEn: "N(5)+E(5)+N(5) = 15/6 (Alt 23/5): Inner 6 warmth stabilizes bold PY 1 launches, Age Digit 9 travel, and Doubled Pinnacle 8 leadership.",
-          descVi: "N(5)+E(5)+N(5) = 15/6 (Tên Ghép 23/5): Hơi ấm nội tại số 6 giữ thăng bằng cho cú khởi động Năm CN 1, Chỉ số Tuổi 9 và Đỉnh Cao 8."
-        },
-        {
-          age: 33,
-          span: "Jun 2028 – Jun 2029",
-          essence: "15/6",
-          titleEn: "Relational Craft (Yr 3/4)",
-          titleVi: "Gắn Kết & Chăm Chút (Năm 3/4)",
-          descEn: "N(5)+E(5)+N(5) = 15/6 (Alt 23/5): Pairs seamlessly with Master PY 11/2 & Age Digit 2 (2028) for deeply rewarding alliances.",
-          descVi: "N(5)+E(5)+N(5) = 15/6 (Tên Ghép 23/5): Cộng hưởng tuyệt đẹp với Năm CN 11/2 & Chỉ số Tuổi 2 (2028) cho các hợp tác sâu sắc."
-        },
-        {
-          age: 34,
-          span: "Jun 2029 – Jun 2030",
-          essence: "15/6",
-          titleEn: "Aesthetic Bloom (Yr 4/4)",
-          titleVi: "Thăng Hoa Thẩm Mỹ (Năm 4/4)",
-          descEn: "N(5)+E(5)+N(5) = 15/6 (Alt 23/5): Meets joyful PY 3 & Age Digit 4 (2029) — peak visibility, storytelling, and creative grace.",
-          descVi: "N(5)+E(5)+N(5) = 15/6 (Tên Ghép 23/5): Gặp Năm CN 3 & Chỉ số Tuổi 4 (2029) — tỏa sáng truyền thông, sáng tạo và sức hút cá nhân."
-        },
-        {
-          age: 35,
-          span: "Jun 2030 – Jun 2031",
-          essence: "13/4",
-          isKarmic: true,
-          titleEn: "Master Builder Alignment (13/4 · Alt 23/5 Ends)",
-          titleVi: "Hội Tụ Kiến Tạo Đỉnh Cao (13/4 · Hết 23/5)",
-          descEn: "N(5)+U(3)+N(5) = 13/4: Locks directly into 2030 PY 13/4 (22/4) & Expression 13/4! Guardrail under Alt 23/5: a restless 5 Essence inside a 4 Personal Year chafes unless anchored by clean rituals.",
-          descVi: "N(5)+U(3)+N(5) = 13/4: Khớp tuyệt đối với Năm CN 2030 (13/4 · 22/4) & Sứ Mệnh 13/4! Lưu ý Tên Ghép 23/5: Tinh chất 5 trong Năm CN 4 dễ bồn chồn nếu thiếu cấu trúc gọn gàng."
-        },
-        {
-          age: 36,
-          span: "Jun 2031 – Jun 2032",
-          essence: "9",
-          titleEn: "Maturity 9 Graduation (Alt 19/1)",
-          titleVi: "Chín Muồi Tầm Nhìn Số 9 (Tên Ghép 19/1)",
-          descEn: "A(1)+U(3)+N(5) = 9 (Alt 19/1 fresh surge): Awakens Birth Maturity 9—expanding local triumphs into broader humanitarian impact.",
-          descVi: "A(1)+U(3)+N(5) = 9 (Tên Ghép 19/1 bứt phá): Đánh thức trọn vẹn Số Trưởng Thành 9—đưa thành tựu cá nhân vươn tầm ảnh hưởng rộng lớn."
-        },
-        {
-          age: 37,
-          span: "Jun 2032 – Jun 2033",
-          essence: "15/6",
-          titleEn: "Lone Grounded G(7) Spiritual Shift ★",
-          titleVi: "Chuyển Trục G(7) Vững Chãi Duy Nhất ★",
-          descEn: "N(5)+U(3)+G(7) = 15/6 (Alt 21/3): Landmark structural shift! Her Spiritual Transit leaves kinetic N(5) and enters G(7)—the ONLY Grounded letter in her entire 15-letter name—bringing seven years of deeper steadiness.",
-          descVi: "N(5)+U(3)+G(7) = 15/6 (Tên Ghép 21/3): Bước ngoặt cấu trúc quý giá! Chuyển vận Tinh thần rời chữ N(5) sang G(7)—chữ cái Vững chãi DUY NHẤT trong cả họ tên 15 chữ—mở 7 năm trầm ổn sâu sắc."
-        },
-        {
-          age: 38,
-          span: "Jun 2033 – Jun 2034",
-          essence: "14/5",
-          isKarmic: true,
-          titleEn: "Dual-System Convergence ★ (14/5 · Yr 1/2)",
-          titleVi: "Hội Tụ Hai Hệ Thống ★ (14/5 · Năm 1/2)",
-          descEn: "N(5)+T(2)+G(7) = 14/5: BOTH Functional Vietnamese and Compound Given conventions CONVERGE on 14/5! Dynamic reinvention, travel, and communication tempered by G(7) discernment.",
-          descVi: "N(5)+T(2)+G(7) = 14/5: CẢ HAI chuẩn Tên Chính và Tên Ghép đều HỘI TỤ về 14/5! Tái định hình linh hoạt, dịch chuyển và truyền thông được cân bằng bởi độ trầm của G(7)."
-        },
-        {
-          age: 39,
-          span: "Jun 2034 – Jun 2035",
-          essence: "14/5",
-          isKarmic: true,
-          titleEn: "Dual-System Convergence ★ (14/5 · Yr 2/2)",
-          titleVi: "Hội Tụ Hai Hệ Thống ★ (14/5 · Năm 2/2)",
-          descEn: "N(5)+T(2)+G(7) = 14/5 (Converged): Second year of unified 14/5 freedom-with-discipline—closing out Doubled Pinnacle 8 with agile commercial reach.",
-          descVi: "N(5)+T(2)+G(7) = 14/5 (Hội tụ): Năm thứ hai của tự do-kèm-kỷ luật 14/5—khép lại Đỉnh Cao 8 thứ hai với độ phủ thương mại sắc bén."
-        },
-        {
-          age: 40,
-          span: "Jun 2035 – Jun 2036",
-          essence: "20/2",
-          titleEn: "Dual-System Convergence ★ (20/2 · Awakening)",
-          titleVi: "Hội Tụ Hai Hệ Thống ★ (20/2 · Thức Tỉnh)",
-          descEn: "N(5)+H(8)+G(7) = 20/2: BOTH conventions CONVERGE again on 20/2 (echoing Chaldean KIEU AN = 20/2)! Deep intuitive partnership, diplomacy, and spiritual ripening entering her 40s.",
-          descVi: "N(5)+H(8)+G(7) = 20/2: CẢ HAI chuẩn tiếp tục HỘI TỤ tại 20/2 (đồng điệu Chaldean KIEU AN = 20/2)! Hợp tác trực giác sâu sắc và bước chuyển thanh tao vào ngưỡng tuổi 40."
-        },
-        {
-          age: 41,
-          span: "Jun 2036 – Jun 2037",
-          essence: "20/2",
-          titleEn: "Pinnacle 3 Entry (20/2 · Alt 18/9)",
-          titleVi: "Mở Đỉnh Cao 3 (20/2 · Tên Ghép 18/9)",
-          descEn: "N(5)+H(8)+G(7) = 20/2 (Alt 18/9 graceful release): Enters her 3rd Pinnacle (16/7) and Main Challenge 0—gentling executive pace toward specialist mastery.",
-          descVi: "N(5)+H(8)+G(7) = 20/2 (Tên Ghép 18/9 buông bỏ): Chính thức bước vào Đỉnh Cao 3 (16/7) và Thử Thách Chính 0—chuyển nhịp điều hành sang chuyên môn sâu."
-        },
-        {
-          age: 42,
-          span: "Jun 2037 – Jun 2038",
+          age: 62,
+          span: "Mar 2027 – Mar 2028",
           essence: "16/7",
           isKarmic: true,
-          titleEn: "Pinnacle 3 Direct Mirror ★ (16/7 · Alt 18/9)",
-          titleVi: "Cộng Hưởng Trực Tiếp Đỉnh Cao 3 ★ (16/7)",
-          descEn: "A(1)+H(8)+G(7) = 16/7 (Alt 18/9): Directly mirrors both her 3rd Pinnacle (16/7) and Birth Personality (16/7)—a watershed year of authentic philosophical truth and unshakeable inner clarity.",
-          descVi: "A(1)+H(8)+G(7) = 16/7 (Tên Ghép 18/9): Cộng hưởng trực tiếp với cả Đỉnh Cao 3 (16/7) lẫn Nhân Cách khai sinh (16/7)—năm bước ngoặt của trí tuệ nguyên bản và sự sáng tỏ nội tâm."
+          titleEn: "Deep Strategic Recalibration (16/7 · Yr 1/2)",
+          titleVi: "Tái Cân Chỉnh Chiến Lược Sâu (16/7 · Năm 1/2)",
+          descEn: "R(9 Yr 8/9)+E(5 Yr 3/5)+K(2 Yr 1/2) = 16/7 (Daily D4 undertone: 15/6): Intuitive K replaces social C! Harmonizes cleanly with 2027 PY 13/4 to strip ego clutter and forge durable craft.",
+          descVi: "R(9 Năm 8/9)+E(5 Năm 3/5)+K(2 Năm 1/2) = 16/7 (Lớp phủ D4: 15/6): Chữ K trực giác thay chữ C! Hòa nhịp cực đẹp với Năm CN 2027 (13/4) để tinh lọc bản ngã và rèn nền móng."
+        },
+        {
+          age: 63,
+          span: "Mar 2028 – Mar 2029",
+          essence: "16/7",
+          isKarmic: true,
+          titleEn: "Humble Discernment Amid Expansion (16/7 · Yr 2/2)",
+          titleVi: "Sáng Suốt Khiêm Nhường Giữa Bứt Phá (16/7 · Năm 2/2)",
+          descEn: "R(9 Yr 9/9)+E(5 Yr 4/5)+K(2 Yr 2/2) = 16/7 (Daily D4 undertone: 15/6): Final year of 9-year physical R and spiritual K—keeps 2028’s full-throttle PY 14/5 expansion completely ego-proof.",
+          descVi: "R(9 Năm 9/9)+E(5 Năm 4/5)+K(2 Năm 2/2) = 16/7 (Lớp phủ D4: 15/6): Năm cuối chu kỳ 9 năm chữ R và chữ K—giữ cú tăng tốc Năm CN 2028 (14/5) sáng suốt, không mạo hiểm mù quáng."
+        },
+        {
+          age: 64,
+          span: "Mar 2029 – Mar 2030",
+          essence: "12/3",
+          titleEn: "Joyful Creative Breakout (12/3 · Harvest Sync ★)",
+          titleVi: "Bùng Nổ Sáng Tạo Hân Hoan (12/3 · Khớp Thu Hoạch ★)",
+          descEn: "T(2 Yr 1/2)+E(5 Yr 5/5)+E(5 Yr 1/5) = 12/3 (Daily D4 undertone: Master 11/2!): Double-E renewal meets T forward motion—mirroring Daily Soul Urge 12/3 and Harvest Cycle 21/3 inside 2029 PY 15/6!",
+          descVi: "T(2 Năm 1/2)+E(5 Năm 5/5)+E(5 Năm 1/5) = 12/3 (Lớp phủ D4: Bậc Thầy 11/2!): Cặp E đổi mới gặp chữ T tiến bước—khớp tuyệt đối Linh Hồn 12/3 và Thu Hoạch 21/3 ngay trong Năm CN 2029 (15/6)!"
+        },
+        {
+          age: 65,
+          span: "Mar 2030 – Mar 2031",
+          essence: "11/2",
+          isMaster: true,
+          titleEn: "Master 11/2 Illuminated Counsel ★",
+          titleVi: "Cố Vấn Khai Sáng Bậc Thầy 11/2 ★",
+          descEn: "T(2 Yr 2/2)+D(4 Yr 1/4)+E(5 Yr 2/5) = 11/2 (Both birth & daily converge on 11/2!): Mental transit enters grounded D(4)—uniting calm mastery with intuitive authority during 2030 PY 16/7.",
+          descVi: "T(2 Năm 2/2)+D(4 Năm 1/4)+E(5 Năm 2/5) = 11/2 (Cả hai hệ hội tụ 11/2!): Chuyển vận Trí tuệ bước vào D(4) vững vàng—kết hợp chiều sâu 2030 (Năm CN 16/7) với trực giác bậc thầy."
+        },
+        {
+          age: 66,
+          span: "Mar 2031 – Mar 2032",
+          essence: "18/9",
+          titleEn: "Humanitarian Crown & New R(9) Arc (18/9)",
+          titleVi: "Đỉnh Cao Nhân Văn & Vòng R(9) Mới (18/9)",
+          descEn: "R(9 Yr 1/9)+D(4 Yr 2/4)+E(5 Yr 3/5) = 18/9: Opens a fresh 9-year physical R cycle echoing Expression 45/9 alongside executive 2031 PY 17/8—broadening legacy and philanthropic reach.",
+          descVi: "R(9 Năm 1/9)+D(4 Năm 2/4)+E(5 Năm 3/5) = 18/9: Mở chu kỳ 9 năm chữ R mới vang vọng Sứ Mệnh 45/9 song hành Năm CN 2031 (17/8)—mở rộng tầm ảnh hưởng và di sản lâu dài."
         }
       ]
     },
     forecast: {
       kicker: {
-        en: "Section 07 · Live Cosmic Weather & 2026–2027 Inflection",
-        vi: "Phần 07 · Lịch Vận Trình Thực Tế & Bước Ngoặt 2027"
+        en: "Section 07 · Live Cosmic Weather & 2027–2029 Reinvention Runway",
+        vi: "Phần 07 · Lịch Vận Trình Thực Tế & Đường Băng 2027–2029"
       },
       title: {
-        en: "Real-Time Calendar, 2027 Monthly Navigator & 2025–2030 Trajectory",
-        vi: "Lịch Vận Trình Hằng Ngày, 12 Tháng 2027 & Quỹ Đạo 2025–2030"
+        en: "Real-Time Calendar, 2027 Twelve-Month Matrix & 2026–2031 Trajectory",
+        vi: "Lịch Vận Trình Hằng Ngày, 12 Tháng 2027 & Quỹ Đạo 2026–2031"
       },
-      windowStartYear: 2025,
-      windowEndYear: 2030,
+      windowStartYear: 2026,
+      windowEndYear: 2031,
       focusYear: 2027,
       trajectoryHeading: {
-        en: "2025–2030 Strategic Trajectory (Personal Year vs. Universal Year)",
-        vi: "Quỹ Đạo Chiến Lược 2025–2030 (Năm Cá Nhân vs. Năm Thế Giới)"
+        en: "2026–2031 Strategic Trajectory (Personal Year vs. Universal Year)",
+        vi: "Quỹ Đạo Chiến Lược 2026–2031 (Năm Cá Nhân vs. Năm Thế Giới)"
       },
       trajectoryLegendPY: {
-        en: "Personal Year (Kieu An: 8→9→1→11/2→3→13/4)",
-        vi: "Năm Cá Nhân (Kiều An: 8→9→1→11/2→3→13/4)"
+        en: "Personal Year (Robert: 3 → 13/4 → 14/5 → 15/6 → 16/7 → 17/8)",
+        vi: "Năm Cá Nhân (Robert: 3 → 13/4 → 14/5 → 15/6 → 16/7 → 17/8)"
       },
       trajectoryLegendUY: {
-        en: "Universal Year (9→1→11/2→3→4→5)",
-        vi: "Năm Thế Giới (9→1→11/2→3→4→5)"
+        en: "Universal Year (1 → 11/2 → 3 → 4 → 5 → 6)",
+        vi: "Năm Thế Giới (1 → 11/2 → 3 → 4 → 5 → 6)"
       },
       focusMonthsHeading: {
-        en: "2027 Twelve-Month Navigator (Personal Year 1 · UY 11/2)",
-        vi: "Bản Đồ 12 Tháng Năm 2027 (Năm Cá Nhân 1 · Năm Thế Giới 11/2)"
+        en: "2027 Tactical Month-by-Month Matrix (Personal Year 13/4 · UY 11/2)",
+        vi: "Ma Trận Chiến Thuật 12 Tháng Năm 2027 (Năm Cá Nhân 13/4 · Năm TG 11/2)"
       },
       focusMonthFilters: [
         { id: "all", label: { en: "All 12 Months", vi: "Cả 12 Tháng" } },
-        { id: "handover", label: { en: "Jan–Jun Handover", vi: "Giao thoa T1–T6" } },
-        { id: "launch", label: { en: "Launch & Authority", vi: "Khởi sự & Bứt phá" } },
-        { id: "grounding", label: { en: "Grounding (4)", vi: "Xây nền (4)" } },
+        { id: "build", label: { en: "Build & Systems", vi: "Xây Nền & Hệ Thống" } },
+        { id: "launch", label: { en: "Launch & Peak", vi: "Khởi Chạy & Đỉnh Cao" } },
+        { id: "audit", label: { en: "Audit & Prune", vi: "Rà Soát & Tinh Gọn" } },
         { id: "milestone", label: { en: "Portals & Masters", vi: "Cổng Bậc Thầy" } }
       ],
       calendarPresets: [
         { value: "today", label: { en: "Anchor: Dec 31, 2026", vi: "Mốc: 31/12/2026" } },
-        { value: "2027-01-01", label: { en: "New Year PY 1 (Jan 1)", vi: "Mở Năm CN 1 (01/01)" } },
-        { value: "2027-06-11", label: { en: "32nd Birthday ★ (Jun 11)", vi: "Sinh nhật 32 ★ (11/06)" } },
-        { value: "2027-10-01", label: { en: "Oct Master 11/2 Month", vi: "Tháng 10 Bậc Thầy 11/2" } }
+        { value: "2027-01-01", label: { en: "New Year PY 4 (Jan 1)", vi: "Mở Năm CN 4 (01/01)" } },
+        { value: "2027-03-17", label: { en: "62nd Birthday ★ (Mar 17)", vi: "Sinh nhật 62 ★ (17/03)" } },
+        { value: "2027-10-01", label: { en: "Oct Peak 14/5 (10/10)", vi: "Tháng 10 Đỉnh 14/5" } }
       ],
       icsButtonLabel: {
         en: "Export 2027 Milestones (.ics)",
         vi: "Tải Lịch Mốc 2027 (.ics)"
       },
-      icsFilename: "Nguyen_Thi_Kieu_An_2027_Numerology_Compass.ics",
-      icsProdId: "-//Nguyen Thi Kieu An Numerological Dossier//2027 Compass//EN",
+      icsFilename: "Robert_D_Becker_2027_Numerology_Compass.ics",
+      icsProdId: "-//Robert Dale Becker Numerological Dossier//2027 Compass//EN",
       icsCalendarName: {
-        en: "Nguyen Thi Kieu An — 2027 Numerological Compass",
-        vi: "Nguyễn Thị Kiều An — Lịch Vận Trình 2027"
+        en: "Robert D Becker — 2027 Numerological Compass",
+        vi: "Robert D Becker — Lịch Vận Trình 2027"
       },
-      icsUidPrefix: "kieu-an",
+      icsUidPrefix: "robert-becker",
       icsMilestones: [
         {
-          uid: "kieu-an-2027-ny@illuminated-dossier",
+          uid: "robert-becker-2027-ny@illuminated-dossier",
           dtStart: "20270101",
           dtEnd: "20270102",
           summary: {
-            en: "2027 Launch: Personal Year 1 (10/1) in Universal Year 11/2",
-            vi: "Khởi Động 2027: Năm Cá Nhân 1 (10/1) trong Năm Thế Giới 11/2"
+            en: "2027 Kickoff: Personal Year 13/4 in Universal Year 11/2 (PM 5)",
+            vi: "Khởi Động 2027: Năm Cá Nhân 13/4 trong Năm Thế Giới 11/2 (Tháng 5)"
           },
           description: {
-            en: "PY 1 · PM 2 · PD 3 · UD 4. Entering her 27-year Master 11/2 Productive Cycle and Doubled Pinnacle 8.",
-            vi: "Năm CN 1 · Tháng CN 2 · Ngày CN 3 · Ngày TG 4. Khai mở Giai đoạn Kiến tạo 27 năm 11/2 và Đỉnh Cao 8."
+            en: "Standardize ROBERT D BECKER across all assets (45/9 Sceptre · Master 33/6 Personality) and install your Bridge-4 morning 90-minute Solo Sovereign Block.",
+            vi: "Đồng bộ chữ ký ROBERT D BECKER (Chaldean 45/9 Quyền Trượng · Nhân Cách 33/6) và thiết lập khung 90 phút đầu ngày theo Cầu nối 4."
           }
         },
         {
-          uid: "kieu-an-2027-bday@illuminated-dossier",
-          dtStart: "20270611",
-          dtEnd: "20270612",
+          uid: "robert-becker-2027-bday@illuminated-dossier",
+          dtStart: "20270317",
+          dtEnd: "20270318",
           summary: {
-            en: "32nd Birthday Portal ★ (PM 7 · PD 9 · Full PY 1 Lock-In)",
-            vi: "Cổng Sinh Nhật Tuổi 32 ★ (Tháng 7 · Ngày 9 · Khóa Trọn Năm CN 1)"
+            en: "62nd Birthday Ego-Audit ★ (PM 7 · Essence 16/7 Begins)",
+            vi: "Cổng Sinh Nhật 62 & Rà Soát Bản Ngã ★ (Tháng 7 · Mở Tinh Chất 16/7)"
           },
           description: {
-            en: "Completes the Jan 1–Jun 10 PY 9→1 handover window. Age 32 Essence 15/6 (Year 2/4).",
-            vi: "Hoàn tất giai đoạn chuyển giao 01/01–10/06 từ Năm 9 sang Năm 1. Chu kỳ Tinh Chất 15/6 (Năm 2/4)."
+            en: "Hold a 48-hour quiet strategic retreat. Voluntarily retire outdated titles/obligations and lock the single flagship offer to structure in April (PM 8) and launch in June (PM 1).",
+            vi: "Nghỉ chiến lược tĩnh lặng 48 giờ. Chủ động khép lại nghĩa vụ cũ và khóa một sản phẩm cố vấn mũi nhọn để dựng khung Tháng 4 (8) và ra mắt Tháng 6 (1)."
           }
         },
         {
-          uid: "kieu-an-2027-sep-launch@illuminated-dossier",
-          dtStart: "20270901",
-          dtEnd: "20270902",
+          uid: "robert-becker-2027-jun-launch@illuminated-dossier",
+          dtStart: "20270601",
+          dtEnd: "20270602",
           summary: {
-            en: "Premier Double-1 Launch Month (Sep 2027 · PM 10/1 in PY 1)",
-            vi: "Tháng Ra Mắt Kép Số 1 Đỉnh Cao (09/2027 · Tháng 10/1 trong Năm CN 1)"
+            en: "Flagship Launch Month (Jun 2027 · PM 10/1 · Momentum 9/10)",
+            vi: "Tháng Ra Mắt Mũi Nhọn (06/2027 · Tháng 10/1 · Động Lực 9/10)"
           },
           description: {
-            en: "Premier launch window of 2027: Double-1 initiative paired with aligned partner diplomacy (UM 20/2).",
-            vi: "Cửa sổ khởi sự đẹp nhất năm 2027: xung lực tiên phong kép số 1 kết hợp sự đồng hành ăn ý (Tháng TG 20/2)."
+            en: "Launch flagship advisory offer or venture; counter Daily Karmic Lesson 1 with decisive top-billing authority.",
+            vi: "Ra mắt dự án hoặc gói cố vấn chủ lực; chủ động cầm lái để cân bằng Bài học Hằng ngày số 1."
           }
         },
         {
-          uid: "kieu-an-2027-oct-master@illuminated-dossier",
+          uid: "robert-becker-2027-oct-peak@illuminated-dossier",
           dtStart: "20271001",
           dtEnd: "20271002",
           summary: {
-            en: "Master 11/2 Personal Month (Oct 2027) — Intuitive Breakthrough",
-            vi: "Tháng Cá Nhân Bậc Thầy 11/2 (10/2027) — Đột Phá Trực Giác"
+            en: "Peak Pivot Preview (Oct 2027 · PM 14/5 · Momentum 10/10)",
+            vi: "Đỉnh Cao Chuyển Trục (10/2027 · Tháng 14/5 · Động Lực 10/10)"
           },
           description: {
-            en: "PY(1) + Oct(10) = 11/2 Master Month inside Master UY 11/2. Prime month for signature partnerships and creative visibility.",
-            vi: "Năm CN(1) + Tháng 10 = Tháng Bậc Thầy 11/2 trong Năm Thế Giới 11/2. Thời điểm vàng cho hợp tác chiến lược và tỏa sáng."
+            en: "Highest-momentum month of 2027! Execute marquee deal, expansion, or strategic travel previewing 2028 PY 14/5—while reading every contract clause twice.",
+            vi: "Tháng động lực cao nhất 2027! Chốt thương vụ lớn, mở rộng địa bàn hoặc đi công tác chiến lược—tiền đề cho Năm CN 2028 (14/5), nhớ kiểm tra kỹ điều khoản."
           }
         }
       ],
       rollingTrajectory: [
         {
-          year: 2025,
-          ageTurning: 30,
-          uy: "9",
-          uyRoot: 9,
-          pyComp: "17/8",
-          pyHoriz: "26/8",
-          pyRoot: 8,
-          essence: "11/2",
-          ageDigit: "5",
-          ageDigitFormula: "29+30 = 59 → 14 → 5",
-          en: {
-            theme: "Executive Awakening & Age-30 Master 11 (Age Digit 5)",
-            focus: "Step into tangible leadership, clarify financial standards, and channel Age Digit 5’s restless kinetic surge alongside Master 11/2 intuition.",
-            watchOut: "Overworking or chasing hasty pivots under Age Digit 5 adrenaline before refining what truly aligns with your soul."
-          },
-          vi: {
-            theme: "Thức Tỉnh Bản Lĩnh & Bậc Thầy 11 Tuổi 30 (Chỉ Số Tuổi 5)",
-            focus: "Khẳng định năng lực thực thi, thiết lập chuẩn mực tài chính và điều hướng xung lực dịch chuyển của Chỉ số Tuổi 5 cùng trực giác 11/2.",
-            watchOut: "Làm việc quá sức hoặc chuyển hướng vội vàng theo cơn bốc đồng của Chỉ số Tuổi 5 trước khi lọc rõ điều trái tim mong muốn."
-          }
-        },
-        {
           year: 2026,
-          ageTurning: 31,
+          ageTurning: 61,
           uy: "10/1",
           uyRoot: 1,
-          pyComp: "9",
-          pyHoriz: "18/9",
-          pyRoot: 9,
-          essence: "15/6",
-          ageDigit: "7",
-          ageDigitFormula: "30+31 = 61 → 7",
+          pyComp: "12/3",
+          pyHoriz: "21/3",
+          pyRoot: 3,
+          essence: "17/8",
           en: {
-            theme: "Sacred Completion & Cooling Runway (Age Digit 7)",
-            focus: "Age Digit 7 deliberately cools 2025’s AD 5 adrenaline—close outgrown 20s chapters cleanly, archive lessons, and clear space for the 2027 pivot.",
-            watchOut: "Forcing premature new launches during a PY 9 harvest year or clinging to commitments past their natural expiry."
+            theme: "Creative Ideation & Closing Spark (PY 3)",
+            focus: "Graduate from wide-angle 2026 brainstorming into decisive selection: choose the one or two highest-conviction vehicles worthy of disciplined 2027 construction.",
+            watchOut: "Carrying too many half-formed side ideas into January instead of committing cleanly to your flagship Chariot."
           },
           vi: {
-            theme: "Khép Lại Chu Kỳ Cũ & Hạ Nhiệt Đường Băng (Chỉ Số Tuổi 7)",
-            focus: "Chỉ số Tuổi 7 chủ động làm dịu nhịp gấp gáp của năm 2025—gói gọn chương cũ tuổi 20, đúc kết bài học và dọn đường cho bước ngoặt 2027.",
-            watchOut: "Gượng ép khởi sự quá sớm trong Năm Cá Nhân 9 hoặc níu giữ những cam kết đã hết duyên."
+            theme: "Khơi Nguồn Ý Tưởng & Khép Chu Kỳ Cũ (Năm CN 3)",
+            focus: "Chuyển từ giai đoạn lên ý tưởng rộng năm 2026 sang lựa chọn dứt khoát: chốt một hoặc hai cỗ xe giá trị nhất để xây nền bài bản trong năm 2027.",
+            watchOut: "Mang quá nhiều ý tưởng dang dở sang Tháng 1 thay vì dồn lực cho cỗ xe chủ lực duy nhất."
           }
         },
         {
           year: 2027,
-          ageTurning: 32,
+          ageTurning: 62,
           uy: "11/2",
           uyRoot: 2,
-          pyComp: "10/1",
-          pyHoriz: "28/10/1",
-          pyRoot: 1,
-          essence: "15/6",
-          ageDigit: "9",
-          ageDigitFormula: "31+32 = 63 → 9",
+          pyComp: "13/4",
+          pyHoriz: "31/4",
+          pyRoot: 4,
+          essence: "16/7",
           en: {
-            theme: "Grand 9-Year Launch in UY 11/2 (Age Digit 9 · Half Wood Triad)",
-            focus: "Age Digit 9 sits at the central dynamic pivot of the 1-3-5-7-9-2-4-6-8 cycle—bringing lively travel and surprising openings, backed by 2027 Yin Fire Goat forming a supportive Half Wood Three-Harmony triad with her 1995 Wood Pig!",
-            watchOut: "Impatience during the Jan 1–Jun 10 birthday handover window or trying to sprint solo without supportive allies."
+            theme: "Blueprinting & Building the Chariot (PY 13/4 · UY 11/2)",
+            focus: "Harmonious PY 4 × Essence 16/7 duality: strip ego clutter, standardize ROBERT D BECKER, optimize SW/NW/NE sanctuary, and build repeatable offers & cash-flow rails.",
+            watchOut: "Shortcuts, impatience during March/September audits, or trying to force 2028 velocity before Q1–Q2 foundations are bolted down."
           },
           vi: {
-            theme: "Khởi Đầu Chu Kỳ 9 Năm (Chỉ Số Tuổi 9 · Bán Tam Hợp Mộc)",
-            focus: "Chỉ số Tuổi 9 nằm đúng điểm xoay năng động nhất của vòng 1-3-5-7-9-2-4-6-8—mang lại dịch chuyển sôi nổi và bước ngoặt bất ngờ, được năm Đinh Mùi 2027 tạo Bán Tam Hợp Mộc nâng đỡ tuổi Ất Hợi 1995!",
-            watchOut: "Nóng vội trong giai đoạn giao thoa 01/01–10/06 trước sinh nhật hoặc tự gánh mọi thứ một mình."
+            theme: "Vẽ Bản Thiết Kế & Đóng Khung Cỗ Xe (Năm CN 13/4 · TG 11/2)",
+            focus: "Cặp đôi cực hài hòa Năm CN 4 × Tinh Chất 16/7: gỡ bỏ bản ngã thừa, đồng bộ ROBERT D BECKER, chỉnh hướng Tây Nam/Tây Bắc/Đông Bắc và dựng quy trình vững.",
+            watchOut: "Đi đường tắt, nóng ruột trong nhịp lắng Tháng 3/Tháng 9 hoặc ép tốc độ kiểu 2028 khi nền móng Quý 1–2 chưa khóa chặt."
           }
         },
         {
           year: 2028,
-          ageTurning: 33,
+          ageTurning: 63,
           uy: "12/3",
           uyRoot: 3,
-          pyComp: "11/2",
-          pyHoriz: "20/2",
-          pyRoot: 2,
-          essence: "15/6",
-          ageDigit: "2",
-          ageDigitFormula: "32+33 = 65 → 11 → 2",
+          pyComp: "14/5",
+          pyHoriz: "32/5",
+          pyRoot: 5,
+          essence: "16/7",
           en: {
-            theme: "Master 11/2 Alliances & Double-2 Harmonic (Age Digit 2)",
-            focus: "Double-2 resonance (PY 11/2 + Age Digit 11/2) deepens 2027 seeds through strategic partnerships, mentorship, and refined emotional diplomacy.",
-            watchOut: "Verify facts carefully against workplace gossip or over-sensitivity, and protect restorative energy especially during May–June."
+            theme: "Peak Pivot, Liberation & Expansion (PY 14/5 Matches LP 14/5!)",
+            focus: "Compound-for-compound Life Path & Maturity resonance in expressive UY 3: open the throttle on calculated risks, geographic/market expansion, visibility, and exits from legacy limits.",
+            watchOut: "Over-extending 5 enthusiasm—rely on active Essence 16/7 discernment and written Bridge-4 guardrails to vet every deal cleanly."
           },
           vi: {
-            theme: "Hợp Tác Bậc Thầy 11/2 & Cộng Hưởng Kép Số 2 (Chỉ Số Tuổi 2)",
-            focus: "Cộng hưởng kép 11/2 (Năm CN 11/2 + Chỉ số Tuổi 11/2) giúp ươm sâu hạt giống 2027 qua đối tác chiến lược, cố vấn và nghệ thuật ngoại giao tinh tế.",
-            watchOut: "Kiểm chứng thông tin cẩn trọng trước tin đồn hoặc sự quá nhạy cảm, và đặc biệt bảo vệ năng lượng nghỉ ngơi vào Tháng 5–6."
+            theme: "Đỉnh Cao Chuyển Trục, Giải Phóng & Mở Rộng (14/5 Trùng ĐĐ!)",
+            focus: "Trùng khớp hợp số Đường Đời & Trưởng Thành trong Năm TG 3 rạng rỡ: tăng tốc mở rộng thị trường, di chuyển chiến lược, truyền thông và thoát khỏi khuôn khổ cũ.",
+            watchOut: "Ôm đồm quá nhiều lời mời số 5—hãy dùng độ sắc của Tinh Chất 16/7 và quy tắc Cầu nối 4 để thẩm định kỹ từng thương vụ."
           }
         },
         {
           year: 2029,
-          ageTurning: 34,
+          ageTurning: 64,
           uy: "13/4",
           uyRoot: 4,
-          pyComp: "12/3",
-          pyHoriz: "21/3",
-          pyRoot: 3,
-          essence: "15/6",
-          ageDigit: "4",
-          ageDigitFormula: "33+34 = 67 → 13 → 4",
+          pyComp: "15/6",
+          pyHoriz: "33/6",
+          pyRoot: 6,
+          essence: "12/3",
           en: {
-            theme: "Expressive Bloom Grounded by Age Digit 4 (13/4)",
-            focus: "Speak, publish, network, and expand visibility under PY 3 & 15/6 Essence—while Age Digit 4 (13/4) quietly installs patient operational foundations.",
-            watchOut: "Scattering creative sparkle across too many side invitations without locking in repeatable workflows for 2030."
+            theme: "Sovereign Harvest, Mastery & Stewardship (PY 15/6 · 33/6)",
+            focus: "Locks directly with Fourth Pinnacle 6, Balance 15/6 & Daily Personality 33/6 right as Essence shifts Mar 17 to joyful 12/3: consolidate wealth, home harmony, and mentor legacy.",
+            watchOut: "Taking on draining obligations out of duty—lead from Pinnacle 6’s discriminating stewardship."
           },
           vi: {
-            theme: "Tỏa Sáng Sáng Tạo Kèm Nền Móng Tuổi 4 (13/4)",
-            focus: "Tự tin xuất hiện, kể chuyện thương hiệu và mở rộng kết nối trong Năm CN 3 & Tinh Chất 15/6—trong khi Chỉ số Tuổi 4 (13/4) lặng lẽ dựng nền vận hành vững chắc.",
-            watchOut: "Dàn trải cảm hứng vào quá nhiều lời mời phụ mà quên khóa quy trình bài bản chuẩn bị cho năm 2030."
+            theme: "Thu Hoạch Tự Chủ, Bảo Trợ & Di Sản (Năm CN 15/6 · 33/6)",
+            focus: "Khóa chặt cùng Đỉnh Cao 6, Cân Bằng 15/6 & Nhân Cách 33/6 đúng lúc Tinh Chất 17/03 chuyển sang 12/3 rực rỡ: củng cố tài sản, tổ ấm và vị thế cố vấn.",
+            watchOut: "Nhận thêm trách nhiệm gây hao mòn vì cả nể—hãy dẫn dắt bằng tình thương tỉnh thức của Đỉnh Cao 6."
           }
         },
         {
           year: 2030,
-          ageTurning: 35,
-          uy: "14/5",
+          ageTurning: 65,
+          uy: "5",
           uyRoot: 5,
-          pyComp: "13/4",
-          pyHoriz: "22/4",
-          pyRoot: 4,
-          essence: "13/4",
-          ageDigit: "6",
-          ageDigitFormula: "34+35 = 69 → 15 → 6",
+          pyComp: "16/7",
+          pyHoriz: "25/7",
+          pyRoot: 7,
+          essence: "11/2",
           en: {
-            theme: "Quadruple-4 Convergence + Career-Lift Age Digit 6 (15/6)",
-            focus: "Quadruple-4 alignment (PY 13/4 · Master 22/4 + Essence 13/4 + Expression 13/4 + Challenge 4) meets career-and-financial-lift Age Digit 6 (15/6): construct legacy assets!",
-            watchOut: "Cutting corners or neglecting physical stamina while constructing your most durable milestone of the decade."
+            theme: "Sage Distillation & Master 11/2 Counsel (PY 16/7)",
+            focus: "Quiet specialist authority meets Master 11/2 Essence (age 65): codify signature intellectual property, mentor selectively, and deepen spiritual and analytical clarity.",
+            watchOut: "Forcing noisy volume growth in a reflective 7 year instead of elevating prestige, margins, and quality."
           },
           vi: {
-            theme: "Tứ Trụ Số 4 + Bước Nâng Sự Nghiệp Tuổi 6 (15/6)",
-            focus: "Tứ trụ hội tụ số 4 (Năm CN 13/4 · 22/4 + Tinh Chất 13/4 + Sứ Mệnh 13/4 + Thử Thách 4) kết hợp Chỉ số Tuổi 6 (15/6) nâng tầm tài chính & sự nghiệp: dựng công trình để đời!",
-            watchOut: "Đốt cháy giai đoạn hoặc bỏ quên sức bền thể chất khi đang xây cột mốc lớn nhất thập kỷ."
+            theme: "Chưng Cất Trí Tuệ & Cố Vấn Bậc Thầy 11/2 (Năm CN 16/7)",
+            focus: "Chiều sâu chuyên gia gặp Tinh Chất Bậc Thầy 11/2 (tuổi 65): hệ thống hóa tri thức độc bản, cố vấn chọn lọc và nuôi dưỡng sự sáng suốt nội tâm.",
+            watchOut: "Ép tăng trưởng số lượng ồn ào trong năm 7 trầm tĩnh thay vì nâng cao uy tín, biên lợi nhuận và chiều sâu."
+          }
+        },
+        {
+          year: 2031,
+          ageTurning: 66,
+          uy: "6",
+          uyRoot: 6,
+          pyComp: "17/8",
+          pyHoriz: "26/8",
+          pyRoot: 8,
+          essence: "18/9",
+          en: {
+            theme: "Executive Crown & Legacy Scale (PY 17/8 Echoes Birthday!)",
+            focus: "Personal Year 17/8 mirrors Birthday 17/8 alongside humanitarian Essence 18/9: harvest commercial stature, institutionalize wealth, and direct enduring philanthropic impact.",
+            watchOut: "Micromanaging mature structures—exercise 17/8 “success through detachment” and empower trusted successors."
+          },
+          vi: {
+            theme: "Vương Miện Điều Hành & Quy Mô Di Sản (17/8 Trùng Ngày Sinh!)",
+            focus: "Năm Cá Nhân 17/8 vang vọng Ngày Sinh 17/8 song hành Tinh Chất 18/9 nhân văn: thu hoạch thành quả thương mại lớn, bảo toàn tài sản và mở rộng ảnh hưởng xã hội.",
+            watchOut: "Kiểm soát chi tiết các hệ thống đã trưởng thành—hãy vận dụng tinh thần 17/8 ung dung và trao quyền cho lớp kế cận."
           }
         }
       ],
@@ -1747,446 +1625,426 @@
           m: 1,
           nameEn: "January",
           nameVi: "Tháng 1",
-          formula: "PY(1) + 1 = 2 (Bday Conv: PM 1)",
-          pm: "2",
-          pmRoot: 2,
+          formula: "PY(4) + 1 = 5 · Momentum 8/10",
+          pm: "5",
+          pmRoot: 5,
           um11: "12/3",
           um2: "3",
-          tags: ["handover", "launch"],
-          themeEn: "Poised Partnerships & Quiet Alignment",
-          themeVi: "Đồng Hành Tinh Tế & Cân Chỉnh Nhịp Mở",
-          actionEn: "Set your 2027 core theme gently; listen deeply to key allies while the Jan–Jun PY 9→1 handover begins.",
-          actionVi: "Định hình mục tiêu cốt lõi 2027 một cách điềm tĩnh; lắng nghe cộng sự chủ chốt khi bước vào vùng giao thoa T1–T6.",
-          watchEn: "Rushing big contracts before gathering intuitive clarity.",
-          watchVi: "Vội vã chốt cam kết lớn trước khi trực giác thật sự rõ ràng."
+          tags: ["launch", "build"],
+          themeEn: "Catalyst Kickoff & Identity Shift (8/10)",
+          themeVi: "Khởi Động Xúc Tác & Đổi Chữ Ký (8/10)",
+          actionEn: "Standardize ROBERT D BECKER across all brand assets (Jan 1–15); install your 90-min Bridge-4 Solo Sovereign Block; frame 2027 pivot scope.",
+          actionVi: "Đồng bộ ROBERT D BECKER trên mọi hồ sơ/chữ ký (01–15/01); thiết lập khung 90 phút sáng theo Cầu nối 4; chốt phạm vi xoay trục 2027.",
+          watchEn: "Avoid impulsive outlays or shiny tangents before the written blueprint is locked.",
+          watchVi: "Tránh chi tiêu bốc đồng hoặc rẽ sang nhánh phụ trước khi khóa bản thiết kế bằng văn bản."
         },
         {
           m: 2,
           nameEn: "February",
           nameVi: "Tháng 2",
-          formula: "PY(1) + 2 = 3 (Bday Conv: PM 2)",
-          pm: "3",
-          pmRoot: 3,
+          formula: "PY(4) + 2 = 6 · Momentum 8/10",
+          pm: "6",
+          pmRoot: 6,
           um11: "13/4",
           um2: "4",
-          tags: ["handover", "creative"],
-          themeEn: "Creative Spark & Social Momentum",
-          themeVi: "Tia Sáng Sáng Tạo & Kết Nối Rộn Ràng",
-          actionEn: "Pitch fresh concepts, refresh visual branding, and reconnect with inspiring circles.",
-          actionVi: "Trình bày ý tưởng mới, làm mới hình ảnh cá nhân và tái kết nối những vòng tròn truyền cảm hứng.",
-          watchEn: "Overbooking social energy and leaving follow-ups unfinished.",
-          watchVi: "Lịch gặp gỡ dày đặc khiến các đầu việc hậu cần bị bỏ lửng."
+          tags: ["build"],
+          themeEn: "Workspace Alignment & Value Anchor (8/10)",
+          themeVi: "Căn Chỉnh Không Gian & Neo Giá Trị (8/10)",
+          actionEn: "Post-Feb 4 Li Chun, rotate desk to SW Sheng Qi (218°–247.5°) & bed headboard NW Tian Yi; convene roadmap dialogues with spouse & top allies facing West.",
+          actionVi: "Sau Lập Xuân 04/02, xoay bàn hướng Tây Nam (218°–247.5°) & đầu giường Tây Bắc; họp định hướng cùng gia đình và 3–5 cộng sự thân tín nhìn hướng Tây.",
+          watchEn: "Do not over-commit to rescuing others’ errands at the cost of Q1 foundation work.",
+          watchVi: "Không ôm việc vặt của người khác làm ảnh hưởng tiến độ dựng nền Quý 1."
         },
         {
           m: 3,
           nameEn: "March",
           nameVi: "Tháng 3",
-          formula: "PY(1) + 3 = 4 (Bday Conv: PM 3)",
-          pm: "4",
-          pmRoot: 4,
+          formula: "PY(4) + 3 = 7 · Momentum 5/10 ★",
+          pm: "7",
+          pmRoot: 7,
+          isBirthday: true,
           um11: "14/5",
           um2: "5",
-          tags: ["handover", "grounding"],
-          themeEn: "Spring Architecture & Missing-4 Anchor",
-          themeVi: "Dựng Khung Mùa Xuân & Neo Vững Số 4",
-          actionEn: "Install one clean weekly workflow, budget check, and workspace rhythm—your Q1 grounding anchor!",
-          actionVi: "Thiết lập một quy trình tuần gọn gàng, rà soát ngân sách và nhịp làm việc cố định—điểm neo số 4 của Quý 1!",
-          watchEn: "Resisting mundane details or feeling boxed in by checklists.",
-          watchVi: "Ngại xử lý chi tiết nhỏ hoặc cảm thấy gò bó trước kế hoạch."
+          tags: ["audit", "milestone"],
+          themeEn: "62nd Birthday Ego-Audit & Essence 16/7 Shift (5/10)",
+          themeVi: "Sinh Nhật 62 & Chuyển Sang Tinh Chất 16/7 (5/10)",
+          actionEn: "Hold a 48-hour solo strategy retreat around Mar 17 (age 62); audit offers, margins, and outdated titles ready for voluntary retirement; lock your flagship offer.",
+          actionVi: "Nghỉ chiến lược tĩnh lặng 48 giờ quanh ngày 17/03 (tuổi 62); rà soát sản phẩm, biên lợi nhuận và các vai trò cũ sẵn sàng buông bỏ; chốt một mũi nhọn duy nhất.",
+          watchEn: "Expect quieter external traction; never misread restorative reflection as stalled progress.",
+          watchVi: "Nhịp bên ngoài trầm hơn là hoàn toàn tự nhiên; đừng nhầm sự tĩnh tại tái tạo với việc bị chững lại."
         },
         {
           m: 4,
           nameEn: "April",
           nameVi: "Tháng 4",
-          formula: "PY(1) + 4 = 5 (Bday Conv: PM 4)",
-          pm: "5",
-          pmRoot: 5,
+          formula: "PY(4) + 4 = 8 · Momentum 9/10",
+          pm: "8",
+          pmRoot: 8,
           um11: "15/6",
           um2: "6",
-          tags: ["handover", "creative"],
-          themeEn: "Dynamic Pivot & Fresh Horizons",
-          themeVi: "Chuyển Mình Linh Hoạt & Chân Trời Mới",
-          actionEn: "Welcome travel, unexpected opportunities, and agile experiments—a natural playground for Life Path 5.",
-          actionVi: "Đón nhận chuyến đi, cơ hội bất ngờ và thử nghiệm mới—sân chơi cực kỳ hợp nhịp Đường Đời 5.",
-          watchEn: "Impulsive detours that pull energy away from your top 2027 priority.",
-          watchVi: "Rẽ ngang theo cảm hứng nhất thời làm phân tán trọng tâm 2027."
+          tags: ["build", "launch"],
+          themeEn: "Executive Architecture & Commercial Power (9/10)",
+          themeVi: "Kiến Trúc Điều Hành & Sức Mạnh Thương Mại (9/10)",
+          actionEn: "Set pricing, contracts, capital budgets, and delivery rails; engage full Birthday 17/8 executive authority.",
+          actionVi: "Chốt bảng giá, hợp đồng, ngân sách vốn và đường ray vận hành; phát huy trọn bản lĩnh điều hành của Ngày Sinh 17/8.",
+          watchEn: "Guard against authoritarian tone or over-controlling collaborators.",
+          watchVi: "Tránh giọng điệu áp đặt hoặc kiểm soát quá chặt các cộng sự."
         },
         {
           m: 5,
           nameEn: "May",
           nameVi: "Tháng 5",
-          formula: "PY(1) + 5 = 6 (Bday Conv: PM 5)",
-          pm: "6",
-          pmRoot: 6,
+          formula: "PY(4) + 5 = 9 · Momentum 6/10",
+          pm: "9",
+          pmRoot: 9,
           um11: "16/7",
           um2: "7",
-          tags: ["handover", "rest"],
-          themeEn: "Heart Sanctuary & AN Resonance",
-          themeVi: "Tổ Ấm Hài Hòa & Cộng Hưởng Tên AN",
-          actionEn: "Beautify your living space (apply Kua 1 East/SE touches), nurture loved ones, and strengthen client trust.",
-          actionVi: "Chăm chút không gian sống (ứng dụng hướng Đông/Đông Nam Kua 1), gắn kết gia đình và củng cố niềm tin đối tác.",
-          watchEn: "Saying yes to emotional obligations out of guilt.",
-          watchVi: "Nhận lời giúp đỡ vượt quá giới hạn chỉ vì cả nể."
+          tags: ["audit"],
+          themeEn: "Strategic Pruning & Clean Closure (6/10)",
+          themeVi: "Cắt Tỉa Chiến Lược & Khép Gọn (6/10)",
+          actionEn: "Sunset low-ROI obligations, stale subscriptions, and finished legacy roles cleanly to clear full bandwidth for June.",
+          actionVi: "Chấm dứt gọn gàng các nghĩa vụ hiệu quả thấp, gói dịch vụ thừa và vai trò cũ để giải phóng toàn lực cho Tháng 6.",
+          watchEn: "Resist emotional nostalgia for expired chapters; let completions stay complete.",
+          watchVi: "Đừng níu kéo vì hoài niệm với những chương đã hết hạn; khép gọn để bước tới nhẹ nhàng."
         },
         {
           m: 6,
           nameEn: "June",
           nameVi: "Tháng 6",
-          formula: "PY(1) + 6 = 7 (Dual-Cal Sync: Bday PM 6→7 ★)",
-          pm: "7",
-          pmRoot: 7,
-          isBirthday: true,
+          formula: "PY(4) + 6 = 10/1 · Momentum 9/10",
+          pm: "10/1",
+          pmRoot: 1,
           um11: "17/8",
           um2: "8",
-          tags: ["milestone", "rest"],
-          themeEn: "32nd Birthday Portal & Dual-Calendar Sync",
-          themeVi: "Cổng Sinh Nhật 32 & Hợp Nhất Hai Hệ Lịch",
-          actionEn: "Take a 48-hour strategy retreat around June 11 as Calendar PM 7 and Birthday PM 6→7 synchronize—locking in full PY 1 clarity for Q3.",
-          actionVi: "Dành kỳ nghỉ chiến lược 48 giờ quanh ngày 11/06 khi Tháng Dương lịch (7) và Tháng Sinh nhật (6→7) hợp nhất—khóa trọn hướng đi Năm CN 1 cho Quý 3.",
-          watchEn: "Over-analyzing or isolating when a calm strategic review is all that’s needed.",
-          watchVi: "Suy nghĩ vòng vo quá mức thay vì nhìn thẳng vào dữ kiện cốt lõi."
+          tags: ["launch", "milestone"],
+          themeEn: "Breakthrough Launch & Pioneer Ignition (9/10)",
+          themeVi: "Khởi Chạy Đột Phá & Tiên Phong Dẫn Đầu (9/10)",
+          actionEn: "Launch your flagship advisory offer or venture; execute bold outreach and claim top-billing authority.",
+          actionVi: "Ra mắt chính thức dịch vụ cố vấn hoặc dự án mũi nhọn; chủ động tiếp cận thị trường và khẳng định vị thế dẫn đầu.",
+          watchEn: "Do not wait for universal permission; counter Daily Karmic Lesson 1 with decisive initiative.",
+          watchVi: "Đừng chờ tất cả đồng thuận; chủ động ra quyết định để hóa giải Bài học Hằng ngày số 1."
         },
         {
           m: 7,
           nameEn: "July",
           nameVi: "Tháng 7",
-          formula: "PY(1) + 7 = 8",
-          pm: "8",
-          pmRoot: 8,
+          formula: "PY(4) + 7 = 11/2 (Master) · Momentum 8/10",
+          pm: "11/2",
+          pmRoot: 2,
+          isMaster: true,
           um11: "18/9",
           um2: "9",
-          tags: ["milestone", "launch"],
-          themeEn: "Executive Breakthrough & Pinnacle 8 Echo",
-          themeVi: "Bứt Phá Thực Thi & Cộng Hưởng Đỉnh Cao 8",
-          actionEn: "Negotiate boldly, finalize commercial agreements, and claim visible leadership—triple-8 resonance!",
-          actionVi: "Đàm phán tự tin, chốt thỏa thuận thương mại và khẳng định vị thế dẫn dắt—cộng hưởng mạnh với Đỉnh Cao 8!",
-          watchEn: "Power struggles or pushing team members faster than they can absorb.",
-          watchVi: "Căng thẳng quyền lực hoặc thúc ép tiến độ vượt nhịp cộng sự."
+          tags: ["milestone"],
+          themeEn: "Master 11 Illumination & Key Alliances (8/10)",
+          themeVi: "Khai Sáng Bậc Thầy 11 & Liên Minh Chủ Chốt (8/10)",
+          actionEn: "Cultivate strategic joint ventures, mentors, and high-trust partnerships; trust heightened intuitive cues inside UY 11/2.",
+          actionVi: "Xây dựng liên doanh chiến lược, kết nối cố vấn và đối tác tin cậy; lắng nghe tín hiệu trực giác sắc bén trong Năm TG 11/2.",
+          watchEn: "Avoid nervous tension or passive waiting; turn inspiration into concrete next steps.",
+          watchVi: "Tránh căng thẳng thần kinh hoặc chờ đợi thụ động; biến cảm hứng thành bước hành động rõ ràng."
         },
         {
           m: 8,
           nameEn: "August",
           nameVi: "Tháng 8",
-          formula: "PY(1) + 8 = 9",
-          pm: "9",
-          pmRoot: 9,
+          formula: "PY(4) + 8 = 12/3 · Momentum 9/10",
+          pm: "12/3",
+          pmRoot: 3,
           um11: "19/1",
           um2: "1",
-          tags: ["rest"],
-          themeEn: "Graceful Release & Big-Picture Pruning",
-          themeVi: "Buông Bỏ Thanh Thoát & Tinh Gọn Tầm Nhìn",
-          actionEn: "Trim non-essential tasks, wrap up Q1–Q2 loose ends, and align your work with Maturity 9 purpose.",
-          actionVi: "Cắt tỉa đầu việc phụ, khép gọn tồn đọng nửa đầu năm và căn chỉnh công việc theo giá trị Số Trưởng Thành 9.",
-          watchEn: "Emotional fatigue from carrying unfinished commitments.",
-          watchVi: "Mệt mỏi cảm xúc do giữ lại những đầu việc không còn phù hợp."
+          tags: ["launch"],
+          themeEn: "Voice, Visibility & Creative Surge (9/10)",
+          themeVi: "Tiếng Nói, Hiện Diện & Sáng Tạo Thăng Hoa (9/10)",
+          actionEn: "Publish, speak, pitch, and teach—resonating directly with Daily Soul Urge 12/3, Bridge 3, and Harvest Cycle 21/3.",
+          actionVi: "Xuất bản, diễn thuyết, thuyết trình và chia sẻ tri thức—cộng hưởng trực tiếp Linh Hồn 12/3, Cầu nối 3 và Giai đoạn Thu hoạch 21/3.",
+          watchEn: "Curb off-the-cuff remarks or scattering energy across too many channels at once.",
+          watchVi: "Tiết chế phát ngôn ngẫu hứng và tránh dàn trải năng lượng lên quá nhiều kênh cùng lúc."
         },
         {
           m: 9,
           nameEn: "September",
           nameVi: "Tháng 9",
-          formula: "PY(1) + 9 = 10/1",
-          pm: "10/1",
-          pmRoot: 1,
+          formula: "PY(4) + 9 = 13/4 (Karmic) · Momentum 6/10",
+          pm: "13/4",
+          pmRoot: 4,
+          isKarmic: true,
           um11: "20/2",
           um2: "2",
-          tags: ["launch", "creative"],
-          themeEn: "Premier Double-1 Launch Month (PM 1 in PY 1)",
-          themeVi: "Tháng Ra Mắt Kép Số 1 Đỉnh Cao (Tháng 1 · Năm 1)",
-          actionEn: "Premier launch month of 2027! Pair Double-1 pioneer clarity with an aligned partner or ally (UM 20/2) to unveil your flagship initiative.",
-          actionVi: "Tháng khởi chạy đẹp nhất năm 2027! Kết hợp xung lực tiên phong kép số 1 cùng một đối tác ăn ý (Tháng TG 20/2) để ra mắt dự án mũi nhọn.",
-          watchEn: "Rushing past stakeholder feedback in the thrill of launch.",
-          watchVi: "Quá hứng khởi khởi chạy mà bỏ qua góp ý thực tế từ cộng sự."
+          tags: ["build", "audit"],
+          themeEn: "Double-4 Systems Audit & Discipline Test (6/10)",
+          themeVi: "Kiểm Toán Hệ Thống Kép Số 4 (6/10)",
+          actionEn: "Stress-test SOPs, accounting, delivery quality, and physical routines; clear administrative bottlenecks before October’s surge.",
+          actionVi: "Kiểm thử quy trình SOP, sổ sách kế toán, chất lượng bàn giao và nhịp tập luyện; giải tỏa mọi nút thắt hành chính trước cú bứt phá Tháng 10.",
+          watchEn: "Zero shortcuts tolerated; friction peaks wherever foundational steps were rushed in August.",
+          watchVi: "Không có ngoại lệ cho đường tắt; mọi khâu làm vội trong Tháng 8 sẽ đòi hỏi chỉnh lại kỹ càng."
         },
         {
           m: 10,
           nameEn: "October",
           nameVi: "Tháng 10",
-          formula: "PY(1) + 10 = 11/2 (Master)",
-          pm: "11/2",
-          pmRoot: 2,
-          isMaster: true,
+          formula: "PY(4) + 10 = 14/5 (Peak!) · Momentum 10/10",
+          pm: "14/5",
+          pmRoot: 5,
+          isKarmic: true,
           um11: "21/3",
           um2: "3",
-          tags: ["milestone", "launch"],
-          themeEn: "Master 11/2 Portal — Illuminated Peak",
-          themeVi: "Cổng Bậc Thầy 11/2 — Đỉnh Sáng Trực Giác",
-          actionEn: "Peak intuitive month of 2027! Trust serendipitous introductions, showcase visionary craft, and protect restorative sleep.",
-          actionVi: "Tháng trực giác thăng hoa nhất năm 2027! Đón nhận những kết nối hữu duyên, tỏa sáng tầm nhìn và giữ giấc ngủ sâu.",
-          watchEn: "Sensory overstimulation or absorbing others’ stress.",
-          watchVi: "Quá tải thần kinh hoặc hấp thụ căng thẳng từ môi trường xung quanh."
+          tags: ["launch", "milestone"],
+          themeEn: "Peak Pivot Preview & Market Acceleration (10/10 ★)",
+          themeVi: "Đỉnh Cao Chuyển Trục & Tăng Tốc Thị Trường (10/10 ★)",
+          actionEn: "Execute 2027’s boldest expansion, strategic travel, or marquee deal—previewing 2028’s full-throttle PY 14/5 velocity!",
+          actionVi: "Triển khai cú mở rộng táo bạo nhất năm 2027, chuyến công tác chiến lược hoặc thương vụ điểm nhấn—bước chạy đà cho Năm CN 2028 (14/5)!",
+          watchEn: "Maintain 14/5 guardrails—read every contract clause twice and pace nervous energy.",
+          watchVi: "Giữ kỷ luật 14/5—đọc kỹ mọi điều khoản hợp đồng hai lần và điều tiết nhịp thần kinh."
         },
         {
           m: 11,
           nameEn: "November",
           nameVi: "Tháng 11",
-          formula: "PY(1) + 11 = 12/3 (UM 22/4!)",
-          pm: "12/3",
-          pmRoot: 3,
+          formula: "PY(4) + 11 = 15/6 · Momentum 8/10",
+          pm: "15/6",
+          pmRoot: 6,
           um11: "22/4",
           um2: "4",
-          tags: ["creative", "milestone"],
-          themeEn: "Expressive PM 3 Meets Master UM 22/4",
-          themeVi: "Sáng Tạo Tháng 3 Gặp Kiến Tạo 22/4",
-          actionEn: "Turn visionary concepts into tangible prototypes, signed proposals, or polished media assets as joyful PM 3 meets Master Universal Month 22/4 (11+11).",
-          actionVi: "Chuyển hóa ý tưởng tầm nhìn thành nguyên mẫu hữu hình, đề xuất hoàn chỉnh hoặc tài sản truyền thông sắc nét khi Tháng 3 gặp Tháng TG Bậc Thầy 22/4 (11+11).",
-          watchEn: "Scattering focus before locking in Q4 deliverables.",
-          watchVi: "Phân tán năng lượng trước khi chốt xong mục tiêu Quý 4."
+          tags: ["build", "milestone"],
+          themeEn: "Community Harvest & Trusted Stewardship (8/10)",
+          themeVi: "Gặt Hái Cộng Đồng & Bảo Trợ Tin Cậy (8/10)",
+          actionEn: "Strengthen client and family bonds, host appreciation gatherings, and lock recurring retainers as PM 15/6 meets Master UM 22/4.",
+          actionVi: "Gắn kết khách hàng và gia đình, tổ chức tri ân ấm cúng và khóa các hợp đồng duy trì dài hạn khi Tháng 15/6 gặp Tháng TG 22/4.",
+          watchEn: "Avoid rescuing others’ crises or slipping into rigidity during domestic conversations.",
+          watchVi: "Tránh gánh thay khủng hoảng của người khác hoặc quá cứng nhắc trong chuyện gia đình."
         },
         {
           m: 12,
           nameEn: "December",
           nameVi: "Tháng 12",
-          formula: "PY(1) + 12 = 13/4 (Karmic)",
-          pm: "13/4",
-          pmRoot: 4,
+          formula: "PY(4) + 12 = 16/7 (Karmic) · Momentum 5/10",
+          pm: "16/7",
+          pmRoot: 7,
           isKarmic: true,
           um11: "23/5",
           um2: "5",
-          tags: ["grounding"],
-          themeEn: "Year-End Stone Foundations (13/4)",
-          themeVi: "Khóa Sổ Bền Vững Cuối Năm (13/4)",
-          actionEn: "Audit finances, document SOPs, and celebrate every habit that held steady—preparing cleanly for Master 2028 (PY 11/2).",
-          actionVi: "Tổng kết tài chính, lưu chuẩn quy trình và ghi nhận từng thói quen đã giữ vững—tạo đà đẹp bước sang 2028 (Năm CN 11/2).",
-          watchEn: "Year-end perfectionism or trying to cram a quarter’s admin into one frantic week.",
-          watchVi: "Cầu toàn cuối năm hoặc dồn toàn bộ việc giấy tờ vào tuần cuối cùng."
+          tags: ["audit"],
+          themeEn: "Deep Refinement Before 2028 Liftoff (5/10)",
+          themeVi: "Tinh Lọc Sâu Trước Cú Cất Cánh 2028 (5/10)",
+          actionEn: "Conduct an ego-free annual audit (mirroring Essence 16/7), polish your 2028 launch kit, and restore physical vitality.",
+          actionVi: "Thực hiện tổng kết năm trung thực không bản ngã (khớp Tinh Chất 16/7), hoàn thiện bộ công cụ 2028 và nạp đầy thể lực.",
+          watchEn: "Avoid forcing aggressive year-end sales in quiet energy; prepare calmly for Jan 2028 liftoff.",
+          watchVi: "Đừng ép doanh số gấp gáp giữa nhịp trầm cuối năm; chuẩn bị bình tĩnh cho cú bứt tốc Tháng 1/2028."
         }
       ],
       dailyGuidance: {
         1: {
           en: {
-            title: "Bold Initiation & Fresh Autonomy",
-            aff: "I initiate clearly and let decisive action open new doors.",
-            prompt: "What single priority deserves your first bold step today before checking other people’s agendas?"
+            title: "Sovereign Initiation (Counter Daily Lesson 1)",
+            aff: "I claim my morning priority first and lead with decisive clarity.",
+            prompt: "What flagship action deserves your first 90 uninterrupted minutes today before answering others?"
           },
           vi: {
-            title: "Khởi Xướng Tự Chủ & Tiên Phong",
-            aff: "Mình khởi sự rõ ràng và để hành động quyết đoán mở ra cánh cửa mới.",
-            prompt: "Việc quan trọng nào xứng đáng nhận bước đi chủ động đầu tiên của bạn hôm nay?"
+            title: "Khởi Xướng Tự Chủ (Cân Bằng Bài Học 1)",
+            aff: "Mình bảo vệ ưu tiên hàng đầu buổi sáng và dẫn dắt bằng sự dứt khoát rõ ràng.",
+            prompt: "Hành động mũi nhọn nào xứng đáng nhận 90 phút tập trung đầu tiên hôm nay trước khi mở tin nhắn?"
           }
         },
         2: {
           en: {
-            title: "Intuitive Diplomacy & Calm Listening",
-            aff: "My quiet radar reads what matters without rushing.",
-            prompt: "Where can gentle listening or thoughtful partnership accomplish more than pushing solo today?"
+            title: "Diplomatic Listening (Hidden Passion 2)",
+            aff: "A calm three-second pause reveals the deeper truth in every room.",
+            prompt: "Which key ally or negotiation today benefits more from thoughtful listening than rapid persuasion?"
           },
           vi: {
-            title: "Ngoại Giao Trực Giác & Lắng Nghe",
-            aff: "Trực giác điềm tĩnh giúp mình nhìn thấu điều cốt lõi mà không cần vội vàng.",
-            prompt: "Ở đâu sự lắng nghe tinh tế và hợp tác mềm mại sẽ hiệu quả hơn việc tự mình đẩy nhanh hôm nay?"
+            title: "Lắng Nghe Ngoại Giao (Đam Mê Ẩn 2)",
+            aff: "Khoảng dừng ba giây điềm tĩnh giúp mình đọc thấu điều cốt lõi trong mọi căn phòng.",
+            prompt: "Cuộc trao đổi hay đối tác nào hôm nay sẽ tiến xa hơn nhờ sự lắng nghe tinh tế thay vì vội thuyết phục?"
           }
         },
         3: {
           en: {
-            title: "Expressive Spark & Creative Voice",
-            aff: "I share ideas with warmth, wit, and effortless clarity.",
-            prompt: "What story, pitch, or creative concept wants to be voiced aloud rather than kept inside?"
+            title: "Voice of the Harvest (Soul Urge 12/3 & Bridge 3)",
+            aff: "I share hard-won wisdom aloud with warmth, wit, and clarity.",
+            prompt: "What insight, essay, or candid counsel is ready to be spoken or published today?"
           },
           vi: {
-            title: "Tia Sáng Sáng Tạo & Tiếng Nói Cuốn Hút",
-            aff: "Mình sẻ chia ý tưởng bằng sự ấm áp, duyên dáng và rõ ràng.",
-            prompt: "Ý tưởng, câu chuyện hay lời đề xuất nào hôm nay cần được cất lên thay vì giữ kín trong đầu?"
+            title: "Tiếng Nói Mùa Thu Hoạch (Linh Hồn 12/3 & Cầu Nối 3)",
+            aff: "Mình cất tiếng chia sẻ trí tuệ tích lũy bằng sự ấm áp, sắc sảo và hào sảng.",
+            prompt: "Góc nhìn, bài viết hay lời cố vấn giá trị nào hôm nay cần được chia sẻ rộng rãi?"
           }
         },
         4: {
           en: {
-            title: "Stone Foundations & Grounded Craft",
-            aff: "Simple daily systems protect my freedom and amplify my talent.",
-            prompt: "Which one recurring process, checklist, or financial detail can you tidy in 30 focused minutes today?"
+            title: "Forging the Chariot (Bridge 4 & 2027 PY 4)",
+            aff: "Chosen daily structure liberates my energy and compounds lasting wealth.",
+            prompt: "Which single workflow, financial line item, or unfinished detail will you bolt down cleanly today?"
           },
           vi: {
-            title: "Nền Móng Vững Chắc & Kỷ Luật Êm Ái",
-            aff: "Những nề nếp gọn gàng mỗi ngày bảo vệ tự do và nhân đôi tài năng của mình.",
-            prompt: "Quy trình, bảng việc hay chi tiết tài chính nào bạn có thể sắp xếp gọn ghẽ trong 30 phút hôm nay?"
+            title: "Rèn Khung Cỗ Xe (Cầu Nối 4 & Năm CN 2027)",
+            aff: "Cấu trúc kỷ luật tự chọn giải phóng năng lượng và tích lũy thành quả bền vững.",
+            prompt: "Quy trình, khoản mục tài chính hay chi tiết tồn đọng nào hôm nay bạn sẽ khóa gọn hoàn chỉnh?"
           }
         },
         5: {
           en: {
-            title: "Agile Motion & Catalytic Curiosity",
-            aff: "I welcome fresh perspectives while keeping my core compass steady.",
-            prompt: "How can you invite healthy variety into today’s routine without scattering your main commitment?"
+            title: "Disciplined Freedom (Double 14/5 Alignment)",
+            aff: "I move with agile curiosity while honoring my chosen boundaries.",
+            prompt: "Where can you pivot smartly or test a fresh angle today without scattering your core focus?"
           },
           vi: {
-            title: "Nhịp Chuyển Động Linh Hoạt & Tò Mò",
-            aff: "Mình đón nhận góc nhìn mới mẻ trong khi vẫn giữ vững trục định hướng cốt lõi.",
-            prompt: "Làm sao để thêm một chút mới mẻ đầy hứng khởi hôm nay mà không làm lệch mục tiêu chính?"
+            title: "Tự Do Trong Kỷ Luật (Bộ Đôi 14/5)",
+            aff: "Mình xoay chuyển linh hoạt đầy hứng khởi trong khi vẫn giữ vững ranh giới đã chọn.",
+            prompt: "Bạn có thể thử một góc tiếp cận mới mẻ nào hôm nay mà không làm loãng mục tiêu trọng tâm?"
           }
         },
         6: {
           en: {
-            title: "Venusian Warmth & Balanced Boundaries",
-            aff: "I care deeply for beauty and people while honoring my own space.",
-            prompt: "How can you bring warmth to a relationship or workspace today without over-giving?"
+            title: "Discriminating Stewardship (Pinnacle 6 & Balance 15/6)",
+            aff: "I give from genuine fullness and protect the sanctuary that sustains me.",
+            prompt: "How can you anchor home harmony or trusted counsel today without absorbing someone else’s crisis?"
           },
           vi: {
-            title: "Hơi Ấm Sao Kim & Ranh Giới Lành Mạnh",
-            aff: "Mình chăm chút cái đẹp và người thân yêu trong sự tôn trọng ranh giới của chính mình.",
-            prompt: "Bạn có thể lan tỏa sự ấm áp cho một mối quan hệ hay không gian sống hôm nay theo cách nhẹ nhõm nhất như thế nào?"
+            title: "Bảo Trợ Tỉnh Thức (Đỉnh Cao 6 & Cân Bằng 15/6)",
+            aff: "Mình trao đi từ nguồn lực sung mãn và giữ gìn bình yên cho tổ ấm của chính mình.",
+            prompt: "Làm sao để vun đắp sự ấm áp cho gia đình hoặc cộng sự hôm nay mà không ôm việc thay họ?"
           }
         },
         7: {
           en: {
-            title: "Quiet Discernment & Inner Calibration",
-            aff: "Solitude sharpens my clarity and recharges my nervous system.",
-            prompt: "What 30-minute quiet pause will let your sharp mind filter signal from noise today?"
+            title: "Mountain Stillness (Kua 8 & Essence 16/7)",
+            aff: "Quiet due diligence sharpens my judgment and keeps my path ego-free.",
+            prompt: "What assumption, offer, or habit deserves 30 minutes of honest, unhurried review in Northeast stillness today?"
           },
           vi: {
-            title: "Tĩnh Lặng Chiêm Nghiệm & Lọc Tín Hiệu",
-            aff: "Khoảng lặng giúp trí tuệ mình sáng tỏ và tái tạo năng lượng thần kinh.",
-            prompt: "30 phút tĩnh lặng nào hôm nay sẽ giúp bạn tách bạch điều thật sự quan trọng khỏi nhiễu loạn?"
+            title: "Tĩnh Tại Sơn Nhạc (Kua 8 & Tinh Chất 16/7)",
+            aff: "Sự tĩnh lặng thẩm định sâu giúp phán đoán của mình sắc bén và không bị bản ngã chi phối.",
+            prompt: "Giả định, kế hoạch hay thói quen nào hôm nay cần 30 phút soi chiếu trung thực trong tĩnh lặng?"
           }
         },
         8: {
           en: {
-            title: "Executive Leverage & Fair Value",
-            aff: "I claim the true value of my craft with calm, ethical authority.",
-            prompt: "What high-leverage decision, pricing standard, or strategic milestone deserves firm ownership today?"
+            title: "Executive Detachment (Birthday 17/8 · Star of the Magi)",
+            aff: "I exercise mature financial command with calm judgment and generous credit.",
+            prompt: "What high-leverage pricing decision, contract, or asset move calls for crisp 17/8 authority today?"
           },
           vi: {
-            title: "Bản Lĩnh Điều Hành & Giá Trị Xứng Đáng",
-            aff: "Mình khẳng định giá trị xứng đáng của bản thân bằng sự điềm tĩnh và chính trực.",
-            prompt: "Quyết định chiến lược hay cột mốc giá trị nào hôm nay cần sự dứt khoát rõ ràng của bạn?"
+            title: "Bản Lĩnh Điều Hành Ung Dung (Ngày Sinh 17/8)",
+            aff: "Mình điều hành tài chính và chiến lược bằng sự điềm tĩnh, chuẩn xác và hào phóng ghi nhận.",
+            prompt: "Quyết định định giá, hợp đồng hay nước cờ tài sản nào hôm nay cần sự dứt khoát của 17/8?"
           }
         },
         9: {
           en: {
-            title: "Compassionate Closure & Wide Horizon",
-            aff: "Releasing what is complete creates spaciousness for what is next.",
-            prompt: "What outdated task, expectation, or lingering clutter can you gracefully finish and release today?"
+            title: "The Sceptre’s Horizon (Expression & Chaldean 45/9)",
+            aff: "I release what has served its season so higher-impact leadership can rise.",
+            prompt: "What legacy commitment or minor distraction can you gracefully close today to serve your wider 45/9 mission?"
           },
           vi: {
-            title: "Khép Lại Bao Dung & Chân Trời Rộng Mở",
-            aff: "Buông nhẹ những gì đã trọn vẹn mở ra khoảng trời thênh thang cho điều mới đến.",
-            prompt: "Đầu việc cũ, kỳ vọng cũ hay sự bừa bộn nào hôm nay đã sẵn sàng được khép lại nhẹ nhàng?"
+            title: "Tầm Nhìn Quyền Trượng (Sứ Mệnh & Chaldean 45/9)",
+            aff: "Mình buông nhẹ những điều đã tròn vai để nhường chỗ cho tầm ảnh hưởng lớn lao hơn.",
+            prompt: "Cam kết cũ hay bận tâm nhỏ nào hôm nay đã sẵn sàng khép lại để phục vụ sứ mệnh 45/9?"
           }
         },
         11: {
           en: {
-            title: "Master 11/2 Day · Illuminated Radar",
-            aff: "I trust my clear intuitive flash and ground it in calm, practical grace.",
-            prompt: "What sudden insight or synchronicity surfaced today—and what one grounded step honors it?"
+            title: "Master 11/2 Day · Illuminated Timing",
+            aff: "I honor intuitive precision and translate every flash of insight into practical action.",
+            prompt: "What subtle pattern or alliance opportunity caught your eye today—and what concrete next step locks it in?"
           },
           vi: {
-            title: "Ngày Bậc Thầy 11/2 · Trực Giác Khai Sáng",
-            aff: "Mình tin vào tia sáng trực giác trong trẻo và neo nó vào một bước đi thực tế êm ái.",
-            prompt: "Tín hiệu trực giác hay sự trùng hợp tinh tế nào xuất hiện hôm nay, và một bước nhỏ nào giúp hiện thực hóa nó?"
+            title: "Ngày Bậc Thầy 11/2 · Thời Điểm Khai Sáng",
+            aff: "Mình trân trọng trực giác sắc bén và chuyển hóa mỗi tia sáng thành hành động cụ thể.",
+            prompt: "Tín hiệu tinh tế hay cơ hội hợp tác nào xuất hiện hôm nay—và bước đi thực tế nào sẽ chốt gọn nó?"
           }
         },
         22: {
           en: {
-            title: "Master 22/4 Day · Visionary Architecture",
-            aff: "I turn inspired vision into tangible craft, one steady stone at a time.",
-            prompt: "What long-term dream can you translate into a concrete blueprint or repeatable habit today?"
+            title: "Master 22/4 Day · Architectural Scale",
+            aff: "I verify the facts and build enduring structures one disciplined stone at a time.",
+            prompt: "What visionary 45/9 goal can you translate into a repeatable system or written blueprint today?"
           },
           vi: {
-            title: "Ngày Bậc Thầy 22/4 · Kiến Trúc Tầm Nhìn",
-            aff: "Mình chuyển hóa cảm hứng lớn thành công trình thực tế bằng từng viên gạch vững chắc.",
-            prompt: "Ước mơ dài hạn nào hôm nay có thể được phác thảo thành một bản kế hoạch hoặc thói quen cụ thể?"
+            title: "Ngày Bậc Thầy 22/4 · Quy Mô Kiến Tạo",
+            aff: "Mình kiểm chứng dữ kiện rõ ràng và dựng nên công trình bền vững từ từng viên đá kỷ luật.",
+            prompt: "Mục tiêu tầm cỡ 45/9 nào hôm nay có thể được phác thảo thành một quy trình chuẩn hoặc bản thiết kế cụ thể?"
           }
         }
       }
     },
     chaldean: {
       subtitle: {
-        en: "Comparing ancient Babylonian 1–8 phonetic vibrations (9 Sacred) across NGUYEN THI KIEU AN (55→10/1), AN (6), KIEU AN (20/2), THI KIEU AN (30/3), and NGUYEN AN (31/4).",
-        vi: "Đối chiếu rung động âm vị cổ Babylon 1–8 (số 9 thiêng) qua NGUYEN THI KIEU AN (55→10/1), AN (6), KIEU AN (20/2), THI KIEU AN (30/3) và NGUYEN AN (31/4)."
+        en: "Cheiro’s ancient 1–8 phonetic vibration audit: condensing ROBERT DALE BECKER (54/9) → ROBERT D BECKER (45/9 “The Sceptre”) locks East and West onto the exact same 45/9 harmonic.",
+        vi: "Kiểm chứng âm vị Chaldean 1–8 của Cheiro: rút gọn ROBERT DALE BECKER (54/9) → ROBERT D BECKER (45/9 “Quyền Trượng”) khóa chặt Đông và Tây vào cùng một tần số 45/9."
       },
       comparisonBanner: {
         birthBannerSuffix: {
-          en: "Chaldean 55 → 10/1 (Sub-9: 46 → 37) · 8 Divergent Tiles",
-          vi: "Chaldean 55 → 10/1 (Trừ 9: 46 → 37) · 8 Ô Khác Giá Trị"
+          en: "Chaldean 54/9 (22+13+19 · Above 52 Canon) · 5 Divergent Tiles (O, R, T)",
+          vi: "Chaldean 54/9 (22+13+19 · Vượt chuẩn 52) · 5 Ô Khác Giá Trị (O, R, T)"
         },
         dailyBannerSuffix: {
-          en: "100% Cross-System Invariant (A=1, N=5)",
-          vi: "Bất Biến Liên Hệ Thống 100% (A=1, N=5)"
+          en: "Chaldean 45/9 “The Sceptre” (22+4+19) — Drops DALE (13→4)",
+          vi: "Chaldean 45/9 “Quyền Trượng” (22+4+19) — Bỏ DALE (13→4)"
         },
         summaryHeader: {
-          en: "AN · EAST = WEST MATCH",
-          vi: "AN · ĐỒNG NHẤT ĐÔNG – TÂY"
+          en: "EAST = WEST 45/9 LOCK",
+          vi: "ĐỒNG NHẤT ĐÔNG–TÂY 45/9"
         },
-        summaryValue: "6 (Venus)",
+        summaryValue: "45/9 Sceptre",
         summarySubtext: {
-          en: "Expr 6 · SU 1 · Pers 5",
-          vi: "SM 6 · LH 1 · NC 5"
+          en: "Pyth 45/9 · Chald 45/9",
+          vi: "Pyth 45/9 · Chald 45/9"
         }
       },
       compounds: [
         {
-          num: "55 → 10/1",
-          nameEn: "The Wheel of Fortune (Cheiro >52 Rule: 46/37)",
-          nameVi: "Bánh Xe Vận Mệnh (Quy Tắc Cheiro >52: 46/37)",
-          whereEn: "Full Birth Name NGUYEN THI KIEU AN (25+10+14+6 = 55) & THI (10)",
-          whereVi: "Họ Tên Khai Sinh NGUYEN THI KIEU AN (55) & Tên Đệm THI (10)",
-          cheiroEn: "Because Cheiro’s classical compound lexicon spans 1–52 (matching the 52 weeks of the year), totals above 52 use two bridges: digit reduction (55 → 10, Wheel of Fortune: rise, honor, self-determined destiny) or subtracting 9 (55 − 9 = 46 → 37: extraordinary good fortune in love, friendship, and loyal partnerships).",
-          cheiroVi: "Do bộ hợp số cổ điển của Cheiro chỉ đi từ 1–52 (tương ứng 52 tuần trong năm), các tổng vượt 52 đọc theo hai nhánh: cộng rút gọn (55 → 10, Bánh Xe Vận Mệnh: danh dự, thăng tiến) hoặc trừ 9 (55 − 9 = 46 → 37: phúc lộc đặc biệt trong tình yêu, tri kỷ và hợp tác bền đẹp).",
-          goodmanEn: "Psychologically, both 10/1 and 37 emphasize that her name’s outer reputation rises swiftly whenever courage, ethical fairness, and generous partnerships work hand in hand.",
-          goodmanVi: "Dưới góc nhìn tâm lý, cả 10/1 và 37 đều cho thấy uy tín của Kiều An tỏa sáng mạnh mẽ nhất khi bản lĩnh tiên phong đi cùng lòng chính trực và những cộng sự tin cậy."
+          num: "45/9",
+          nameEn: "“The Sceptre” — Command & Intellectual Reward ★",
+          nameVi: "“Quyền Trượng” — Uy Quyền & Thành Quả Trí Tuệ ★",
+          whereEn: "Daily Operating Signature ROBERT D BECKER (22 + 4 + 19 = 45 → 9)",
+          whereVi: "Chữ Ký Hằng Ngày ROBERT D BECKER (22 + 4 + 19 = 45 → 9)",
+          cheiroEn: "Belonging to Cheiro’s prestigious 27/36/45 “Sceptre” series, 45/9 signifies authority, strategic command, and rich intellectual and commercial reward for executing one’s own original ideas.",
+          cheiroVi: "Thuộc chuỗi “Quyền Trượng” 27/36/45 danh giá của Cheiro, hợp số 45/9 biểu trưng cho uy thế lãnh đạo, bản lĩnh chiến lược và phần thưởng xứng đáng khi triển khai ý tưởng của chính mình.",
+          goodmanEn: "Remarkably, 45/9 locks identically onto his Pythagorean Component Expression (45/9)—confirming clean East–West signal alignment for contracts, advisory leadership, and scale.",
+          goodmanVi: "Đặc biệt hiếm có, 45/9 trùng khớp tuyệt đối với Sứ Mệnh Pythagoras (45/9)—xác nhận tín hiệu Đông–Tây trong trẻo cho hợp đồng, cố vấn cấp cao và mở rộng quy mô."
         },
         {
-          num: "6",
-          nameEn: "Venus — Magnetic Harmony & Grace",
-          nameVi: "Sao Kim — Sức Hút Hài Hòa & Duyên Dáng",
-          whereEn: "Daily Operating Name AN (A1 + N5 = 6 — 100% Invariant)",
-          whereVi: "Tên Thường Gọi AN (A1 + N5 = 6 — Bất Biến 100%)",
-          cheiroEn: "Pure Venus vibration: magnetic charm, aesthetic refinement, social ease, and effortless attraction of supportive people and refined environments.",
-          cheiroVi: "Rung động thuần khiết của Sao Kim: sức hút tự nhiên, gu thẩm mỹ tinh tế, dễ tạo thiện cảm và thu hút quý nhân cùng môi trường sống thanh lịch.",
-          goodmanEn: "Because both A(1) and N(5) are identical in Pythagorean and Chaldean tables, AN operates with zero East–West friction—filling her missing Karmic Lesson 6 every single day.",
-          goodmanVi: "Nhờ cả A(1) và N(5) đều giữ nguyên giá trị giữa hai hệ, tên AN vận hành hoàn toàn mượt mà không ma sát—bù đắp trực tiếp Bài học Nghiệp quả 6 mỗi ngày."
+          num: "54/9",
+          nameEn: "Persuasive Mercury–Rahu Power (Above 52 Canon)",
+          nameVi: "Sức Thuyết Phục Thủy–La Hầu (Vượt Chuẩn 52)",
+          whereEn: "Full Birth Name ROBERT DALE BECKER (22 + 13 + 19 = 54 → 9)",
+          whereVi: "Họ Tên Khai Sinh ROBERT DALE BECKER (22 + 13 + 19 = 54 → 9)",
+          cheiroEn: "Because Cheiro’s classical compound lexicon concludes at 52 (for the 52 weeks of the year), 54 sits outside the classical table—read in modern Chaldean practice as persuasive Mercury (5) + Rahu (4) energy demanding steady consistency and humility.",
+          cheiroVi: "Do bảng hợp số cổ điển của Cheiro kết thúc ở 52 (tương ứng 52 tuần trong năm), 54 nằm ngoài chuẩn cổ—được Chaldean hiện đại đọc là sức thuyết phục kết hợp Sao Thủy (5) và La Hầu (4), đòi hỏi sự bền bỉ và khiêm nhường.",
+          goodmanEn: "Retaining 54/9 for legal records while deploying 45/9 daily lifts DALE’s 13/4 turbulence and steps cleanly inside Cheiro’s classical command series.",
+          goodmanVi: "Giữ 54/9 trên giấy tờ pháp lý trong khi dùng 45/9 hằng ngày giúp bỏ qua nhiễu động 13/4 của DALE và bước gọn vào chuỗi Quyền Trượng cổ điển."
         },
         {
-          num: "25/7",
-          nameEn: "Strength Gained Through Experience",
-          nameVi: "Bản Lĩnh Chín Muồi Qua Trải Nghiệm",
-          whereEn: "Surname NGUYEN (N5+G3+U6+Y1+E5+N5 = 25 → 7)",
-          whereVi: "Họ NGUYEN (5+3+6+1+5+5 = 25 → 7)",
-          cheiroEn: "Cheiro describes 25 as discernment earned not from sheltered theory, but from real-world trials—rewarding the bearer with calm wisdom and late-blooming durability.",
-          cheiroVi: "Cheiro mô tả số 25 là sự sắc sảo không đến từ lý thuyết sách vở, mà được tôi luyện qua trải nghiệm thực tế—mang lại trí tuệ vững vàng và độ bền lâu dài.",
-          goodmanEn: "Echoes her Life Path 5 learning style and Subconscious Self 7: early experiments become the exact competitive moat that makes her mid-30s leadership unshakable.",
-          goodmanVi: "Đồng điệu sâu sắc với Đường Đời 5 và Tiềm Thức 7: chính những trải nghiệm thực chiến tuổi 20 trở thành lợi thế cạnh tranh vững chắc ở tuổi 30+."
+          num: "19/1",
+          nameEn: "“The Prince of Heaven” (Honor & Triumph)",
+          nameVi: "“Hoàng Tử Thiên Đàng” (Danh Dự & Vinh Quang)",
+          whereEn: "Surname BECKER (B2+E5+C3+K2+E5+R2 = 19 → 10/1)",
+          whereVi: "Họ BECKER (2+5+3+2+5+2 = 19 → 10/1)",
+          cheiroEn: "Symbolized by the Sun and Mars, Cheiro hails 19 as one of the most fortunate compounds in Chaldean lore—promising honor, esteem, leadership, and triumph over trials.",
+          cheiroVi: "Mang biểu tượng Mặt Trời và Sao Hỏa, Cheiro xếp 19 vào nhóm hợp số cát tường bậc nhất—hứa hẹn uy tín, sự kính trọng, bản lĩnh dẫn dắt và thắng lợi sau thử thách.",
+          goodmanEn: "Creates a rich East–West contrast with Western Pythagorean 19/1 cautions: claim your natural BECKER authority boldly while sharing credit and delegating generously.",
+          goodmanVi: "Tạo đối chiếu Đông–Tây thú vị với lưu ý 19/1 của phương Tây: hãy khẳng định uy tín họ BECKER mạnh mẽ đi cùng sự chia sẻ công trạng và ủy quyền rộng rãi."
         },
         {
-          num: "20/2",
-          nameEn: "The Awakening (Spiritual Call)",
-          nameVi: "Sự Thức Tỉnh (Tiếng Gọi Nội Tâm)",
-          whereEn: "Compound Given Name KIEU AN (KIEU 14 + AN 6 = 20 → 2)",
-          whereVi: "Tên Ghép KIEU AN (KIEU 14 + AN 6 = 20 → 2)",
-          cheiroEn: "Called “The Awakening” or “Judgement” in classical symbolism: signals a fresh purpose, elevated ideals, and a focus on meaningful mission over purely materialistic striving.",
-          cheiroVi: "Trong biểu tượng cổ điển mang tên “Sự Thức Tỉnh”: đánh dấu bước chuyển nhận thức mới, lý tưởng cao đẹp và hướng về ý nghĩa sâu xa thay vì chỉ chạy theo vật chất thuần túy.",
-          goodmanEn: "Makes KIEU AN a lovely signature for mentoring, writing, creative direction, and purpose-led work—echoing her Master 11/2 Birthday and emerging Maturity 9.",
-          goodmanVi: "Biến KIEU AN thành chữ ký tuyệt đẹp cho viết lách, sáng tạo, cố vấn và các dự án giàu giá trị nhân văn—hòa nhịp với Ngày Sinh 11/2 và Trưởng Thành 9."
+          num: "22/4",
+          nameEn: "Visionary Scale & Clear-Eyed Verification",
+          nameVi: "Quy Mô Kiến Tạo & Thẩm Định Tỉnh Táo",
+          whereEn: "First Name ROBERT (R2+O7+B2+E5+R2+T4 = 22 → 4)",
+          whereVi: "Tên Chính ROBERT (2+7+2+5+2+4 = 22 → 4)",
+          cheiroEn: "Cheiro’s classical text cautions 22 against illusion, daydreaming, or placing blind trust in poor advisers; modern Chaldean business guides read 22 as Master Builder scale once grounded in facts.",
+          cheiroVi: "Văn bản cổ của Cheiro nhắc 22 tránh ảo tưởng hoặc đặt niềm tin mù quáng vào cố vấn thiếu chuẩn; còn Chaldean kinh doanh hiện đại xem 22 là tầm vóc Kiến tạo Bậc Thầy khi có kiểm chứng thực tế.",
+          goodmanEn: "Reinforces Robert’s 16/7 due-diligence rule: verify every partner’s numbers firsthand before committing capital or reputation.",
+          goodmanVi: "Củng cố nguyên tắc thẩm định 16/7 của Robert: luôn tự kiểm chứng số liệu và cam kết của đối tác trước khi đặt vốn hoặc uy tín."
         },
         {
-          num: "30/3",
-          nameEn: "Mental Superiority & Material Detachment",
-          nameVi: "Trí Tuệ Siêu Việt & Thanh Cao Vật Chất",
-          whereEn: "Middle + Given THI KIEU AN (THI 10 + KIEU 14 + AN 6 = 30 → 3 · Pyth 44/8)",
-          whereVi: "Tên Đệm + Tên Chính THI KIEU AN (10 + 14 + 6 = 30 → 3 · Pyth 44/8)",
-          cheiroEn: "Cheiro classifies 30 as “The Loner / Thoughtful Deduction”—sharp intellectual superiority that can put mental ideas above mundane profit unless intentionally anchored.",
-          cheiroVi: "Cheiro định nghĩa số 30 là năng lượng tư duy suy luận sắc bén và trí tuệ vượt trội—có xu hướng đặt giá trị tinh thần lên trên lợi ích vật chất nếu không chủ động neo thực tế.",
-          goodmanEn: "Remarkably paired with Pythagorean 44/8 (Master Architect / Executive 8): shows how THI KIEU AN bridges lofty philosophical ideas with material mastery when commercial clarity stays engaged.",
-          goodmanVi: "Tạo đối trọng thú vị với tổng Pythagoras 44/8 (Kiến tạo & Điều hành): cho thấy cụm THI KIEU AN kết nối lý tưởng cao rộng với bản lĩnh thực thi khi giữ rõ mục tiêu thương mại."
-        },
-        {
-          num: "31/4",
-          nameEn: "The Recluse vs. Pythagorean Master 11/2",
-          nameVi: "Ẩn Sĩ Độc Bản vs. Bậc Thầy 11/2",
-          whereEn: "Short Professional Signature NGUYEN AN (Chaldean 31/4 vs. Pyth 38/11/2)",
-          whereVi: "Chữ Ký Ngắn NGUYEN AN (Chaldean 31/4 đối chiếu Pythagoras 38/11/2)",
-          cheiroEn: "Cheiro cautions that 31 carries brilliant, independent originality yet can feel solitary or isolated materially—standing in dramatic contrast to its Pythagorean Master 11/2 total!",
-          cheiroVi: "Cheiro lưu ý số 31 mang trí tuệ độc đáo, tự lập cao nhưng có thể tạo cảm giác đơn độc về mặt vật chất—tạo nên sự tương phản cực kỳ đáng chú ý với tổng Bậc Thầy 11/2 bên Pythagoras!",
-          goodmanEn: "Strategic guardrail: deploy NGUYEN AN selectively for international stages or solo visionary thought-leadership—never without commercial pricing boundaries, preferring AN (6) or full NGUYEN THI KIEU AN (55→10/1) for commerce.",
-          goodmanVi: "Nguyên tắc ứng dụng: chỉ dùng NGUYEN AN có chủ đích trên diễn đàn quốc tế hoặc vai trò chuyên gia tư tưởng (kèm kỷ luật tài chính rõ ràng); ưu tiên AN (6) hoặc tên đầy đủ cho giao dịch thương mại."
-        },
-        {
-          num: "14/5",
-          nameEn: "Movement, Communication & Prudent Risk",
-          nameVi: "Dịch Chuyển, Giao Tiếp & Quản Trị Rủi Ro",
-          whereEn: "Middle Name KIEU (K2+I1+E5+U6 = 14 → 5)",
-          whereVi: "Tên Đệm KIEU (2+1+5+6 = 14 → 5)",
-          cheiroEn: "Associated with dynamic motion, commerce, media, and magnetic public reach—advising caution against speculative gambles and hasty pledges.",
-          cheiroVi: "Gắn liền với truyền thông, thương mại, sự linh hoạt và sức lan tỏa—nhắc nhở quản trị rủi ro tỉnh táo và tránh đầu cơ cảm tính.",
-          goodmanEn: "Reinforces her Life Path 5 vitality: verify details before signing, and channel kinetic energy into high-craft communications and adaptable ventures.",
-          goodmanVi: "Cộng hưởng với sức sống Đường Đời 5: luôn kiểm chứng kỹ điều khoản trước khi ký kết và dồn năng lượng vào truyền thông tinh tế, sáng tạo."
+          num: "13/4 → 4",
+          nameEn: "Transformative Disruption → Grounded Anchor",
+          nameVi: "Biến Động Chuyển Hóa → Điểm Neo Vững Chắc",
+          whereEn: "Middle Segment Shift: DALE (4+1+3+5 = 13/4) → Daily D (4)",
+          whereVi: "Chuyển Đổi Tên Đệm: DALE (4+1+3+5 = 13/4) → Hằng Ngày D (4)",
+          cheiroEn: "Cheiro explicitly notes 13 is “not unlucky, as often supposed,” yet links it to upheaval and sudden changes of plans—demanding strict wisdom to harness its transformative force.",
+          cheiroVi: "Cheiro nhấn mạnh 13 “không hề xui xẻo như lời đồn”, nhưng gắn liền với sự xáo trộn và thay đổi kế hoạch đột ngột—đòi hỏi bản lĩnh cao để chế ngự.",
+          goodmanEn: "Condensing DALE to pure D (4) keeps the stabilizing Rahu/Uranus structural anchor intact while removing 13’s recurring detour friction from everyday business.",
+          goodmanVi: "Rút gọn DALE thành chữ D (4) thuần khiết giúp giữ trọn điểm neo cấu trúc vững vàng mà loại bỏ ma sát rẽ ngang của 13 khỏi giao dịch hằng ngày."
         }
       ]
     },
@@ -2196,157 +2054,157 @@
         vi: "Chiến Lược Dung Hòa:"
       },
       journalPlaceholder: {
-        en: "Write your private thoughts, 2027 goals, or daily reflections here (stored only in this browser)...",
-        vi: "Ghi lại chiêm nghiệm riêng, mục tiêu 2027 hoặc nhật ký hằng ngày của bạn tại đây (chỉ lưu trên trình duyệt này)..."
+        en: "Record your 2027–2029 Chariot blueprint, ego-audit notes, or daily reflections here (stored privately in this browser)...",
+        vi: "Ghi lại bản thiết kế Cỗ Xe 2027–2029, nhật ký rà soát bản ngã hoặc chiêm nghiệm hằng ngày của bạn tại đây (chỉ lưu riêng trên trình duyệt này)..."
       },
       paradoxes: [
         {
           id: "freedom-structure",
-          numbers: "LP 23/5 + HP 5 ↔ Expr 13/4 + Missing 4",
+          numbers: "Double 14/5 + RT 5 ↔ Bridge 4 + Missing Lo Shu 4 + 2027 PY 13/4",
           en: {
-            title: "The Unchained Builder Paradox",
-            friction: "Five 5s in her name plus Life Path 5 crave open horizons and rapid variety, while Expression 13/4 and Doubled Challenge 4 refuse shortcuts—yet digit 4 is absent from both birthdate and name.",
-            strategy: "Build “minimum viable structure”: 2-hour protected deep-work blocks, one visual Kanban board, and automated savings—so reliable systems liberate your 5 mind to explore without chaos."
+            title: "The Structure-Unlocks-Freedom Paradox",
+            friction: "Double 14/5 (Life Path & Maturity) plus lateral Rational Thought 5 resist cages and crave fresh horizons, yet Bridge 4, missing Lo Shu 4 (1 digit shy of Golden Raj Yog), and 2027 PY 13/4 demand methodical systems without shortcuts.",
+            strategy: "Treat structure as the steel chassis of your Chariot—not a cage. Lock a fixed 90-minute morning Solo Sovereign Block and one monthly cash-flow sheet so repeatable order multiplies your 5 agility into 2028 liftoff."
           },
           vi: {
-            title: "Nghịch Lý Kiến Trúc Sư Yêu Tự Do",
-            friction: "Năm chữ số 5 cùng Đường Đời 5 khao khát tự do và đổi mới liên tục, trong khi Sứ Mệnh 13/4 và Thử Thách kép 4 từ chối đường tắt—dù số 4 vắng bóng ở cả ngày sinh lẫn tên.",
-            strategy: "Xây “kỷ luật tối giản thông minh”: khung 2 giờ tập trung sâu mỗi sáng, một bảng quản lý trực quan và tiết kiệm tự động—để hệ thống giải phóng tâm trí số 5 bay cao mà không rối nhịp."
+            title: "Nghịch Lý Kỷ Luật Mở Khóa Tự Do",
+            friction: "Bộ đôi 14/5 (Đường Đời & Trưởng Thành) cùng Tư duy Lý trí 5 dị ứng với khuôn khổ gò bó và khao khát đột phá, nhưng Cầu nối 4, ô Lo Shu 4 khuyết và Năm CN 2027 (13/4) lại đòi hỏi hệ thống bài bản không đi đường tắt.",
+            strategy: "Hãy xem kỷ luật là khung thép của Cỗ Xe Chuyển Đổi—không phải chiếc lồng. Giữ cố định 90 phút sáng tự chủ và một bảng dòng tiền định kỳ hằng tháng để sự ngăn nắp nhân đôi sức bật số 5 cho năm 2028."
           }
         },
         {
-          id: "warmth-reserve",
-          numbers: "Soul Urge 24/6 ↔ Pers 16/7 + Missing 6",
+          id: "steward-sovereign",
+          numbers: "Daily Lesson 1 + HP 2 + Pers 33/6 ↔ Lo Shu 11 + Birthday 17/8",
           en: {
-            title: "The Warm Sanctuary Behind Poised Glass",
-            friction: "Her inner heart (24/6) craves beauty, loyal connection, and caring community, yet strangers first meet composed, analytical 16/7 reserve—and missing 6 tests clean relational boundaries.",
-            strategy: "Lead daily interactions with AN (Venus 6 · Pers 5) to invite instant warmth, then let honest boundaries protect your energy so generosity never tips into quiet resentment."
+            title: "The Generous Mentor vs. Lead Author Paradox",
+            friction: "Condensing DALE → D drops his lone A(1) while amplifying diplomatic Hidden Passion 2 and protective 6/33/6 stewardship—risking over-accommodating others’ agendas before his own flagship venture.",
+            strategy: "Draw deliberately on immutable Lo Shu double-11 and Birthday 17/8: complete your own top pioneering deliverable in the first 90 minutes of every workday before stepping into counsel or mediation."
           },
           vi: {
-            title: "Trái Tim Ấm Áp Sau Lớp Kính Điềm Tĩnh",
-            friction: "Nội tâm (24/6) yêu cái đẹp và sự gắn kết chân thành, nhưng người mới gặp lại thấy vẻ 16/7 kín đáo, sắc sảo—còn bài học khuyết 6 thử thách ranh giới trong việc cho đi.",
-            strategy: "Khởi đầu giao tiếp bằng tên AN (Sao Kim 6 · Nhân cách 5) để mở thiện cảm tự nhiên, đồng thời giữ ranh giới trung thực để lòng tốt luôn nhẹ nhõm, bền lâu."
+            title: "Nghịch Lý Cố Vấn Hào Phóng vs. Người Cầm Lái",
+            friction: "Rút gọn DALE → D bỏ chữ A(1) duy nhất đồng thời tăng mạnh ngoại giao số 2 và bảo trợ 6/33/6—dễ khiến Robert ưu tiên giải quyết việc của người khác trước dự án mũi nhọn của chính mình.",
+            strategy: "Kích hoạt cặp 11 bẩm sinh trên Lo Shu và Ngày Sinh 17/8: luôn hoàn thành ưu tiên tiên phong của bản thân trong 90 phút đầu ngày trước khi nhận lời cố vấn hay hòa giải."
           }
         },
         {
-          id: "lightning-grounding",
-          numbers: "Master 11/2 + Vacillating 53.3% ↔ Grounded 6.7%",
+          id: "southeast-paradox",
+          numbers: "Missing Lo Shu 4 (SE Wood) ↔ Male Kua 8 SE Jue Ming (Metal)",
           en: {
-            title: "High-Voltage Antenna on Fast Feet",
-            friction: "Master 11/2 sensitivity plus Strong Mental/Intuitive planes (66.7%) and 53.3% Vacillating letters (Master 38/11) can trigger overstimulation and decision fatigue when moving at 5’s speed.",
-            strategy: "Anchor your nervous system physically every day: Kua 1 Water/Wood sanctuary rituals (morning walks, breathwork, facing SE/E/S/N while working), and never make major calls when exhausted."
+            title: "The Southeast (4) Feng Shui Paradox",
+            friction: "Missing Lo Shu digit 4 belongs to Southeast (Wood), yet for Male Kua 8, Southeast is Jue Ming (Total Loss — Metal star), meaning aggressive Southeast activation would backfire.",
+            strategy: "Keep Southeast quiet, spotless, and low-traffic, drained calmly with navy/slate Water accents (zero Metal). Feed missing Wood 4 personally through a solid timber desk, wooden pen, fixed weekly ledger, and one thriving green plant in the East (simultaneously draining East’s Liu Sha)!"
           },
           vi: {
-            title: "Ăng-Ten Cao Áp Trên Đôi Chân Thần Tốc",
-            friction: "Độ nhạy Bậc Thầy 11/2 cùng 66,7% Trí tuệ/Trực giác và 53,3% nhịp Dao động (38/11) dễ gây quá tải thần kinh hoặc mệt mỏi quyết định khi chạy theo tốc độ của số 5.",
-            strategy: "Neo cơ thể về mặt đất mỗi ngày: đi bộ ngoài trời, hít thở sâu, bài trí góc làm việc hợp hướng Kua 1 (Đông Nam, Đông, Nam, Bắc) và không bao giờ chốt việc lớn lúc kiệt sức."
+            title: "Nghịch Lý Phong Thủy Cung Đông Nam (Số 4)",
+            friction: "Ô Lo Shu số 4 khuyết thuộc cung Đông Nam (hành Mộc), nhưng với Nam Kua 8 thì Đông Nam lại là Tuyệt Mệnh (sao Kim)—nên kích hoạt mạnh ở Đông Nam sẽ phản tác dụng.",
+            strategy: "Giữ cung Đông Nam yên tĩnh, gọn sạch, tiết giảm nhẹ bằng sắc Thủy (xanh navy/xám đá, bỏ đồ Kim loại). Nuôi hành Mộc số 4 qua bàn làm việc gỗ tự nhiên, bút gỗ, sổ tuần cố định và một chậu cây xanh hướng Đông (tiện hóa giải luôn Lục Sát)!"
           }
         },
         {
-          id: "signature-duality",
-          numbers: "NGUYEN AN: Pyth 11/2 ↔ Chaldean 31/4",
+          id: "ego-humility",
+          numbers: "Birthday 17/8 + Cornerstone R(9) ↔ Essence 16/7 + Kua 8 Stillness",
           en: {
-            title: "The Strategic Signature Paradox",
-            friction: "Short signature NGUYEN AN illuminates Pythagorean Master 11/2 yet translates to Chaldean 31/4 (The Recluse)—brilliant originality that can feel solitary in pure commerce.",
-            strategy: "Deploy your three names intentionally like precision lenses: AN (6) for daily magnetism & client trust, KIEU AN (25/7 · 20/2) for creative depth & mentoring, and full legal NGUYEN THI KIEU AN (13/4 · 55→10/1) for lasting contracts."
+            title: "The Executive Drive vs. Ego-Free Audit Paradox",
+            friction: "Formidable 17/8 command and fast Capstone T(2) drive can tempt control or impatience when external traction feels slower during reflective 7 months and 2027’s build phase.",
+            strategy: "Embrace 16/7 voluntary reinvention and Decoz’s 17/8 key (“success through detachment”): invite candid feedback, retire outdated titles voluntarily in March 2027, and trust that quiet steel-forging powers 2028’s effortless surge."
           },
           vi: {
-            title: "Nghịch Lý Chiến Lược Chữ Ký",
-            friction: "Chữ ký ngắn NGUYEN AN sáng rực Bậc Thầy 11/2 theo Pythagoras nhưng lại mang số 31/4 (Ẩn sĩ) bên Chaldean—sắc sảo độc bản nhưng dễ tạo cảm giác đơn độc trong thương mại thuần túy.",
-            strategy: "Sử dụng linh hoạt bộ ba tên gọi có chủ đích: AN (6) cho giao tiếp và khách hàng, KIEU AN (25/7 · 20/2) cho sáng tạo và cố vấn, và họ tên đầy đủ NGUYEN THI KIEU AN (13/4 · 55→10/1) cho hợp đồng dài hạn."
+            title: "Nghịch Lý Uy Quyền Điều Hành vs. Rà Soát Không Bản Ngã",
+            friction: "Uy thế 17/8 cùng nhịp nhanh của Chữ cuối T(2) dễ tạo cảm giác muốn kiểm soát hoặc nóng ruột trong các tháng số 7 trầm lắng và năm xây nền 2027.",
+            strategy: "Đón nhận tinh thần tái sinh tự nguyện 16/7 và bí quyết 17/8 (“thành công nhờ sự ung dung”): lắng nghe phản biện thẳng thắn, tự nguyện buông vai trò cũ vào Tháng 3/2027 để khung thép sẵn sàng cho cú bứt tốc 2028."
           }
         }
       ],
       domains: [
         {
-          id: "career-signature",
+          id: "four-wheeled-chariot",
           en: {
-            title: "Career, Leadership & 4-Signature Deployment",
-            summary: "Deploy each version of her name intentionally across legal contracts, daily rapport, creative leadership, and international thought-leadership—aligned with Doubled Pinnacle 8 (2027–2035).",
+            title: "The Four-Wheeled Chariot & Name-Shift Protocol",
+            summary: "North Star: Operate as a Sovereign Catalyst & Trusted Mentor-Architect—monetizing discernment, voice (3), and strategic reach (45/9) rather than exhaustive manual labor.",
             checks: [
-              "NGUYEN THI KIEU AN (13/4 · Chaldean 55→10/1): Reserve for legal contracts, equity agreements, and long-horizon asset building.",
-              "AN (Venus 6 · 100% East–West invariant): Lead everyday networking, client trust, and approachable team leadership.",
-              "KIEU AN (Pyth 25/7 · Chaldean 20/2): Anchor editorial voice, creative direction, brand authorship, and mentoring.",
-              "NGUYEN AN (Pyth 38/11/2 vs. Chaldean 31/4): Deploy selectively for international stages or solo thought-leadership—always paired with explicit commercial pricing guardrails."
+              "Wheel 1 · Engine (Superpowers): Lead with your Lo Shu Central Cross (3–5–7 Empathy + 9–5–1 Will), Birthday 17/8 judgment, Rational Thought 5 agility, and Hidden Passion 2 diplomacy.",
+              "Wheel 2 · Chassis (Identity): Use ROBERT D BECKER / Robert D. Becker uniformly across email, LinkedIn, domain, cards, and contracts to lock Chaldean 45/9 (“The Sceptre”) & Master 33/6 Personality.",
+              "Wheel 3 · Gearbox (Timing): Honor 2027 Build (PY 13/4 × Ess 16/7) → 2028 Open Throttle (PY 14/5) → 2029 Sovereign Harvest (PY 15/6 × Ess 12/3).",
+              "Wheel 4 · Road Grip (Kua 8 Sanctuary): Face SW (218°–247.5°) at your command desk, sleep crown NW, audit ledgers in NE, and negotiate facing West."
             ]
           },
           vi: {
-            title: "Sự Nghiệp, Lãnh Đạo & 4 Quy Tắc Dùng Tên",
-            summary: "Ứng dụng có chủ đích từng phiên bản tên cho hợp đồng pháp lý, kết nối hằng ngày, dẫn dắt sáng tạo và diễn đàn quốc tế—đồng nhịp Đỉnh Cao 8 kép (2027–2035).",
+            title: "Cỗ Xe Bốn Bánh & Giao Thức Chuyển Đổi Chữ Ký",
+            summary: "Sao Bắc Đẩu: Vận hành như Nhà Xúc Tác Tự Chủ & Kiến Trúc Sư Cố Vấn—biến bản lĩnh thẩm định, tiếng nói (3) và tầm ảnh hưởng (45/9) thành giá trị thay vì lao động nặng nhọc.",
             checks: [
-              "NGUYEN THI KIEU AN (13/4 · Chaldean 55→10/1): Dùng cho hợp đồng pháp lý, thỏa thuận cổ phần và xây dựng tài sản dài hạn.",
-              "AN (Sao Kim 6 · bất biến Đông–Tây 100%): Dùng cho kết nối hằng ngày, xây niềm tin khách hàng và phong thái lãnh đạo gần gũi.",
-              "KIEU AN (Pyth 25/7 · Chaldean 20/2): Định vị cho sáng tạo nội dung, định hướng thương hiệu, diễn thuyết và cố vấn.",
-              "NGUYEN AN (Pyth 38/11/2 vs. Chaldean 31/4): Chỉ dùng chọn lọc trên sân khấu quốc tế hoặc vai trò chuyên gia tư tưởng—luôn kèm ranh giới giá trị thương mại rõ ràng."
+              "Bánh 1 · Động Cơ (Nội Lực): Dẫn dắt bằng Chữ Thập Trung Tâm Lo Shu (3–5–7 Thấu cảm + 9–5–1 Ý chí), tầm nhìn 17/8, tốc độ Tư duy 5 và ngoại giao số 2.",
+              "Bánh 2 · Khung Xe (Nhận Diện): Dùng nhất quán ROBERT D BECKER / Robert D. Becker trên email, hồ sơ, tên miền, danh thiếp và hợp đồng để khóa Chaldean 45/9 & Nhân Cách 33/6.",
+              "Bánh 3 · Hộp Số (Thời Điểm): Tôn trọng đúng nhịp 2027 Đóng Khung (CN 13/4 × TC 16/7) → 2028 Tăng Tốc (CN 14/5) → 2029 Thu Hoạch (CN 15/6 × TC 12/3).",
+              "Bánh 4 · Độ Bám Đường (Không Gian Kua 8): Quay bàn hướng Tây Nam (218°–247.5°), đầu giường Tây Bắc, góc sổ sách Đông Bắc và đàm phán nhìn hướng Tây."
             ]
           }
         },
         {
-          id: "grounding-4-kua1",
+          id: "launch-90-days",
           en: {
-            title: "5 Concrete Grounding-4 Rituals & Kua 1 Sanctuary",
-            summary: "Bridge her empty 4 cell and Lo Shu 4–3–8 gap with five lightweight, non-restrictive practices—reinforced by Female Kua 1 (Kan Water feeding 1995 Yin Wood) spatial alignment.",
+            title: "90-Day Launch Checklist (January – March 2027)",
+            summary: "Execute five high-leverage foundation moves across Q1 2027 before April’s executive architecture (PM 8) and June’s flagship launch (PM 10/1).",
             checks: [
-              "Sunday 20-Minute Trellis: Review cashflow, top 3 weekly deliverables, and calendar white space every Sunday evening.",
-              "24-Hour Pause Rule: Sleep 24 hours before signing major commitments or launching impulsive 5 detours.",
-              "Two-Project Cap (13/4 Focus Rule): Run at most two active flagship initiatives at once—finish or archive before adding a third.",
-              "Kua 1 Environmental Anchors: Face Southeast (Sheng Qi) at your desk, orient sleep toward East/South, and bring Water/Wood textures (navy, emerald, timber) into your workspace.",
-              "Daily 30-Minute Nervous-System Downshift (11/2 Hygiene): Unplugged walk, breathwork, or quiet solitude to discharge high-voltage sensory input."
+              "Jan 1–15 (PM 5): Standardize Robert D. Becker / ROBERT D BECKER uniformly across email signatures, advisory letterhead, bios, and domain assets.",
+              "Jan 15–31 (PM 5): Install your fixed 90-minute morning Solo Sovereign Block (countering Daily Lesson 1 & missing Lo Shu 4) plus a single monthly cash-flow/KPI sheet (Lo Shu 8).",
+              "Feb 4–28 (Post-Li Chun, PM 6): Take clean compass readings; rotate desk SW (218°–247.5°), bed headboard NW (or W), tidy NE & SE (navy/slate Water), and place one green plant in East.",
+              "Feb 15–28 (PM 6): Convene 2027–2029 alignment dialogues with spouse, family, and top 3–5 trusted allies seated facing West (Yan Nian).",
+              "Mar 15–24 (PM 7 → Essence 16/7): Take a 48-hour Age-62 Birthday Ego-Audit retreat around Mar 17; retire outdated titles and lock the one flagship offer for April–June."
             ]
           },
           vi: {
-            title: "5 Nghi Thức Neo Số 4 & Không Gian Kua 1",
-            summary: "Lấp đầy khoảng trống ô số 4 và trục Lo Shu 4–3–8 bằng năm thói quen gọn nhẹ không gò bó—kết hợp phong thủy Nữ Kua 1 (Khảm Thủy dưỡng Mộc 1995).",
+            title: "Danh Mục Khởi Động 90 Ngày (Tháng 1 – Tháng 3/2027)",
+            summary: "Thực hiện năm bước kiến tạo đòn bẩy cao trong Quý 1/2027 trước khi chốt kiến trúc thương mại Tháng 4 (8) và ra mắt mũi nhọn Tháng 6 (10/1).",
             checks: [
-              "Khung 20 Phút Tối Chủ Nhật: Rà soát dòng tiền, 3 đầu việc trọng tâm tuần mới và khoảng trống nghỉ ngơi cố định.",
-              "Quy Tắc Tạm Dừng 24 Giờ: Chờ đủ 24 giờ trước khi ký cam kết lớn hoặc rẽ nhánh theo hứng khởi nhất thời của số 5.",
-              "Giới Hạn Tối Đa 2 Dự Án (Quy Tắc 13/4): Chỉ chạy song song tối đa hai dự án mũi nhọn—hoàn tất hoặc đóng gọn rồi mới mở thêm.",
-              "Điểm Neo Không Gian Kua 1: Quay bàn làm việc hướng Đông Nam (Sinh Khí), hướng ngủ Đông/Nam và thêm chất liệu Thủy–Mộc (xanh biển sâu, xanh ngọc, gỗ tự nhiên).",
-              "30 Phút Hạ Nhiệt Thần Kinh Mỗi Ngày (Vệ Sinh 11/2): Đi bộ không màn hình, hít thở sâu hoặc tĩnh tại để giải phóng quá tải cảm giác."
+              "01–15/01 (Tháng 5): Đồng bộ Robert D. Becker / ROBERT D BECKER trên chữ ký email, hồ sơ cố vấn, tiêu đề thư và tài sản số.",
+              "15–31/01 (Tháng 5): Thiết lập khung 90 phút sáng tự chủ (cân bằng Bài học 1 & khuyết Lo Shu 4) cùng một bảng dòng tiền/KPI cố định hằng tháng (Lo Shu 8).",
+              "04–28/02 (Sau Lập Xuân, Tháng 6): Đo la bàn chuẩn; xoay bàn hướng TN (218°–247.5°), đầu giường TB (hoặc T), dọn gọn ĐB & ĐN (thêm sắc Thủy xanh navy) và đặt một cây xanh hướng Đông.",
+              "15–28/02 (Tháng 6): Chia sẻ lộ trình 2027–2029 cùng bạn đời, gia đình và 3–5 đồng minh chủ chốt khi ngồi nhìn hướng Tây (Diên Niên).",
+              "15–24/03 (Tháng 7 → Tinh Chất 16/7): Nghỉ chiến lược 48 giờ quanh sinh nhật 62 (17/03); tự nguyện khép lại vai trò cũ và chốt đúng một gói cố vấn chủ lực cho Tháng 4–6."
             ]
           }
         },
         {
-          id: "love-boundaries",
+          id: "kua8-remedies",
           en: {
-            title: "Love, Partnership & Relational Rituals",
-            summary: "Harmonize Life Path 5’s need for breathing room with Soul Urge 24/6’s craving for warm devotion, 16/7 private resets, and Master 11/2’s deep empathy.",
+            title: "Kua 8 Gen Mountain Sanctuary & Lo Shu Elemental Remedies",
+            summary: "Behavior first, clean uncluttered spatial cues second—leveraging the rare overlap where missing Lo Shu Earth squares (2 & 8) sit inside Auspicious West Group palaces.",
             checks: [
-              "Narrate Your Quiet Resets (16/7 & Balance 1): Tell loved ones warmly when you need solo recharge space so composure is never misread as coldness.",
-              "Separate Loving Care From Anxious Fixing (Karmic Lesson 6): Offer steady presence and honest boundaries rather than rescuing others out of guilt.",
-              "Leverage the 2027–2030 Essence 15/6 Plateau Intentionally: Invest in home beauty, joyful shared rituals, and loyal, reciprocal partnerships."
+              "Southwest (Sheng Qi #1 · Missing Lo Shu 2): Angle command desk 218°–247.5° with warm stone, ceramic vessels, sand/ochre accents & paired lamps; pair with a 3-second listening pause.",
+              "Northwest (Tian Yi #2 · 2027 1 White Double Synergy): Point bed headboard NW and anchor morning hydration/conditioning here to keep your double-14/5 body strong.",
+              "Northeast (Fu Wei #4 · Missing Lo Shu 8): Keep study shelf and financial ledger spotless with raw quartz or stone; avoid heavy NE construction in 2027 (Year Breaker).",
+              "East (Liu Sha) & Southeast (Jue Ming · Missing Lo Shu 4): Keep SE quiet with navy/slate Water accents (zero Metal); feed Wood 4 via a solid timber desk, wooden pen, and a vibrant green plant in the East."
             ]
           },
           vi: {
-            title: "Tình Cảm, Đồng Hành & Nghi Thức Quan Hệ",
-            summary: "Hòa điệu nhu cầu không gian tự do của Đường Đời 5 với khát vọng gắn bó ấm áp của Linh Hồn 24/6, nhịp lắng 16/7 và độ thấu cảm sâu của Bậc Thầy 11/2.",
+            title: "Không Gian Quẻ Cấn (Kua 8) & Hóa Giải Ngũ Hành Lo Shu",
+            summary: "Thói quen là gốc, bài trí gọn sạch là trợ lực—tận dụng lợi thế hiếm có khi hai ô Thổ khuyết (2 & 8) nằm ngay trong hai cung Cát Tây Tứ Mệnh.",
             checks: [
-              "Nói Rõ Khi Cần Khoảng Lặng (16/7 & Cân Bằng 1): Chia sẻ ấm áp với người thương mỗi khi bạn cần nạp pin riêng để sự điềm tĩnh không bị hiểu lầm là xa cách.",
-              "Tách Bạch Yêu Thương Khỏi Ôm Đồm (Bài Học 6): Trao sự hiện diện chân thành cùng ranh giới rõ ràng thay vì gánh thay vì cả nể.",
-              "Tận Dụng Chủ Đích Cao Nguyên 15/6 (2027–2030): Đầu tư vào vẻ đẹp tổ ấm, những thói quen chung vui vẻ và các mối quan hệ tương xứng."
+              "Tây Nam (Sinh Khí #1 · Khuyết Lo Shu 2): Xoay bàn điều hành 218°–247.5° cùng đá tự nhiên, đồ gốm, màu cát/vàng đất và cặp đèn đôi; kết hợp thói quen dừng 3 giây lắng nghe.",
+              "Tây Bắc (Thiên Y #2 · Cộng Hưởng Sao 1 Bạch 2027): Kê đầu giường hướng Tây Bắc và neo thói quen rèn thể lực/phục hồi tại đây để giữ cơ thể 14/5 luôn sung sức.",
+              "Đông Bắc (Phục Vị #4 · Khuyết Lo Shu 8): Giữ kệ sách và sổ tài chính gọn sạch với đá thạch anh thô; tránh động thổ/sửa chữa lớn ở ĐB trong 2027 (Tuế Phá).",
+              "Đông (Lục Sát) & Đông Nam (Tuyệt Mệnh · Khuyết Lo Shu 4): Giữ ĐN tĩnh sạch với sắc Thủy xanh navy (không để Kim loại); nuôi Mộc số 4 qua bàn gỗ thật, bút gỗ và chậu cây xanh hướng Đông."
             ]
           }
         },
         {
-          id: "roadmap-2027",
+          id: "horizon-2027-2029",
           en: {
-            title: "2027 Quarter-by-Quarter Launch Roadmap",
-            summary: "Navigate your PY 1 launch inside Master Universal Year 11/2 and Age Digit 9 with rhythmic precision—honoring the Jan 1–Jun 10 handover before full ignition.",
+            title: "3-Year Horizon Milestones (2027–2029 Reinvention Arc)",
+            summary: "Respect the exact PY 4 → 5 → 6 cadence across ages 61–64 so every quarter compounds cleanly into durable mentor-architect legacy.",
             checks: [
-              "Q1 (Jan–Mar · PM 2→3→4): Align key allies, pitch fresh concepts, and install your March missing-4 workflow.",
-              "Q2 (Apr–Jun · PM 5→6→7): Experiment boldly in April, beautify sanctuary in May, and take a 48-hr strategy retreat on June 11 (Dual-Calendar Sync).",
-              "Q3 (Jul–Sep · PM 8→9→10/1): Claim July executive authority, prune non-essentials in August, and execute your Premier Double-1 Launch in September with an aligned partner.",
-              "Q4 (Oct–Dec · PM 11/2→12/3→13/4): Calibrate intuitive breakthroughs in Oct (11/2), ship concrete prototypes in Nov (UM 22/4), and lock SOPs & finances in Dec (13/4)."
+              "2027 · Build the Chariot (PY 13/4 · Ess 16/7 · Ages 61→62): Complete shift to ROBERT D BECKER; launch flagship offer in June (PM 10/1); amplify voice in August (PM 12/3); execute marquee Oct peak (PM 14/5, 10/10).",
+              "2028 · Open the Throttle (PY 14/5 · Ess 16/7 · Ages 62→63): Ride exact Life Path 14/5 resonance in UY 3; scale geographic reach, speaking/publishing, and high-trust partnerships while Essence 16/7 vets every deal.",
+              "2029 · Harvest & Crown the Legacy (PY 15/6 · 33/6 · Ess 12/3 · Ages 63→64): Enter joyful 12/3 flow on Mar 17 matching Harvest 21/3 & Daily Soul 12/3; consolidate wealth, domestic peace, and institutional mentorship."
             ]
           },
           vi: {
-            title: "Lộ Trình Hành Động 4 Quý Năm 2027",
-            summary: "Dẫn nhịp Năm Cá Nhân 1 trong Năm Thế Giới 11/2 và Chỉ số Tuổi 9 thật chuẩn xác—tôn trọng giai đoạn giao thoa T1–T6 trước khi bứt tốc toàn lực.",
+            title: "Cột Mốc 3 Năm Tái Sinh (2027–2029)",
+            summary: "Tôn trọng chính xác nhịp tăng tiến Năm Cá Nhân 4 → 5 → 6 qua độ tuổi 61–64 để mỗi quý cộng hưởng thành di sản cố vấn bền vững.",
             checks: [
-              "Quý 1 (T1–T3 · Tháng 2→3→4): Gắn kết cộng sự chủ chốt, khởi ý sáng tạo và dựng nề nếp số 4 vào Tháng 3.",
-              "Quý 2 (T4–T6 · Tháng 5→6→7): Thử nghiệm linh hoạt Tháng 4, chăm chút tổ ấm Tháng 5 và nghỉ chiến lược 48 giờ dịp 11/06 (Hợp nhất Hai Lịch).",
-              "Quý 3 (T7–T9 · Tháng 8→9→10/1): Chốt vị thế Tháng 7, tinh gọn việc phụ Tháng 8 và thực hiện Cú Ra Mắt Kép Số 1 Đỉnh Cao vào Tháng 9 cùng đối tác ăn ý.",
-              "Quý 4 (T10–T12 · Tháng 11/2→12/3→13/4): Bắt nhịp trực giác Tháng 10 (11/2), xuất bản nguyên mẫu cụ thể Tháng 11 (TG 22/4) và khóa SOP/tài chính Tháng 12 (13/4)."
+              "2027 · Đóng Khung Cỗ Xe (CN 13/4 · TC 16/7 · Tuổi 61→62): Hoàn tất chuyển đổi ROBERT D BECKER; ra mắt mũi nhọn Tháng 6 (10/1); khuếch đại tiếng nói Tháng 8 (12/3); chốt đỉnh cao Tháng 10 (14/5, 10/10).",
+              "2028 · Mở Hết Tốc Lực (CN 14/5 · TC 16/7 · Tuổi 62→63): Hưởng trọn cộng hưởng Đường Đời 14/5 trong Năm TG 3; mở rộng thị trường, diễn thuyết và liên minh tin cậy dưới màng lọc tỉnh táo 16/7.",
+              "2029 · Thu Hoạch & Đăng Quang Di Sản (CN 15/6 · 33/6 · TC 12/3 · Tuổi 63→64): Bước vào dòng sáng tạo 12/3 từ 17/03 khớp Thu Hoạch 21/3 & Linh Hồn 12/3; củng cố tài sản, tổ ấm và vị thế cố vấn."
             ]
           }
         }
@@ -2354,324 +2212,321 @@
     },
     auditEntries: {
       "life-path": {
-        titleEn: "Life Path Number · 1995-06-11",
-        titleVi: "Kiểm Chứng Số Đường Đời · 11/06/1995",
+        titleEn: "Life Path Number · 1965-03-17",
+        titleVi: "Kiểm Chứng Số Đường Đời · 17/03/1965",
         steps: [
-          "3-Cycle Component Preserving Master 11 (Primary · Decoz/Goodwin): Month 06 (6) + Day 11 (11) + Year 1995 (1+9+9+5 = 24 → 6) = 6 + 11 + 6 = 23 → 23/5 (Root 5 · Royal Star)",
-          "Straight Horizontal Summation: 1 + 9 + 9 + 5 + 0 + 6 + 1 + 1 = 32 → 32/5 (Root 5)",
-          "Vertical Column Addition: 1995 + 6 + 11 = 2012 → 2 + 0 + 1 + 2 = 5 (2012/5)",
-          "Single-Digit 3-Cycle Variant (Day 11→2): 6 + 2 + 6 = 14 → 14/5 (Methodological KD 14 artifact)"
+          "3-Cycle Component Reduction (Primary · Decoz/Goodwin): Month 03 (3) + Day 17 (1+7 = 8) + Year 1965 (1+9+6+5 = 21 → 3) = 3 + 8 + 3 = 14 → 14/5 (Karmic Debt 14/5 · Root 5)",
+          "Straight Horizontal Digit Addition: 0 + 3 + 1 + 7 + 1 + 9 + 6 + 5 = 32 → 32/5 (Root 5)",
+          "Full Calendar Addition: 3 + 17 + 1965 = 1985 → 1 + 9 + 8 + 5 = 23 → 23/5 (Royal Star echo · Root 5)",
+          "Semi-Reduced Check: 3 + 17 + 21 = 41 → 41/5 (Root 5)"
         ],
-        noteEn: "All four reduction methods converge unanimously on Root 5. Preserving Master Day 11 per Decoz/Goodwin reveals the luminous 23/5 compound without creating the 14/5 pre-reduction artifact.",
-        noteVi: "Cả bốn phương pháp đều hội tụ tuyệt đối về Số Gốc 5. Giữ nguyên Ngày Sinh Bậc Thầy 11 theo chuẩn Decoz/Goodwin cho ra hợp số 23/5 rạng rỡ thay vì biến thể 14/5."
+        noteEn: "All four reduction methods converge unanimously on Root 5, while component reduction preserves the defining 14/5 Karmic Debt compound (disciplined freedom).",
+        noteVi: "Cả bốn phương pháp đều hội tụ tuyệt đối về Số Gốc 5, trong đó cộng từng phần bảo toàn hợp số Nợ Nghiệp 14/5 cốt lõi (tự do trong kỷ luật)."
       },
       "birthday-sun": {
-        titleEn: "Master 11/2 Birthday & Sun / Attitude Number (17/8)",
-        titleVi: "Ngày Sinh Bậc Thầy 11/2 & Số Thái Độ / Mặt Trời (17/8)",
+        titleEn: "Birthday 17/8 (“Star of the Magi”) & Sun / Attitude Number 11/2",
+        titleVi: "Ngày Sinh 17/8 (“Ngôi Sao Hiền Triết”) & Thái Độ 11/2",
         steps: [
-          "Birthday Number: Calendar Day 11 → Master 11/2 (Sunday birth; single root 2; zero Karmic Debt)",
-          "Sun / Attitude Number: Birth Month (6) + Birth Day (11) = 17 → 17/8 (Single-digit check: 6 + 2 = 8)",
-          "Annual Personal Year Anchor: Sun Root 8 is added to each Universal Year root (with Master Day 11 tracked in horizontal checks)"
+          "Birthday Number: Calendar Day 17 → 1 + 7 = 8 → Birthday 17/8 (Executive vision, financial instinct, enduring legacy)",
+          "Sun / Attitude Number: Birth Month (3) + Reduced Birth Day (8) = 11 → Master 11/2 (Full day check: 3 + 17 = 20 → Root 2)",
+          "Annual Personal Year Anchor: Sun Root 2 (= 3 + 8 → 11 → 2) combines with each Universal Year root; in 2027, Sun 11 + UY 11 also yields a latent 22 harmonic"
         ],
-        noteEn: "Her Master 11/2 Birthday acts as a high-sensitivity intuitive antenna, balanced by crisp executive poise from Sun Attitude 17/8.",
-        noteVi: "Ngày Sinh Bậc Thầy 11/2 đóng vai trò ăng-ten trực giác nhạy bén, được cân bằng bởi phong thái bản lĩnh của Số Thái Độ 17/8."
+        noteEn: "Birthday 17/8 directly counterbalances Karmic Lesson 8 and base Lo Shu missing 8, while Sun 11/2 infuses sharp intuitive timing.",
+        noteVi: "Ngày Sinh 17/8 cân bằng trực tiếp Bài học 8 và ô 8 khuyết trên Lo Shu gốc, còn Thái Độ 11/2 bồi đắp trực giác đọc thời điểm sắc bén."
       },
       "expression-birth": {
-        titleEn: "Expression (Destiny) · NGUYEN THI KIEU AN",
-        titleVi: "Số Sứ Mệnh · NGUYEN THI KIEU AN (Tên Khai Sinh)",
+        titleEn: "Expression (Destiny) · ROBERT DALE BECKER (Birth Name)",
+        titleVi: "Số Sứ Mệnh · ROBERT DALE BECKER (Tên Khai Sinh)",
         showLetters: "birth",
         steps: [
-          "Word Totals: NGUYEN = 5+7+3+7+5+5 = 32 (5) | THI = 2+8+9 = 19 (10/1) | KIEU = 2+9+5+3 = 19 (10/1) | AN = 1+5 = 6",
-          "Component Reduction: 5 + 1 + 1 + 6 = 13 → 13/4 (Karmic Debt 13 · Root 4)",
-          "Straight Horizontal Summation: 32 + 19 + 19 + 6 = 76 → 7 + 6 = 13 → 13/4 (Exact agreement!)"
+          "Segment Totals: ROBERT = 9+6+2+5+9+2 = 33 (Master 33) | DALE = 4+1+3+5 = 13 → 4 (Karmic 13/4) | BECKER = 2+5+3+2+5+9 = 26 → 8",
+          "Decoz Master-Preserving Component Sum: 33 + 4 + 8 = 45 → 45/9 (Single-digit check: 6 + 4 + 8 = 18/9)",
+          "Straight Horizontal Sum: 33 + 13 + 26 = 72 → 72/9 (Root 9)"
         ],
-        noteEn: "Note: Single-word sums THI=19 and KIEU=19 are secondary sub-vibrations only, not core Karmic Debts. Both primary methods lock cleanly on Expression 13/4.",
-        noteVi: "Lưu ý: Tổng từ đơn THI=19 và KIEU=19 chỉ là sắc thái phụ, không tính là Nợ Nghiệp cốt lõi. Cả hai cách cộng chính đều khớp tuyệt đối Sứ Mệnh 13/4."
+        noteEn: "Establishes his overarching humanitarian strategist mission (45/9), though birth middle DALE injects intermediate 13/4 disruption friction.",
+        noteVi: "Xác lập sứ mệnh chiến lược gia nhân văn (45/9), nhưng tên đệm khai sinh DALE tạo lực cản chuyển tiếp 13/4."
       },
       "expression-daily": {
-        titleEn: "Expression (Destiny) · Daily Name AN",
-        titleVi: "Số Sứ Mệnh · Tên Thường Gọi AN",
+        titleEn: "Expression (Destiny) · ROBERT D BECKER (Daily Operating Name)",
+        titleVi: "Số Sứ Mệnh · ROBERT D BECKER (Tên Hằng Ngày)",
         showLetters: "daily",
         steps: [
-          "Daily Name Letters: A(1) + N(5) = 6 (Pure Root 6 — Venus)",
-          "Cross-System Verification: Pythagorean A(1)+N(5)=6 | Chaldean A(1)+N(5)=6 (100% Invariant!)",
-          "Cultural Variants: KIEU AN = 25/7 (Comp 7) | NGUYEN AN = 38/11/2 (Comp 5+6 = Master 11/2) | THI KIEU AN = 44/8 (Comp 8)"
+          "Segment Totals: ROBERT = 33 (Master 33) | D = 4 (Pure root 4; drops A1+L3+E5 = 9) | BECKER = 26 → 8",
+          "Decoz Master-Preserving Component Sum: 33 + 4 + 8 = 45 → 45/9 (Preserved identically!)",
+          "Straight Horizontal Sum: 33 + 4 + 26 = 63 → 63/9 (Drops 9 cleanly modulo 9; locks with Chaldean Daily 45/9!)"
         ],
-        noteEn: "AN supplies the exact 6 energy absent from NGUYEN THI KIEU AN (Karmic Lesson 6) with zero friction between Pythagorean and Chaldean systems.",
-        noteVi: "Tên AN bổ sung đúng tần số 6 đang khuyết trong tên khai sinh (Bài học Nghiệp quả 6) và đồng nhất 100% giữa hai hệ Pythagoras và Chaldean."
+        noteEn: "Dropping A(1)+L(3)+E(5) = 9 leaves Expression 45/9 intact, sheds DALE’s 13/4 drag, and locks identically onto Chaldean 45/9 (“The Sceptre”).",
+        noteVi: "Bỏ A(1)+L(3)+E(5) = 9 giữ trọn Sứ Mệnh 45/9, gỡ ma sát 13/4 của DALE và khóa trùng khớp Chaldean 45/9 (“Quyền Trượng”)."
       },
       "soul-birth": {
-        titleEn: "Soul Urge (Vowels) · NGUYEN THI KIEU AN (Dual Y Audit)",
-        titleVi: "Số Linh Hồn (Nguyên Âm) · NGUYEN THI KIEU AN (Đối Chiếu Chữ Y)",
+        titleEn: "Soul Urge (Vowels) · ROBERT DALE BECKER",
+        titleVi: "Số Linh Hồn (Nguyên Âm) · ROBERT DALE BECKER",
         showLetters: "birth",
         steps: [
-          "Primary (Vietnamese Phonology · Y = Vowel in uyê): NGUYEN(U3+Y7+E5=15→6) + THI(I9=9) + KIEU(I9+E5+U3=17→8) + AN(A1=1) = 24 → 24/6 (Straight: 42/6)",
-          "Secondary Toggle (Decoz Positional Rule · Y = Consonant): NGUYEN(U3+E5=8) + THI(9) + KIEU(8) + AN(1) = 26 → 26/8 (Straight: 35/8)",
-          "Checksum Parity: Vowels(42) + Consonants(34) = 76 [Y=V]  |  Vowels(35) + Consonants(41) = 76 [Y=C]"
+          "Vowels (6 total · no Y): ROBERT(O6+E5 = 11 Master) + DALE(A1+E5 = 6) + BECKER(E5+E5 = 10 → 1)",
+          "Component Sum: 11 + 6 + 1 = 18 → 18/9 (Root 9)",
+          "Straight Horizontal Sum: 11 + 6 + 10 = 27 → 27/9 (Root 9)"
         ],
-        noteEn: "Vietnamese phonology classifies Y in NGUYEN as a vowel (diphthong uyê), yielding warm 24/6 Soul Urge; Decoz’s English positional rule shifts it to executive 26/8.",
-        noteVi: "Theo ngữ âm Việt, chữ Y trong NGUYEN là nguyên âm (vần đôi uyê), cho ra Linh Hồn 24/6 ấm áp; quy tắc tiếng Anh của Decoz chuyển sang biến thể 26/8."
+        noteEn: "Forms part of his heavy triple-9 birth stack (Expr 9 · SU 9 · Pers 9), driven by moral integrity and universal contribution.",
+        noteVi: "Tạo nên cụm ba số 9 khai sinh giàu lý tưởng và đạo đức (SM 9 · LH 9 · NC 9), nhưng đôi khi nặng trách nhiệm."
       },
       "soul-daily": {
-        titleEn: "Soul Urge (Vowels) · Daily Name AN",
-        titleVi: "Số Linh Hồn (Nguyên Âm) · Tên Thường Gọi AN",
+        titleEn: "Soul Urge (Vowels) · ROBERT D BECKER (Major Shift 9 → 3)",
+        titleVi: "Số Linh Hồn (Nguyên Âm) · ROBERT D BECKER (Chuyển 9 → 3)",
         showLetters: "daily",
         steps: [
-          "Vowel in AN: A = 1 (Pure Root 1 — Identical in Pythagorean & Chaldean)",
-          "Cultural Variants: KIEU AN Vowels = 18/9 (Comp 9) | NGUYEN AN Vowels = 16/7 (Y=V) or 9 (Y=C)"
+          "Vowels (4 total · drops A1+E5 = 6): ROBERT(O6+E5 = 11 Master) + D(0) + BECKER(E5+E5 = 10 → 1)",
+          "Component Sum: 11 + 0 + 1 = 12 → 12/3 (Root 3)",
+          "Straight Horizontal Sum: 11 + 0 + 10 = 21 → 21/3 (Mirrors active Harvest Period Cycle 21/3!)"
         ],
-        noteEn: "Adds bold, decisive 1 initiative directly into her inner drive, countering Master 11/2 hesitation.",
-        noteVi: "Bổ sung xung lực tiên phong và quyết đoán của số 1 vào nội tâm, giúp hóa giải sự do dự của Ngày Sinh 11/2."
+        noteEn: "Breaks triple-9 heaviness and tunes daily fulfillment directly to his Harvest Cycle 21/3 through voice, teaching, and creative joy.",
+        noteVi: "Phá vỡ sự nặng nề của bộ ba số 9 và hòa nhịp trực tiếp với Giai đoạn Thu hoạch 21/3 qua tiếng nói, giảng dạy và niềm vui sáng tạo."
       },
       "personality-birth": {
-        titleEn: "Personality (Consonants) · NGUYEN THI KIEU AN (Dual Y Audit)",
-        titleVi: "Số Nhân Cách (Phụ Âm) · NGUYEN THI KIEU AN (Đối Chiếu Chữ Y)",
+        titleEn: "Personality (Consonants) · ROBERT DALE BECKER",
+        titleVi: "Số Nhân Cách (Phụ Âm) · ROBERT DALE BECKER",
         showLetters: "birth",
         steps: [
-          "Primary (Y = Vowel): NGUYEN(N5+G7+N5=17→8) + THI(T2+H8=10→1) + KIEU(K2=2) + AN(N5=5) = 16 → 16/7 (KD 16 · Straight: 34/7)",
-          "Secondary Toggle (Y = Consonant): NGUYEN(N5+G7+Y7+N5=24→6) + THI(1) + KIEU(2) + AN(5) = 14 → 14/5 (KD 14 · Straight: 41/5)"
+          "Consonants (10 total): ROBERT(R9+B2+R9+T2 = 22 Master) + DALE(D4+L3 = 7) + BECKER(B2+C3+K2+R9 = 16 → 7, Karmic 16/7)",
+          "Master-Preserving Component Sum: 22 + 7 + 7 = 36 → 36/9 (Single-digit check: 4 + 7 + 7 = 18/9)",
+          "Straight Horizontal Sum: 22 + 7 + 16 = 45 → 45/9 (Root 9)"
         ],
-        noteEn: "Remarkable structural nuance: Straight addition (34/7 or 41/5) bypasses Karmic Debt, whereas Decoz component reduction surfaces a Personality Karmic Debt (16/7 or 14/5) under either Y rule.",
-        noteVi: "Điểm học thuật tinh tế: Cộng thẳng (34/7 hoặc 41/5) không hiện Nợ Nghiệp, nhưng cộng từng phần chuẩn Decoz hiện rõ 16/7 (hoặc 14/5) ở cả hai cách phân loại chữ Y."
+        noteEn: "Projects a dignified, cultivated elder-statesman 36/9 aura that can occasionally feel slightly self-contained.",
+        noteVi: "Tạo phong thái chính khách đĩnh đạc, sâu rộng (36/9) nhưng đôi lúc hơi kín kẽ với người mới gặp."
       },
       "personality-daily": {
-        titleEn: "Personality (Consonants) · Daily Name AN",
-        titleVi: "Số Nhân Cách (Phụ Âm) · Tên Thường Gọi AN",
+        titleEn: "Personality (Consonants) · ROBERT D BECKER (Master 33/6 Upgrade)",
+        titleVi: "Số Nhân Cách (Phụ Âm) · ROBERT D BECKER (Nâng Cấp 33/6)",
         showLetters: "daily",
         steps: [
-          "Consonant in AN: N = 5 (Pure Root 5 — Identical in Pythagorean & Chaldean)",
-          "Cultural Variants: KIEU AN Consonants = K(2)+N(5) = 7 | NGUYEN AN Consonants = 13/4 (22/4 raw, Y=V) or 11/2 (29/11 raw, Y=C)"
+          "Consonants (9 total · drops L3): ROBERT(22 Master) + D(4) + BECKER(16 → 7)",
+          "Decoz Master-Preserving Component Sum: 22 + 4 + 7 = 33 → Master 33/6!",
+          "Cross-Checks: Single-digit component (4 + 4 + 7 = 15/6) | Straight sum (22 + 4 + 16 = 42/6) — All variants lock on Root 6!"
         ],
-        noteEn: "Brings her agile Life Path 5 right to the surface of first impressions—warming her poised 16/7 birth aura.",
-        noteVi: "Đưa nét duyên hoạt bát của Đường Đời 5 lên thẳng ấn tượng ban đầu—làm mềm vẻ ngoài kín đáo 16/7."
+        noteEn: "Upgrades his outer presence to Master Teacher & Trusted Steward (33/6), aligning lockstep with Balance 15/6 and active Fourth Pinnacle 6.",
+        noteVi: "Nâng tầm diện mạo công chúng lên Bậc Thầy Cố Vấn & Bảo Trợ (33/6), đồng bộ tuyệt đối với Cân Bằng 15/6 và Đỉnh Cao 6."
       },
       "maturity-birth": {
-        titleEn: "Maturity Number · NGUYEN THI KIEU AN",
-        titleVi: "Số Trưởng Thành · NGUYEN THI KIEU AN",
+        titleEn: "Maturity / Realization Number · 14/5 (Active Full Bloom)",
+        titleVi: "Số Trưởng Thành · 14/5 (Nở Rộ Toàn Phần Tuổi 61+)",
         steps: [
-          "Standard Root Addition: Life Path (5) + Birth Expression (4) = 9",
-          "Compound Check: Life Path (23) + Expression (13) = 36 → 36/9 (Root 9)",
-          "Activation Window: Surfaces progressively around ages 30–35 (active now at age 31!)"
+          "Formula: Life Path (5) + Expression (9) = 14 → 14/5 (Karmic Debt 14/5 · Root 5)",
+          "Identical across both ROBERT DALE BECKER and ROBERT D BECKER",
+          "Lifecycle Status: Past age 61, Maturity 14/5 operates as his primary reinvention flywheel"
         ],
-        noteEn: "Synthesizes her adventurous 5 freedom and disciplined 4 craft into compassionate, broad-impact 9 leadership.",
-        noteVi: "Hợp nhất tinh thần tự do số 5 và kỷ luật số 4 thành tầm nhìn nhân văn, cố vấn và lan tỏa của số 9."
+        noteEn: "Duplicates his natal Life Path 14/5—signaling agile intellectual renewal and active late-career impact rather than passive retirement.",
+        noteVi: "Lặp lại đúng hợp số Đường Đời 14/5—khẳng định hành trình đổi mới trí tuệ năng động và đóng góp sôi nổi thay vì nghỉ hưu thụ động."
       },
       "maturity-daily": {
-        titleEn: "Daily Maturity Activation · AN",
-        titleVi: "Kích Hoạt Trưởng Thành · Tên Thường Gọi AN",
+        titleEn: "Daily Maturity Confirmation · ROBERT D BECKER (14/5)",
+        titleVi: "Xác Nhận Trưởng Thành Hằng Ngày · ROBERT D BECKER (14/5)",
         steps: [
-          "Daily Overlay Activation: Life Path (5) + Daily Expression AN (6) = 11 → Master 11/2",
-          "Resonance Lock: Mirrors Birthday 11/2 & 27-Year Productive Period 11/2 (2027–2053)"
+          "Daily Formula: Life Path (5) + Daily Expression (45/9 → 9) = 14 → 14/5",
+          "Strategic Pairing: Maturity 14/5 + Daily Soul 12/3 + Daily Personality 33/6 = Agile, Articulate Mentor-Architect"
         ],
-        noteEn: "Speaking her daily name AN directly tunes her Life Path 5 into her Master 11/2 intuitive octave.",
-        noteVi: "Tên gọi hằng ngày AN điều chỉnh Đường Đời 5 cộng hưởng trực tiếp với tần số trực giác Bậc Thầy 11/2."
+        noteEn: "Preserves his anti-retirement 14/5 drive while wrapping it in warmer 3–6–9 voice and stewardship.",
+        noteVi: "Bảo toàn xung lực tái sinh 14/5 đồng thời khoác thêm lớp áo biểu đạt và bảo trợ 3–6–9 ấm áp."
       },
       "bridges-audit": {
-        titleEn: "Bridge Numbers Reconciliation",
-        titleVi: "Đối Chiếu Các Chỉ Số Cầu Nối",
+        titleEn: "Bridge Numbers Audit (Birth vs. Daily Shift)",
+        titleVi: "Kiểm Chứng Chỉ Số Cầu Nối (Khai Sinh vs. Hằng Ngày)",
         steps: [
-          "LP–Expression Bridge: |LP(5) − Expr(4)| = 1 (Self-authored structure)",
-          "SU–Personality Bridge (Y=Vowel): |SU(6) − Pers(7)| = 1 | (Y=Consonant): |8 − 5| = 3",
-          "LP–Birthday Bridge: |LP(5) − Bday root(2)| = 3 (Creative expression)",
-          "LP–Soul Urge Bridge: |5 − 6| = 1 (Y=Vowel) | |5 − 8| = 3 (Y=Consonant)"
+          "Life Path ↔ Expression Bridge (Both Names): |Expr(9) − LP(5)| = 4 (Systems, routines & checklists)",
+          "Soul Urge ↔ Personality Bridge (Birth): |Pers(9) − SU(9)| = 0 (Seamless 9/9 internal-external parity)",
+          "Soul Urge ↔ Personality Bridge (Daily): |Pers root(6) − SU(3)| = 3 (Communication, storytelling & visibility)"
         ],
-        noteEn: "Per Hans Decoz convention, Master Numbers are reduced to single roots when calculating Bridges.",
-        noteVi: "Theo quy chuẩn Hans Decoz, Số Bậc Thầy được rút về số gốc đơn khi tính Chỉ số Cầu nối."
+        noteEn: "Reducing Master 33 to root 6 aligns consistently with single-digit 15/6 and straight 42/6—revealing Bridge 3 as the expressive spark of ROBERT D BECKER.",
+        noteVi: "Rút gọn Bậc Thầy 33 về gốc 6 đồng nhất với 15/6 và 42/6—chỉ rõ Cầu nối 3 là tia lửa truyền thông của ROBERT D BECKER."
       },
       "balance-rt": {
-        titleEn: "Balance, Habit Challenge & Rational Thought Audit",
-        titleVi: "Kiểm Chứng Số Cân Bằng, Thói Quen & Tư Duy Lý Trí",
+        titleEn: "Balance (15/6), Rational Thought (5) & Special Letters",
+        titleVi: "Cân Bằng (15/6), Tư Duy Lý Trí (5) & Chữ Cái Đặc Biệt",
         steps: [
-          "Balance Number (Initials N-T-K-A): 5 + 2 + 2 + 1 = 10 → 10/1 (Root 1)",
-          "Habit Challenge (Total Letters): 6 + 3 + 4 + 2 = 15 → 15/6 (Root 6)",
-          "Rational Thought (Functional AN + Day 11): 6 + 11 = 17 → 17/8 (Single: 6+2 = 8)",
-          "Rational Thought (Compound KIEU AN + Day 11): 7 + 11 = 18 → 18/9 (Single: 7+2 = 9)",
-          "Rational Thought (Literal NGUYEN caveat): 5 + 11 = 16 → 16/7"
+          "Balance Number (Initials R.D.B. — Unchanged): R(9) + D(4) + B(2) = 15 → 15/6 (Calm mediator & steward)",
+          "Rational Thought (ROBERT + Day 17): Single-digit 6+8 = 14/5 | Unreduced 33+17 = 50/5 | Semi 33+8 = 41/5 → Unanimous 5",
+          "Special Letters: Cornerstone R(9) · First Name Capstone T(2) · Full-Name Closer R(9) · First Vowel O(6)"
         ],
-        noteEn: "Functional Vietnamese mapping (AN = Given Name) prevents Western left-to-right parsers from misreading surname NGUYEN as her first name.",
-        noteVi: "Ánh xạ chuẩn tên Việt (AN là tên chính) tránh lỗi các phần mềm phương Tây đọc nhầm họ NGUYEN thành tên gọi."
+        noteEn: "All three cognitive and stress anchors stay invariant across the DALE → D shift, guaranteeing operational continuity.",
+        noteVi: "Cả ba chỉ số tư duy, ứng biến và chữ cái nền tảng đều bất biến khi rút gọn DALE → D, bảo đảm sự nhất quán tuyệt đối."
       },
       "inclusion-audit": {
-        titleEn: "Inclusion Table, Planes Checksum & Subconscious Self",
-        titleVi: "Bảng Tần Suất, Kiểm Chứng Mặt Phẳng & Tiềm Thức",
-        showLetters: "birth",
-        steps: [
-          "NGUYEN THI KIEU AN (15 letters): 1:1(A) | 2:2(T,K) | 3:2(U,U) | 4:0 | 5:5(N,E,N,E,N) | 6:0 | 7:2(G,Y) | 8:1(H) | 9:2(I,I)",
-          "Hidden Passion: 5 (5 occurrences = 33.3%) | Karmic Lessons: 4 & 6 | Subconscious Self: 9 − 2 = 7",
-          "Planes Checksum: Physical(10) + Mental(31) + Emotional(20) + Intuitive(15) = 76 → 13/4",
-          "Modes Checksum: Grounded(7) + Vacillating(38/11) + Creative(31) = 76 → 13/4"
-        ],
-        noteEn: "Every horizontal and vertical sum across Letters, Vowels+Consonants, Planes, and Modes independently reproduces 76 → 13/4 with 100% parity.",
-        noteVi: "Mọi tổng ngang và tổng dọc từ Chữ cái, Nguyên âm+Phụ âm, Mặt phẳng đến Hành vi đều tái lập chính xác 76 → 13/4."
-      },
-      "temporal-cycles": {
-        titleEn: "Periods, Pinnacles & Challenges (M=6, D=11/2, Y=6)",
-        titleVi: "Giai Đoạn, Đỉnh Cao & Thử Thách (T=6, N=11/2, N=6)",
-        steps: [
-          "Birth Components: Month 06 = 6 | Day 11 = 11/2 | Year 1995 = 24 → 6",
-          "Period Cycles (36−LP 5 = Age 31; 31+27 = 58): Formative 6 (0–31) | Productive 11/2 (31–58, 2027–2053) | Harvest 24/6 (58+)",
-          "Four Pinnacles: P1 17/8 (0–31) | P2 17/8 (32–40, 2027–2035) | P3 16/7 (41–49, 2036–2044) | P4 12/3 (50+)",
-          "Four Challenges: C1 |6−2|=4 | C2 |2−6|=4 | Main C3 |4−4|=0 | C4 |6−6|=0"
-        ],
-        noteEn: "Both the 36−LP rule (age 31) and Decoz’s PY-1 rule converge on 2027—marking a rare, decisive generational pivot.",
-        noteVi: "Cả quy tắc 36−ĐĐ (tuổi 31) lẫn quy tắc Năm CN 1 của Decoz đều hội tụ ngay năm 2027—tạo nên bước ngoặt chuyển giao cực kỳ rõ nét."
-      },
-      "essence-cycle": {
-        titleEn: "Letter Transits & Essence Cycles (Ages 28–42)",
-        titleVi: "Chuyển Vận Chữ Cái & Chu Kỳ Tinh Chất (Tuổi 28–42)",
-        steps: [
-          "Functional Vietnamese Loops: Physical AN (6y) | Mental THIKIEU (38y) | Spiritual NGUYEN (32y)",
-          "Age 28 (Jun 2023–24): N5+I9+N5 = 19/1 (Compound Alt: I9+H8+N5 = Master 22!) | Age 30: A1+E5+N5 = Master 11/2",
-          "Ages 31–34 (4-yr Plateau): N5+E5+N5 = 15/6 | Age 35: N5+U3+N5 = 13/4 (Locks with 2030 PY 13/4 · 22/4; Alt 23/5 ends)",
-          "Age 37 (Jun 2032–33): N5+U3+G7 = 15/6 — Spiritual Transit enters lone Grounded letter G(7)!",
-          "Ages 38–40 (Dual Convergence!): BOTH conventions converge on 14/5 (Ages 38–39) & 20/2 (Age 40) | Age 42: A1+H8+G7 = 16/7 (Mirrors Pinnacle 3!)"
-        ],
-        noteEn: "Notice how Essence 15/6 cushions her 2027–2030 expansion, G(7) introduces rare Grounded steadiness at age 37, and both conventions converge across Ages 38–40.",
-        noteVi: "Chu kỳ 15/6 nâng đỡ giai đoạn bứt phá 2027–2030, chữ G(7) mang lại độ trầm ổn hiếm có ở tuổi 37, và cả hai hệ hội tụ tuyệt đối vào tuổi 38–40."
-      },
-      "forecast-cycles": {
-        titleEn: "2025–2030 Personal Years, Age Digits & 2027 Dual-Convention Months",
-        titleVi: "Năm Cá Nhân, Chỉ Số Tuổi 2025–2030 & 12 Tháng 2027",
-        steps: [
-          "Sun Anchor: Month(6) + Day(11) = 17 → Root 8 | 2026-12-31 Anchor → PY 9, PM 3, PD 7, UD 8 (Age 31 yrs 203 days)",
-          "2027 (UY 11/2 Master): PY = 10/1 (Keep-Master 28/10/1) | Jan 1 → PY 1, PM 2, PD 3, UD 4 | Jun 11 → PY 1, PM 7, PD 9, UD 1",
-          "Age Digits (Turning Age + Prior Age): 2025 = 5 (59/14) | 2026 = 7 (61) | 2027 = 9 (63 · dynamic pivot) | 2028 = 2 (65/11) | 2029 = 4 (67/13) | 2030 = 6 (69/15)",
-          "2028 (UY 3): PY 11/2 Master + AD 11/2 | 2029 (UY 4): PY 12/3 + AD 13/4 | 2030 (UY 5): PY 13/4 (22/4) + Essence 13/4 + AD 15/6",
-          "Handover Window (Jan 1–Jun 10, 2027): Calendar PY 1 (PM 2→6) vs. Birthday PY 9 (PM 1→5); both synchronize on June 11!"
-        ],
-        noteEn: "Layering Personal Years with Age Digits (Decoz/Goodwin sequence 1-3-5-7-9-2-4-6-8) and Dual-Calendar Months clarifies why 2026 cools 2025’s pace while 2027 sparks lively movement.",
-        noteVi: "Kết hợp Năm Cá Nhân cùng Chỉ số Tuổi (chuỗi 1-3-5-7-9-2-4-6-8) và hai hệ lịch tháng lý giải rõ vì sao 2026 hạ nhiệt nhịp 2025 còn 2027 mở ra nhiều chuyển động mới."
-      },
-      "chaldean-audit": {
-        titleEn: "Chaldean 1–8 Phonetic, Lo Shu & 1995 Wood Pig / Kua 1 Audit",
-        titleVi: "Kiểm Chứng Chaldean 1–8, Lo Shu & Ất Hợi 1995 / Kua 1",
+        titleEn: "Inclusion Table (1–9), Planes & Modes Checksum",
+        titleVi: "Bảng Tần Suất (1–9), Kiểm Chứng Mặt Phẳng & Hành Vi",
         showLetters: "both",
         steps: [
-          "Chaldean Word Sums: NGUYEN(25/7) + THI(10/1) + KIEU(14/5) + AN(6) = 55 → 10/1 (Cheiro >52 Sub-9: 55−9 = 46 → 37)",
-          "Daily & Variant Totals: AN = 6 (100% Invariant!) | KIEU AN = 20/2 (Awakening) | THI KIEU AN = 30/3 (vs. Pyth 44/8) | NGUYEN AN = 31/4 (vs. Pyth 38/11/2)",
-          "Lo Shu & East Asian BaZi (Female, 1995 Yin Wood Pig · Ất Hợi): Mulank 2 (Moon) | Bhagyank 5 (Mercury) | Kua 1 (Kan ☵ Water feeds Birth-Year Wood!)",
-          "2027 Elemental Synergy & Kua 1 Sectors: 2027 Yin Fire Goat forms Half Wood Three-Harmony triad with Wood Pig | Auspicious: SE (Sheng Qi), E (Tian Yi), S (Yan Nian), N (Fu Wei)"
+          "Birth (16 letters · Sum 72): 1:1(A) | 2:4(B,T,B,K) | 3:2(L,C) | 4:1(D) | 5:4(E×4) | 6:1(O) | 7:0 | 8:0 | 9:3(R×3) → HP [2,5], KL [7,8], SS 7",
+          "Daily (13 letters · Sum 63): 1:0 | 2:4 | 3:1(C) | 4:1(D) | 5:3(E×3) | 6:1(O) | 7:0 | 8:0 | 9:3(R×3) → Sole HP [2], KL [1,7,8], SS 6",
+          "Planes Checksum: Birth Emotional(39)+Physical(24)+Intuitive(5)+Mental(4) = 72 | Daily 39+19+5+0 = 63",
+          "Modes Checksum: Birth Creative(50)+Vacillating(9)+Grounded(13) = 72 | Daily 44+6+13 = 63"
         ],
-        noteEn: "Across all four traditions (Pythagorean, Chaldean, Phillips 3×3, and Lo Shu / Feng Shui), her chart converges on one luminous story: high willpower and intuitive charm mastering grounded structure.",
-        noteVi: "Trên cả bốn hệ thống (Pythagoras, Chaldean, Lưới Phillips 3×3 và Lo Shu / Phong Thủy), hồ sơ của Kiều An hội tụ về một thông điệp nhất quán: ý chí mạnh mẽ và sức hút trực giác làm chủ nền móng bền vững."
+        noteEn: "Every horizontal and vertical sum across Letters, Vowels+Consonants, Planes, and Modes reproduces 72 (Birth) and 63 (Daily) with 100% parity.",
+        noteVi: "Mọi tổng ngang và dọc từ Chữ cái, Nguyên âm+Phụ âm, Mặt phẳng đến Hành vi đều khớp chính xác 72 (Khai sinh) và 63 (Hằng ngày)."
+      },
+      "temporal-cycles": {
+        titleEn: "Life Periods, Pinnacles & Challenges (M=3, D=17/8, Y=21/3)",
+        titleVi: "Giai Đoạn Cuộc Đời, Đỉnh Cao & Thử Thách (T=3, N=17/8, N=21/3)",
+        steps: [
+          "Period Cycles (PY 1 at Ages 32 [1997] & 59 [2024]): Formative 3 (0–31) | Productive 17/8 (32–58) | Harvest 21/3 (59+ · ACTIVE)",
+          "Four Pinnacles (36 − LP 5 = 31): P1 11/2 (0–31) | P2 11/2 (32–40) | P3 22/4 (41–49) | P4 6 (50+ · ACTIVE)",
+          "Four Challenges: C1 |3−8|=5 | C2 |8−3|=5 | Main C3 |5−5|=0 | C4 |3−3|=0 (ACTIVE)"
+        ],
+        noteEn: "After a rare triple-Master Pinnacle ascent (11→11→22), Robert now operates in Fourth Pinnacle 6 + Challenge 0 + Harvest Cycle 21/3.",
+        noteVi: "Sau chuỗi ba Đỉnh Cao Bậc Thầy hiếm có (11→11→22), Robert đang sống trong Đỉnh Cao 6 + Thử Thách 0 + Giai đoạn Thu hoạch 21/3."
+      },
+      "essence-cycle": {
+        titleEn: "Progressive Letter Transits & Essence Cycles (Ages 60–66)",
+        titleVi: "Chuyển Vận Chữ Cái & Chu Kỳ Tinh Chất (Tuổi 60–66)",
+        steps: [
+          "Birth Loops (Mar 17–Mar 16): Physical ROBERT (33y) | Mental DALE (13y) | Spiritual BECKER (26y)",
+          "Age 61 (2026–27): R(9)+E(5)+C(3) = 17/8 | Ages 62–63 (2027–29): R(9)+E(5)+K(2) = 16/7 (Karmic 16 ego-audit)",
+          "Age 64 (2029–30): T(2)+E(5)+E(5) = 12/3 (Harvest Sync!) | Age 65 (2030–31): T(2)+D(4)+E(5) = Master 11/2 | Age 66: 18/9",
+          "Daily D(4) Undertone Overlay: Age 61 (16/7) · Ages 62–63 (15/6) · Ages 64–65 (Master 11/2) · Age 66 (18/9)"
+        ],
+        noteEn: "Classical Transits always track full birth name ROBERT DALE BECKER; adopting ROBERT D BECKER layers a warm D(4) harmonic across 2027–2029.",
+        noteVi: "Chuyển vận cổ điển luôn tính theo tên khai sinh ROBERT DALE BECKER; dùng ROBERT D BECKER phủ thêm nhịp D(4) hài hòa suốt 2027–2029."
+      },
+      "forecast-cycles": {
+        titleEn: "2026–2031 Personal Years & 2027 Tactical Months (PY 13/4)",
+        titleVi: "Năm Cá Nhân 2026–2031 & 12 Tháng Chiến Thuật 2027 (Năm CN 13/4)",
+        steps: [
+          "Personal Year Formula: Month(3) + Reduced Day(8) + Universal Year Root (Unreduced check adds Day 17 + raw UY compound)",
+          "2026: UY 10/1 → PY 12/3 (21/3) | 2027: UY 11/2 → PY 13/4 (31/4 · latent 11+11=22) | 2028: UY 12/3 → PY 14/5 (32/5 · matches LP!)",
+          "2029: UY 13/4 → PY 15/6 (33/6 · matches Pers!) | 2030: UY 5 → PY 16/7 (25/7) | 2031: UY 6 → PY 17/8 (26/8 · matches Bday!)",
+          "2027 Monthly Peaks: Apr PM 8 (9/10) · Jun PM 10/1 (9/10) · Jul PM 11/2 (8/10) · Aug PM 12/3 (9/10) · Oct PM 14/5 (Peak 10/10)"
+        ],
+        noteEn: "Follows Hans Decoz’s calendar-year Personal Year convention (Jan 1–Dec 31) paired with birthday-to-birthday Essence Cycles (Mar 17–Mar 16).",
+        noteVi: "Áp dụng chuẩn Năm Cá Nhân theo năm dương lịch của Hans Decoz (01/01–31/12) kết hợp Chu kỳ Tinh Chất theo sinh nhật (17/03–16/03)."
+      },
+      "chaldean-audit": {
+        titleEn: "Chaldean 1–8 Phonetic, Lo Shu & 1965 Yi Si / Male Kua 8 Audit",
+        titleVi: "Kiểm Chứng Chaldean 1–8, Lo Shu & Ất Tỵ 1965 / Nam Kua 8",
+        showLetters: "both",
+        steps: [
+          "Chaldean Parts: ROBERT(2+7+2+5+2+4 = 22/4) | DALE(4+1+3+5 = 13/4) → D(4) | BECKER(2+5+3+2+5+2 = 19/1 Prince of Heaven)",
+          "Full Totals: Birth 22+13+19 = 54/9 (above 52 canon) → Daily 22+4+19 = 45/9 (“The Sceptre” — Exact lock with Pyth 45/9!)",
+          "Lo Shu (17/03/1965): Present 11, 3, 5, 6, 7, 9 | Missing 2(SW), 4(SE), 8(NE) | Overlay +LP 5 & +Kua/Driver 8 completes 8–1–6 Practical Plane",
+          "Male Kua 8 (1965 Yi Si, post-Feb 4 Li Chun): 6+5=11→2; 10−2 = 8 (Gen ☶ Mountain · West Group) | Auspicious: SW, NW, W, NE"
+        ],
+        noteEn: "All four traditions converge on one cohesive mandate: disciplined structure (4) unlocking agile reinvention (14/5), mature voice (3), and trusted command (45/9 · 33/6 · Kua 8).",
+        noteVi: "Cả bốn hệ thống cùng hội tụ về một thông điệp nhất quán: kỷ luật chọn lọc (4) mở khóa tái sinh linh hoạt (14/5), tiếng nói chín muồi (3) và uy quyền tin cậy (45/9 · 33/6 · Kua 8)."
       }
     },
     glossarySubjectNotes: {
       "horizontal-vs-component": {
-        formula: "3-Cycle Master 11: 6+11+6 = 23/5  |  Horiz: 32/5  |  Single-Digit: 14/5",
-        en: "In Nguyen Thi Kieu An’s birthdate (1995-06-11), all four methods resolve to Root 5; keeping Master 11 yields charismatic 23/5 instead of the 14/5 single-digit artifact.",
-        vi: "Với ngày sinh 11/06/1995 của Kiều An, cả 4 cách đều về gốc 5; giữ Bậc Thầy 11 cho ra số 23/5 rạng rỡ thay vì biến thể 14/5."
+        formula: "Component: 3+8+3 = 14/5  |  Horiz: 32/5  |  Full: 1985→23/5",
+        en: "In Robert Dale Becker’s birthdate (1965-03-17), all four methods resolve to Root 5; component reduction preserves critical Karmic Debt 14/5 while full addition echoes 23/5.",
+        vi: "Với ngày sinh 17/03/1965 của Robert, cả 4 cách đều về gốc 5; rút gọn từng phần giữ nguyên Nợ Nghiệp 14/5 còn cộng đầy đủ vang vọng 23/5."
       },
       "birth-vs-daily": {
-        formula: "Birth: NGUYEN THI KIEU AN (13/4 · 24/6 · 16/7)  |  Daily: AN (6 · 1 · 5)",
-        en: "NGUYEN THI KIEU AN sets her builder’s mandate (13/4) and poised depth (16/7); AN injects missing 6 warmth, bold 1 spark, and approachable 5 charm daily.",
-        vi: "NGUYEN THI KIEU AN đặt nền móng kiến tạo (13/4) và chiều sâu (16/7); tên AN bổ sung hơi ấm số 6, xung lực số 1 và nét duyên số 5 mỗi ngày."
+        formula: "Birth: 45/9 · 18/9 · 36/9 (Chald 54/9)  |  Daily: 45/9 · 12/3 · 33/6 (Chald 45/9)",
+        en: "Shortening DALE → D drops A(1)+L(3)+E(5)=9, preserving Expression 45/9 while unlocking Soul Urge 12/3, Master 33/6 Personality, and Chaldean 45/9 (“The Sceptre”).",
+        vi: "Rút gọn DALE → D bớt đúng 9, bảo toàn Sứ Mệnh 45/9 đồng thời mở Linh Hồn 12/3, Nhân Cách Bậc Thầy 33/6 và Chaldean 45/9 (“Quyền Trượng”)."
       },
       "light-shadow": {
-        en: "For Life Path 23/5 + Expression 13/4, Light is versatile mastery that builds lasting craft; Shadow is restless scattering or cutting corners under pressure.",
-        vi: "Với Đường Đời 23/5 + Sứ Mệnh 13/4, Ánh sáng là sự linh hoạt kiến tạo nên giá trị bền lâu; Bóng tối là dàn trải nóng vội hoặc đi đường tắt."
+        en: "For Double 14/5 + Expression 45/9, Light is disciplined reinvention and mentor-architect stature; Shadow is restless scattering or over-controlling 17/8 expectations.",
+        vi: "Với bộ đôi 14/5 + Sứ Mệnh 45/9, Ánh sáng là tái sinh có kỷ luật và tầm vóc cố vấn; Bóng tối là phân tán bồn chồn hoặc kiểm soát quá chặt."
       },
       "life-path": {
-        en: "23/5 (Component keeping Master 11) / 32/5 (Horizontal) / 2012/5 (Vertical): The Royal Star Catalyst and Explorer.",
-        vi: "23/5 (Từng phần giữ 11) / 32/5 (Cộng ngang) / 2012/5 (Cộng dọc): Người Khám Phá và Kết Nối đầy sức hút."
+        en: "14/5 (Component) / 32/5 (Horizontal) / 23/5 (Full): The Sovereign Catalyst mastering freedom through chosen limits.",
+        vi: "14/5 (Từng phần) / 32/5 (Cộng ngang) / 23/5 (Đầy đủ): Nhà Xúc Tác Tự Chủ làm chủ tự do nhờ giới hạn tự chọn."
       },
       expression: {
-        en: "Birth Expression 76/13/4 (zero-shortcuts Builder); Daily AN shifts overlay to 6 (Venus), filling Karmic Lesson 6.",
-        vi: "Sứ Mệnh khai sinh 76/13/4 (Kiến tạo bền bỉ không đi đường tắt); tên AN chuyển lớp phủ sang số 6 (Sao Kim), bù khuyết số 6."
+        en: "45/9 preserved across both Birth (72/9) and Daily (63/9): Pragmatic, results-focused humanitarian strategist locked identically onto Chaldean 45/9.",
+        vi: "45/9 bảo toàn trên cả tên Khai sinh (72/9) và Hằng ngày (63/9): Chiến lược gia nhân văn thực tiễn, trùng khớp tuyệt đối Chaldean 45/9."
       },
       "soul-urge": {
-        en: "24/6 (42/6 raw, Vietnamese Y=Vowel) longing for beauty and loyal harmony; secondary Y=Consonant toggle shows 26/8; AN adds decisive 1.",
-        vi: "24/6 (thô 42/6, Y=Nguyên âm tiếng Việt) khát khao cái đẹp và hòa hợp; biến thể Y=Phụ âm ra 26/8; tên AN thêm nét quyết đoán số 1."
+        en: "Shifts from weighty 18/9 (27/9) in birth name to expressive 12/3 (21/3) in ROBERT D BECKER—syncing directly with his active Harvest Cycle 21/3.",
+        vi: "Chuyển từ 18/9 (27/9) nặng lý tưởng sang 12/3 (21/3) giàu tiếng nói ở ROBERT D BECKER—khớp trực tiếp Giai đoạn Thu hoạch 21/3."
       },
       personality: {
-        en: "Composed, observant 16/7 (34/7 raw; or 14/5 if Y=Consonant) in birth name, softened into breezy, magnetic 5 through AN.",
-        vi: "Vẻ ngoài điềm tĩnh kín đáo 16/7 (thô 34/7; hoặc 14/5 nếu Y=Phụ âm), được tên AN làm mềm thành sức hút số 5 thân thiện."
+        en: "Upgrades from elder-statesman 36/9 to Master 33/6 (single 15/6, straight 42/6) in ROBERT D BECKER—projecting trusted counselor and mentor warmth.",
+        vi: "Nâng từ phong thái chính khách 36/9 lên Bậc Thầy 33/6 (rút gọn 15/6, thẳng 42/6) ở ROBERT D BECKER—tỏa hào quang cố vấn đáng tin cậy."
       },
       birthday: {
-        en: "Born on the 11th (Sunday) → Master 11/2: High-sensitivity intuitive antenna, emotional intelligence, and artistic discernment.",
-        vi: "Sinh ngày 11 (Chủ Nhật) → Bậc Thầy 11/2: Trực giác cực kỳ nhạy bén, trí tuệ cảm xúc và cảm quan nghệ thuật tinh tế."
+        en: "Born on the 17th → 17/8 (“Star of the Magi”): Executive vision, sound financial instinct, and legacy durability counterbalancing Karmic Lesson 8.",
+        vi: "Sinh ngày 17 → 17/8 (“Ngôi Sao Hiền Triết”): Bản lĩnh điều hành, trực giác tài chính sắc bén và sức bền di sản bù cho Bài học 8."
       },
       maturity: {
-        en: "36/9 (LP 5 + Expr 4), surfacing now in her early 30s—broad humanitarian vision; Daily AN + LP 5 activates Master 11/2.",
-        vi: "36/9 (ĐĐ 5 + SM 4), đang trỗi dậy ngay đầu tuổi 30—tầm nhìn nhân văn rộng mở; ĐĐ 5 + AN (6) kích hoạt Bậc Thầy 11/2."
+        en: "14/5 (LP 5 + Expr 9), operating in full bloom past age 61—an anti-retirement flywheel engineered for intellectual renewal and active legacy.",
+        vi: "14/5 (ĐĐ 5 + SM 9), đang nở rộ toàn phần sau tuổi 61—bánh đà không nghỉ hưu thụ động, kiến tạo cho sự đổi mới trí tuệ bền bỉ."
       },
       "sun-attitude": {
-        en: "Month 6 + Day 11 = 17/8: Executive composure, commercial clarity, and strong personal presence.",
-        vi: "Tháng 6 + Ngày 11 = 17/8: Phong thái bản lĩnh, tư duy thương mại sắc bén và sức ảnh hưởng vững vàng."
+        en: "Month 3 + Reduced Day 8 = 11/2 (Full 20/2, root 2): Sharp intuitive timing and diplomatic room-reading supporting his 17/8 drive.",
+        vi: "Tháng 3 + Ngày rút gọn 8 = 11/2 (Đầy đủ 20/2, gốc 2): Trực giác đọc thời điểm và ngoại giao tinh tế nâng đỡ uy thế 17/8."
       },
       cornerstone: {
-        en: "Functional Vietnamese AN (A / A / N) & KIEU AN (K / I / N) vs. Western literal caveat NGUYEN (N / U / N).",
-        vi: "Tên Việt AN (A / A / N) & KIEU AN (K / I / N) đối chiếu lưu ý máy tính phương Tây NGUYEN (N / U / N)."
+        en: "Cornerstone R(9) launches with high drive; First Vowel O(6) anchors principled boundaries; Capstone T(2) moves briskly while surname closer R(9) finishes strong.",
+        vi: "Chữ đầu R(9) khởi sự mạnh mẽ; Nguyên âm đầu O(6) giữ chuẩn đạo đức; Chữ cuối T(2) tiến nhanh còn R(9) cuối họ đưa cam kết về đích."
       },
       bridges: {
-        en: "LP–Expr 1 (self-authored systems), SU–Pers 1 (Y=V) or 3 (Y=C), LP–Bday 3 (joyful expression of 11/2 intuition).",
-        vi: "ĐĐ–SM 1 (tự chủ kỷ luật), LH–NC 1 (Y=NÂ) hoặc 3 (Y=PÂ), ĐĐ–NS 3 (diễn đạt sáng tạo nguồn trực giác 11/2)."
+        en: "LP–Expr Bridge 4 (written systems & routines); SU–Pers Bridge shifts from 0 (birth) to 3 (daily)—activating creative voice and visibility.",
+        vi: "Cầu nối ĐĐ–SM 4 (hệ thống viết & nền nếp); Cầu nối LH–NC chuyển từ 0 (khai sinh) sang 3 (hằng ngày)—mở khóa tiếng nói và hiện diện."
       },
       balance: {
-        en: "Initials N(5)+T(2)+K(2)+A(1) = 10/1: Independent self-leadership and decisive focus during sudden turbulence.",
-        vi: "Chữ đầu N(5)+T(2)+K(2)+A(1) = 10/1: Giữ thế chủ động độc lập và rõ ràng trước biến cố bất ngờ."
+        en: "Initials R(9)+D(4)+B(2) = 15/6 (invariant): Restores high-stakes equilibrium through calm ownership, eloquence, and protective care.",
+        vi: "Chữ đầu R(9)+D(4)+B(2) = 15/6 (bất biến): Hóa giải áp lực bằng sự điềm tĩnh nhận trách nhiệm, lời nói thuyết phục và sự che chở."
       },
       "rational-thought": {
-        en: "Functional AN (6+11 = 17/8: strategic ROI reasoning) vs. Compound KIEU AN (7+11 = 18/9: visionary synthesis).",
-        vi: "Tên chính AN (6+11 = 17/8: tư duy chiến lược hiệu quả) vs. Tên ghép KIEU AN (7+11 = 18/9: tổng hợp bao quát)."
+        en: "ROBERT (33/6) + Day 17 (8) = 14/5 (50/5, 41/5) → 5: Lateral, fox-like strategic intellect that thrives when anchored by written Bridge-4 checklists.",
+        vi: "ROBERT (33/6) + Ngày 17 (8) = 14/5 (50/5, 41/5) → 5: Tư duy chiến lược nhanh nhạy, sắc sảo—phát huy tối đa khi đi cùng checklist Cầu nối 4."
       },
       "hidden-passion": {
-        en: "Five 5s (N, E, N, E, N = 33.3% of name) double her Life Path 5 urge for autonomy, reinvention, and dynamic motion.",
-        vi: "Năm chữ số 5 (N, E, N, E, N = 33,3% tên) nhân đôi khát khao tự chủ, đổi mới và dịch chuyển của Đường Đời 5."
+        en: "Birth carries dual 2 (4×) & 5 (4×); Daily ROBERT D BECKER trims 5 to 3×, elevating 2 (diplomacy & high-trust alliances) into his sole Hidden Passion.",
+        vi: "Khai sinh có cặp đôi 2 (4×) & 5 (4×); tên hằng ngày giảm 5 còn 3×, đưa số 2 (ngoại giao & liên minh tin cậy) thành Đam mê Ẩn giấu duy nhất."
       },
       "karmic-lessons": {
-        en: "Missing 4 & 6: 4 is absent from BOTH birthdate and name (mastered via Expr 13/4 & Ch 4); 6 is directly supplied daily by AN (6).",
-        vi: "Khuyết 4 & 6: số 4 trống ở cả ngày sinh lẫn tên (rèn qua SM 13/4 & TT 4); số 6 được tên AN (6) bù trực tiếp mỗi ngày."
+        en: "Birth misses 7 & 8; Daily drops lone A(1) to miss 1, 7, 8—counterbalanced by natal Lo Shu double-11, Lo Shu 7, Birthday 17/8 & Kua 8.",
+        vi: "Khai sinh khuyết 7 & 8; Hằng ngày bỏ chữ A(1) thành khuyết 1, 7, 8—được cân bằng bởi cặp 11 Lo Shu, số 7 Lo Shu, Ngày Sinh 17/8 & Kua 8."
       },
       "subconscious-self": {
-        en: "9 − 2 = 7: Calm analytical poise in emergencies—steps back, reads the pattern clearly, and relies on keen discernment.",
-        vi: "9 − 2 = 7: Điềm tĩnh phân tích khi gặp tình huống khẩn cấp—lùi nửa bước đọc vị vấn đề thay vì hoảng loạn."
+        en: "Shifts from 7 (9−2, cool detached analyst) in birth name to 6 (9−3, calm protective guardian) in daily ROBERT D BECKER.",
+        vi: "Chuyển từ 7 (9−2, phân tích điềm tĩnh) ở tên khai sinh sang 6 (9−3, người bảo trợ ấm áp) ở tên hằng ngày ROBERT D BECKER."
       },
       "planes-of-expression": {
-        en: "Strong Mental (40.0%, 31/4) + Strong Intuitive (26.7%, 15/6); high Vacillating flow (53.3%, Master 38/11) vs. 1 Grounded letter (G, 6.7%).",
-        vi: "Mạnh Trí tuệ (40,0%, 31/4) + Trực giác (26,7%, 15/6); nhịp Dao động cao (53,3%, 38/11) so với 1 chữ Vững chãi (G, 6,7%)."
+        en: "Emotional leads (43.8%→53.8%, 39/3), Physical strong (31.3%→30.8%), Creative mode dominant (56.3%→53.8%); dropping A & L clears Mental letters (12.5%→0%).",
+        vi: "Cảm xúc dẫn đầu (43,8%→53,8%, 39/3), Thể chất mạnh (31,3%→30,8%), chế độ Sáng tạo nổi trội; bỏ A & L rút hết chữ Trí tuệ (12,5%→0%)."
       },
       "pythagorean-grid": {
-        en: "1995-06-11 plots 111, 5, 6, 99 (0 Phillips Absence Arrows). Combining full birth name fills 2, 3, 7, 8—leaving ONLY 4 empty!",
-        vi: "Ngày sinh 11/06/1995 gồm 111, 5, 6, 99 (0 Mũi tên Trống). Chồng tên khai sinh lấp đầy 2, 3, 7, 8—chỉ trống duy nhất số 4!"
+        en: "1965-03-17 plots 11, 3, 5, 6, 7, 9 (0 Empty Arrows!) with three natal arrows; name overlay adds 2 & 4, while Lo Shu +Kua 8 completes 8–1–6.",
+        vi: "17/03/1965 có 11, 3, 5, 6, 7, 9 (0 Mũi tên Trống!) với ba mũi tên bẩm sinh; lớp phủ tên thêm 2 & 4, còn Lo Shu +Kua 8 khép 8–1–6."
       },
       "arrows-of-individuality": {
-        en: "Natal 1–5–9 Determination Arrow (matching Lo Shu 9–5–1 Willpower); full name unlocks 5 more arrows; AN relieves 5 (6×→2×) & 9 (4×→2×).",
-        vi: "Bẩm sinh có Mũi tên Quyết tâm 1–5–9 (khớp trục Ý chí Lo Shu 9–5–1); tên khai sinh mở thêm 5 mũi tên; AN giảm tải ô 5 và 9."
+        en: "Complete natal Intellect (3–6–9), Determination (1–5–9) & Emotional Balance (3–5–7); name unlocks Planner (1–2–3) & Golden Willpower (4–5–6).",
+        vi: "Đủ bẩm sinh Trí tuệ (3–6–9), Quyết tâm (1–5–9) & Cảm xúc (3–5–7); tên gọi mở thêm Kế hoạch (1–2–3) và Ý chí Hoàng Kim (4–5–6)."
       },
       "master-numbers": {
-        en: "Master 11/2 anchors her Birthday, 27-yr Productive Cycle (2027–2053), 2027 UY & 2028 PY; Master 22/4 awakens in 2030 (age 35).",
-        vi: "Bậc Thầy 11/2 định vị Ngày Sinh, Giai đoạn 27 năm (2027–2053), Năm TG 2027 & Năm CN 2028; Bậc Thầy 22/4 bừng sáng năm 2030."
+        en: "ROBERT holds a rare 11V · 22C · 33All triad; Daily Personality elevates to Master 33/6; past Pinnacles ran 11→11→22; 2027 brings UY 11/2 & Jul PM 11/2.",
+        vi: "Tên ROBERT chứa bộ ba cực hiếm 11 NÂ · 22 PÂ · 33 Tổng; Nhân Cách hằng ngày đạt Bậc Thầy 33/6; Đỉnh Cao 1–3 chạy 11→11→22; 2027 gặp Năm TG 11/2."
       },
       "karmic-debts": {
-        en: "Zero birthdate Karmic Debts (with Master 11 kept). Core growth keys: 13/4 Expression, 16/7 Personality (or 14/5 Y=C) & Pinnacle 3 (16/7).",
-        vi: "Không có Nợ Nghiệp ngày sinh (khi giữ 11). Trọng tâm chuyển hóa: Sứ Mệnh 13/4, Nhân Cách 16/7 (hoặc 14/5) & Đỉnh Cao 3 (16/7)."
+        en: "Core 14/5 (LP, Maturity, 2028 PY), transitional 13/4 (lifted from DALE→D; 2027 PY), active 16/7 (BECKER consonants & Ages 62–63 Essence), plus Chaldean 19/1 contrast.",
+        vi: "Cốt lõi 14/5 (ĐĐ, Trưởng thành, 2028), chuyển tiếp 13/4 (gỡ DALE→D; 2027), đang kích hoạt 16/7 (BECKER & Tinh Chất 62–63), và đối chiếu Chaldean 19/1."
       },
       "life-path-periods": {
-        en: "Formative 6 (0–31, 1995–2026) → Productive Master 11/2 (31–58, 2027–2053 — Entering Now!) → Harvest 24/6 (58+).",
-        vi: "Hình thành 6 (0–31, 1995–2026) → Kiến tạo Bậc Thầy 11/2 (31–58, 2027–2053 — Đang mở ra!) → Thu hoạch 24/6 (58+)."
+        en: "Formative 3 (0–31, 1965–96) → Productive 17/8 (32–58, 1997–2023) → Active Harvest 21/3 (Age 59+, 2024 onward — matched by Daily Soul Urge 21/3!).",
+        vi: "Hình thành 3 (0–31) → Kiến tạo 17/8 (32–58) → Thu hoạch 21/3 đang hoạt động (từ tuổi 59, năm 2024 — khớp tuyệt đối Linh Hồn Hằng Ngày 21/3!)."
       },
       pinnacles: {
-        en: "Doubled Pinnacle 8 (0–31 & 32–40, 2027–2035) paired with Doubled Challenge 4, followed by Pinnacle 3 (16/7) & Doubled Challenge 0.",
-        vi: "Hai Đỉnh Cao 8 liên tiếp (0–31 & 32–40, 2027–2035) đi cùng Thử Thách kép 4, tiếp nối bởi Đỉnh Cao 3 (16/7) & Thử Thách kép 0."
+        en: "Rare triple Master sequence 11/2 (0–31) → 11/2 (32–40) → 22/4 (41–49), now resolved in Fourth Pinnacle 6 (50+) paired with Sovereign Choice Challenge 0.",
+        vi: "Chuỗi ba Bậc Thầy hiếm có 11/2 → 11/2 → 22/4, nay viên mãn ở Đỉnh Cao 6 (50+) song hành Thử Thách Lựa Chọn Tự Chủ số 0."
       },
       "essence-cycle": {
-        formula: "Functional AN / THIKIEU / NGUYEN (Jun 11 → Jun 10)",
-        en: "Age 30 Master 11/2 → Ages 31–34 warm 4-year 15/6 plateau → Age 35 milestone 13/4 (Compound KIEUAN alt: 23/5 across ages 29–35).",
-        vi: "Tuổi 30 Bậc Thầy 11/2 → Tuổi 31–34 bốn năm liền 15/6 ấm áp → Tuổi 35 cột mốc 13/4 (Tên ghép KIEUAN: 23/5 tuổi 29–35)."
+        formula: "Birth ROBERT / DALE / BECKER (Mar 17 → Mar 16)",
+        en: "Age 61 (17/8) → Ages 62–63 (16/7 Ego-Free Audit across 2027–2029) → Age 64 (12/3 Harvest Sync) → Age 65 (Master 11/2).",
+        vi: "Tuổi 61 (17/8) → Tuổi 62–63 (16/7 Rà soát Bản ngã suốt 2027–2029) → Tuổi 64 (12/3 Khớp Thu Hoạch) → Tuổi 65 (Bậc Thầy 11/2)."
       },
       "personal-year": {
-        formula: "PY = Sun(8) + UY  |  PM = PY + Month  |  PD = PM + Day",
-        en: "2026 PY 9 closes cleanly into 2027 PY 1 (10/1 · 28/10/1) inside Master UY 11/2, leading to Master 2028 PY 11/2 & 2030 PY 13/4 (22/4).",
-        vi: "Năm 2026 (Năm CN 9) khép lại để mở Năm 2027 (Năm CN 1) trong Năm TG 11/2, tiến tới 2028 (11/2) & 2030 (13/4 · 22/4)."
+        formula: "PY = M(3) + D(8) + UY  |  2027 PY 13/4 → 2028 PY 14/5 → 2029 PY 15/6",
+        en: "Clean 4 → 5 → 6 build–launch–harvest escalation across 2027–2029, advancing into sage 2030 (16/7) and executive 2031 (17/8).",
+        vi: "Nấc thang kiến thiết–bứt phá–thu hoạch cực đẹp 4 → 5 → 6 suốt 2027–2029, nối tiếp bằng năm 2030 sâu sắc (16/7) và 2031 đỉnh cao (17/8)."
       },
       "chaldean-system": {
-        en: "Full Name 55 → 10/1 Wheel of Fortune (Sub-9: 46/37); AN = 6 Venus; KIEU AN = 20/2 Awakening; NGUYEN AN = 31/4 Recluse.",
-        vi: "Họ tên 55 → 10/1 Bánh Xe Vận Mệnh (Trừ 9: 46/37); AN = 6 Sao Kim; KIEU AN = 20/2 Thức Tỉnh; NGUYEN AN = 31/4 Ẩn Sĩ."
+        en: "Birth 54/9 (22+13+19) upgrades to Daily 45/9 “The Sceptre” (22+4+19), backed by BECKER 19/1 “Prince of Heaven” and exact lock with Pythagorean 45/9.",
+        vi: "Khai sinh 54/9 nâng cấp lên Hằng ngày 45/9 “Quyền Trượng”, hậu thuẫn bởi họ BECKER 19/1 “Hoàng Tử Thiên Đàng” và trùng khớp Pythagoras 45/9."
       },
       "cross-system-invariance": {
-        en: "Both letters of daily name AN (A=1, N=5) belong to the 10 invariant letters—producing identical 6, 1, and 5 totals across East & West!",
-        vi: "Cả hai chữ cái của tên AN (A=1, N=5) đều thuộc nhóm 10 chữ bất biến—cho kết quả 6, 1, 5 giống hệt 100% ở cả Đông và Tây!"
+        en: "Eight of 13 letters in ROBERT D BECKER (B, E, D, B, E, C, K, E) are invariant across systems, culminating in an exact East–West 45/9 compound convergence!",
+        vi: "8 trên 13 chữ cái của ROBERT D BECKER (B, E, D, B, E, C, K, E) bất biến giữa hai hệ, hội tụ thành tổng 45/9 đồng nhất tuyệt đối Đông–Tây!"
       }
     }
   };
