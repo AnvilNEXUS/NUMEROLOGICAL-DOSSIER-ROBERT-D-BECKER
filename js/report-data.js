@@ -525,12 +525,12 @@
         vi: "Đam mê Khai sinh: 2 & 5 (4×) → Hằng ngày: Duy nhất 2 (4×) · Bài học: 1, 7, 8 · Tiềm thức: 7 → 6"
       },
       inclusionLegendBirth: {
-        en: "ROBERT DALE BECKER (Dual 2 & 5 · 16 Letters)",
-        vi: "ROBERT DALE BECKER (Kép 2 & 5 · 16 Chữ)"
+        en: "Birth (16 · HP 2 & 5)",
+        vi: "Khai sinh (16 · ĐM 2, 5)"
       },
       inclusionLegendDaily: {
-        en: "ROBERT D BECKER (Sole HP 2 · 13 Letters)",
-        vi: "ROBERT D BECKER (Duy nhất 2 · 13 Chữ)"
+        en: "Daily (13 · Sole HP 2)",
+        vi: "Hằng ngày (13 · ĐM 2)"
       },
       planesTakeaway: {
         en: "Emotional Plane leads both signatures (43.8% → 53.8%, sum 39/3), followed by Physical Plane (31.3% → 30.8%, 24/6 → 19/1) and Intuitive Plane (12.5% → 15.4%, sum 5). Dropping A and L removes both Mental Plane letters (12.5% → 0.0%)—reinforcing why written Bridge-4 checklists and NE Fu Wei study rituals sharpen his naturally warm, heart-and-action-led Creative mode (56.3% → 53.8%)!",
@@ -589,10 +589,10 @@
         }
       ],
       planes: [
-        { key: "emotional", labelEn: "Emotional Plane (Lead)", labelVi: "Mặt phẳng Cảm xúc (Chủ đạo)", birthPct: 43.8, birthSum: "39/3", birthCount: 7, dailyPct: 53.8, dailySum: "39/3", dailyCount: 7, color: "terracotta" },
-        { key: "physical", labelEn: "Physical Plane (Strong)", labelVi: "Mặt phẳng Thể chất (Mạnh)", birthPct: 31.3, birthSum: "24/6", birthCount: 5, dailyPct: 30.8, dailySum: "19/1", dailyCount: 4, color: "jade" },
-        { key: "intuitive", labelEn: "Intuitive Plane (Poised)", labelVi: "Mặt phẳng Trực giác (Sắc)", birthPct: 12.5, birthSum: "5", birthCount: 2, dailyPct: 15.4, dailySum: "5", dailyCount: 2, color: "gold" },
-        { key: "mental", labelEn: "Mental Plane (12.5% → 0%)", labelVi: "Mặt phẳng Trí tuệ (12,5% → 0%)", birthPct: 12.5, birthSum: "4", birthCount: 2, dailyPct: 0, dailySum: "0", dailyCount: 0, color: "indigo" }
+        { key: "emotional", labelEn: "Emotional (Lead)", labelVi: "Cảm xúc (Chủ đạo)", birthPct: 43.8, birthSum: "39/3", birthCount: 7, dailyPct: 53.8, dailySum: "39/3", dailyCount: 7, color: "terracotta" },
+        { key: "physical", labelEn: "Physical (Strong)", labelVi: "Thể chất (Mạnh)", birthPct: 31.3, birthSum: "24/6", birthCount: 5, dailyPct: 30.8, dailySum: "19/1", dailyCount: 4, color: "jade" },
+        { key: "intuitive", labelEn: "Intuitive (Poised)", labelVi: "Trực giác (Sắc)", birthPct: 12.5, birthSum: "5", birthCount: 2, dailyPct: 15.4, dailySum: "5", dailyCount: 2, color: "gold" },
+        { key: "mental", labelEn: "Mental (12.5% → 0%)", labelVi: "Trí tuệ (12,5% → 0%)", birthPct: 12.5, birthSum: "4", birthCount: 2, dailyPct: 0, dailySum: "0", dailyCount: 0, color: "indigo" }
       ],
       modes: [
         { key: "creative", labelEn: "Creative (Initiating)", labelVi: "Sáng tạo (Khởi xướng)", birthPct: 56.3, birthSum: "50/5", birthCount: 9, dailyPct: 53.8, dailySum: "44/8", dailyCount: 7, color: "jade" },
@@ -705,8 +705,8 @@
         vi: "Lưới Phillips 3×3 (17/03/1965) · Ba Mũi Tên Bẩm Sinh Đầy Đủ (3–6–9, 1–5–9, 3–5–7) & Không Có Mũi Tên Trống · Đối Chiếu Lo Shu & Nam Kua 8 Quẻ Cấn (Tây Tứ Mệnh)."
       },
       svgFooter: {
-        en: "Tap any cell for bilingual insight · One natal zero (03) sits outside grid · Lo Shu: 3–5–7 & 9–5–1 Complete (Zero Empty)",
-        vi: "Nhấn từng ô để xem luận giải · Một số 0 (03) nằm ngoài lưới · Lo Shu: Đủ 3–5–7 & 9–5–1 (0 Mũi Tên Trống)"
+        en: "Tap any cell to inspect · 7 natal digits (no zeros)",
+        vi: "Nhấn từng ô để xem · 7 chữ số ngày sinh (không số 0)"
       },
       arrowsCardHeading: {
         en: "Arrows of Individuality & Lo Shu / Kua 8 Alignment",
@@ -730,7 +730,7 @@
           fromCount: 5,
           toCount: 4,
           maxCount: 6,
-          readout: { en: "5× → 4× (Steadier Focus)", vi: "5× → 4× (Tập trung vững hơn)" },
+          readout: { en: "5× → 4× (Steadier)", vi: "5× → 4× (Vững hơn)" },
           fromTone: "terracotta",
           toTone: "jade"
         },
@@ -739,7 +739,7 @@
           fromCount: 3,
           toCount: 2,
           maxCount: 6,
-          readout: { en: "3× → 2× (Crisp Voice)", vi: "3× → 2× (Biểu đạt sắc gọn)" },
+          readout: { en: "3× → 2× (Crisper)", vi: "3× → 2× (Sắc gọn)" },
           fromTone: "gold",
           toTone: "jade"
         },
@@ -748,7 +748,7 @@
           fromCount: 3,
           toCount: 2,
           maxCount: 6,
-          readout: { en: "3× → 2× (Balanced Double-11)", vi: "3× → 2× (Cặp 11 cân bằng đẹp)" },
+          readout: { en: "3× → 2× (Pure 11)", vi: "3× → 2× (Đẹp 11)" },
           fromTone: "gold",
           toTone: "jade"
         }
@@ -815,8 +815,8 @@
           birthAdded: 0,
           dailyAdded: 0,
           plane: "Emotional",
-          en: { title: "Digit 8 · Activated via Birthday 17/8 & Kua 8", natalDesc: "Absent in raw birthdate digits and letters (0×), yet powerfully populated in his Lo Shu Overlay (+8 Driver/Kua 8) to complete the 8–1–6 Practical Execution Plane!", overlayDesc: "Anchor this executive 8 deliberately through monthly cash-flow tracking and a tidy Northeast (Fu Wei) financial ledger corner." },
-          vi: { title: "Số 8 · Kích Hoạt Qua Ngày Sinh 17/8 & Kua 8", natalDesc: "Vắng mặt ở chữ số rời và chữ cái (0×), nhưng bừng sáng trong Lớp phủ Lo Shu (+8 Ngày sinh/Kua 8) để hoàn thiện Trục Thực thi 8–1–6!", overlayDesc: "Neo chắc tần số điều hành 8 bằng bảng dòng tiền định kỳ hằng tháng và góc sổ sách gọn gàng hướng Đông Bắc (Phục Vị)." }
+          en: { title: "Digit 8 · Empty in Grid (0×) · Balanced by 17/8 & Kua 8", natalDesc: "Absent in raw birthdate digits (17/3/1965 → 0×) and absent from both names (Karmic Lesson 8), so cell 8 stays empty on the Pythagorean 3×3 Grid.", overlayDesc: "Still 0× with either name overlay—yet strongly compensated externally by Birthday 17/8 (1+7=8), surname BECKER (26/8), and Male Kua 8 (shown as 8* in the Lo Shu Overlay below)." },
+          vi: { title: "Số 8 · Trống Trên Lưới (0×) · Bù Bởi 17/8 & Kua 8", natalDesc: "Vắng mặt ở các chữ số ngày sinh rời (17/3/1965 → 0×) và cả hai tên (Bài học 8), nên ô số 8 luôn trống trên Biểu đồ Pythagoras 3×3.", overlayDesc: "Vẫn là 0× khi chồng cả hai tên—nhưng được bù đắp mạnh từ bên ngoài bởi Ngày Sinh 17/8 (1+7=8), họ BECKER (26/8) và Nam Kua 8 (ký hiệu 8* ở Lớp phủ Lo Shu bên dưới)." }
         },
         9: {
           natal: 1,
@@ -861,12 +861,20 @@
           vi: { name: "Mũi Tên Kế Hoạch (Mở Qua Tên +2)", desc: "Kích hoạt nhờ B, T, B, K (2×4): Nối liền tự chủ (11), ngoại giao tinh tế (2) và sáng tạo (3) thành khả năng hoạch định rõ ràng." }
         },
         {
+          id: "1-4-7",
+          cells: [1, 4, 7],
+          alwaysActive: false,
+          tone: "indigo",
+          en: { name: "Arrow of Practicality (Unlocked by Name D = 4)", desc: "Unlocked via D (4): Joins natal 11 and 7 along the Phillips bottom row into hands-on execution, operational follow-through, and grounded craft." },
+          vi: { name: "Mũi Tên Thực Tiễn (Mở Nhờ Chữ D = 4)", desc: "Kích hoạt nhờ chữ D (4): Nối liền cặp 11 và số 7 ở hàng đáy lưới Phillips thành năng lực thực thi cụ thể và tính thực tế vững vàng." }
+        },
+        {
           id: "4-5-6",
           cells: [4, 5, 6],
           alwaysActive: false,
           tone: "gold",
-          en: { name: "Arrow of Willpower / Golden Raj Yog (Unlocked by D = 4)", desc: "Unlocked via D (4): Closes the exact missing 4 link—echoing 2027 PY 4 behaviorally completing his Lo Shu Golden Raj Yog (4–5–6) prosperity diagonal!" },
-          vi: { name: "Mũi Tên Ý Chí / Hoàng Kim (Mở Nhờ Chữ D = 4)", desc: "Kích hoạt nhờ chữ D (4): Khép đúng mắt xích số 4 còn thiếu—đồng điệu với Năm CN 2027 (4) hoàn thiện trục thịnh vượng Lo Shu 4–5–6!" }
+          en: { name: "Arrow of Willpower (Unlocked by Name D = 4)", desc: "Unlocked via D (4) on the Phillips middle column: closes the missing 4 link (note: in the Lo Shu square below, 4 stays absent in birthdate digits, 1 step from the 4–5–6 Golden Raj Yog diagonal)." },
+          vi: { name: "Mũi Tên Ý Chí (Mở Nhờ Chữ D = 4)", desc: "Kích hoạt nhờ chữ D (4) trên cột giữa lưới Phillips: khép đúng mắt xích số 4 (lưu ý: trên lưới Lo Shu ngày sinh bên dưới, số 4 vẫn khuyết, cách đường chéo Hoàng Kim 4–5–6 đúng 1 bước)." }
         }
       ],
       loShu: {
@@ -914,8 +922,8 @@
           { type: "row", index: 2, status: "complete", tone: "gold" }
         ],
         svgFooter: {
-          en: "* Includes +LP 5 & +Kua/Driver 8 · Complete 3–5–7 & 9–5–1 Cross · Overlay 8–1–6 Practical Complete · 0 Empty Arrows",
-          vi: "* Gồm +ĐĐ 5 & +Kua/Driver 8 · Đủ Chữ Thập 3–5–7 & 9–5–1 · Lớp phủ hoàn thiện 8–1–6 · 0 Mũi Tên Trống"
+          en: "* +LP 5 & +Kua/Drv 8 · 3–5–7 & 9–5–1 Cross · 0 Empty",
+          vi: "* +ĐĐ 5 & +Kua/Drv 8 · Đủ 3–5–7 & 9–5–1 · 0 Trống"
         },
         completePlaneLabel: {
           en: "Central Cross (3–5–7 Emotional + 9–5–1 Will) & Overlay 8–1–6 Practical",
@@ -939,7 +947,7 @@
         directions: [
           { code: "SW", dirEn: "Southwest (202.5°–247.5°)", dirVi: "Tây Nam (202.5°–247.5°)", star: "Sheng Qi", starSubEn: "#1 Desk/Wealth", starSubVi: "#1 Sinh Khí", useEn: "Primary Executive Desk Facing & Pivot Command Hub (2027: 6 White star; angle 218°–247.5° to avoid narrow SW1 Tai Sui). Earth/paired accents replenish missing Lo Shu 2.", useVi: "Hướng bàn làm việc #1 & Trung tâm điều hành (2027 có sao 6 Bạch; xoay 218°–247.5° tránh cung Thái Tuế hẹp). Chất liệu Thổ/đồ đôi bổ sung Lo Shu số 2.", auspicious: true, rank: 1 },
           { code: "NW", dirEn: "Northwest (292.5°–337.5°)", dirVi: "Tây Bắc (292.5°–337.5°)", star: "Tian Yi", starSubEn: "#2 Bed/Health", starSubVi: "#2 Thiên Y", useEn: "Primary Bed Headboard & Recovery Vault — 2027 Double Synergy with auspicious annual 1 White star protecting physical vitality across PY 4.", useVi: "Hướng đầu giường chính & Phục hồi thể lực — Cộng hưởng kép 2027 cùng sao 1 Bạch cát lành bảo vệ sức bền suốt Năm CN 4.", auspicious: true, rank: 2 },
-          { code: "W", dirEn: "West (247.5°–292.5°)", dirVi: "Tây (247.5°–292.5°)", star: "Yan Nian", starSubEn: "#3 Alliances", starSubVi: "#3 Diên Niên", useEn: "Couples Bed Option, Dining Table & Key Negotiations (sit east facing West). 2027 Note: avoid noisy wall drilling/renovation in West (Three Killings).", useVi: "Hướng phòng ăn, đàm phán đối tác & tình cảm (ngồi phía Đông nhìn về Tây). Lưu ý 2027: tránh khoan đục sửa chữa ồn ào hướng Tây (Tam Sát).", auspicious: true, rank: 3 },
+          { code: "W", dirEn: "West (247.5°–292.5°)", dirVi: "Tây (247.5°–292.5°)", star: "Yan Nian", starSubEn: "#3 Allies", starSubVi: "#3 Hợp tác", useEn: "Couples Bed Option, Dining Table & Key Negotiations (sit east facing West). 2027 Note: avoid noisy wall drilling/renovation in West (Three Killings).", useVi: "Hướng phòng ăn, đàm phán đối tác & tình cảm (ngồi phía Đông nhìn về Tây). Lưu ý 2027: tránh khoan đục sửa chữa ồn ào hướng Tây (Tam Sát).", auspicious: true, rank: 3 },
           { code: "NE", dirEn: "Northeast (22.5°–67.5°)", dirVi: "Đông Bắc (22.5°–67.5°)", star: "Fu Wei", starSubEn: "#4 Study/Gen", starSubVi: "#4 Phục Vị", useEn: "Deep-Work Writing Desk & Monthly Financial Ledger (personal Gen palace; stone/quartz cue replenishes Lo Shu 8). 2027 Note: keep undisturbed from heavy construction (Year Breaker).", useVi: "Góc viết lách sâu & Sổ tài chính hằng tháng (bản cung Quẻ Cấn; đá thạch anh/gốm bổ sung Lo Shu 8). Lưu ý 2027: không động thổ/sửa lớn hướng ĐB (Tuế Phá).", auspicious: true, rank: 4 },
           { code: "S", dirEn: "South (157.5°–202.5°)", dirVi: "Nam (157.5°–202.5°)", star: "Huo Hai", starSubEn: "Avoid (Metal)", starSubVi: "Họa Hại", useEn: "Mildest inauspicious (Earth star: minor administrative drag) — assign to pantry or utility; drain gently with Metal (white, gray, brass).", useVi: "Họa Hại (sao Thổ: chậm trễ nhỏ) — bố trí kho, tủ phụ; tiết giảm nhẹ nhàng bằng hành Kim (trắng, xám, đồng).", auspicious: false },
           { code: "E", dirEn: "East (67.5°–112.5°)", dirVi: "Đông (67.5°–112.5°)", star: "Liu Sha", starSubEn: "Avoid (Wood)", starSubVi: "Lục Sát", useEn: "Moderate inauspicious (Water star: office politics/distractions) — drain peacefully with one thriving green indoor plant (Wood), which also feeds missing 4!", useVi: "Lục Sát (sao Thủy: thị phi/phân tâm) — hóa giải êm ái bằng một chậu cây xanh tươi (Mộc), đồng thời nuôi dưỡng năng lượng số 4 khuyết!", auspicious: false },
@@ -1127,12 +1135,12 @@
       },
       maxAge: 80,
       ageTicks: [0, 15, 31, 40, 49, 59, 62, 70, 80],
-      essenceBandStartAge: 61,
-      essenceBandEndAge: 66,
-      essenceBandLabel: "17/8 → 16/7 → 12/3 → 11/2",
+      essenceBandStartAge: 60,
+      essenceBandEndAge: 67,
+      essenceBandLabel: "16/7→3",
       preEssenceBarLabel: {
-        en: "Ages 0–60 · Triple Master Pinnacles (11→11→22) → Harvest 21/3 (Age 59)",
-        vi: "Tuổi 0–60 · Ba Đỉnh Cao Bậc Thầy (11→11→22) → Thu Hoạch 21/3 (Tuổi 59)"
+        en: "Ages 0–59 · Triple Master Pinnacles (11→11→22) → Harvest 21/3",
+        vi: "Tuổi 0–59 · Ba Đỉnh Cao Bậc Thầy (11→11→22) → Thu Hoạch 21/3"
       },
       essenceTableHeading: {
         en: "Progressive Letter Transits & Essence Cycles (Ages 60–66 · 2025–2032)",
@@ -1409,8 +1417,8 @@
         vi: "Quỹ Đạo Chiến Lược 2026–2031 (Năm Cá Nhân vs. Năm Thế Giới)"
       },
       trajectoryLegendPY: {
-        en: "Personal Year (Robert: 3 → 13/4 → 14/5 → 15/6 → 16/7 → 17/8)",
-        vi: "Năm Cá Nhân (Robert: 3 → 13/4 → 14/5 → 15/6 → 16/7 → 17/8)"
+        en: "Personal Year (3→13/4→14/5→15/6→16/7→17/8)",
+        vi: "Năm Cá Nhân (3→13/4→14/5→15/6→16/7→17/8)"
       },
       trajectoryLegendUY: {
         en: "Universal Year (1 → 11/2 → 3 → 4 → 5 → 6)",
@@ -1750,7 +1758,7 @@
           pm: "12/3",
           pmRoot: 3,
           um11: "19/1",
-          um2: "1",
+          um2: "10/1",
           tags: ["launch"],
           themeEn: "Voice, Visibility & Creative Surge (9/10)",
           themeVi: "Tiếng Nói, Hiện Diện & Sáng Tạo Thăng Hoa (9/10)",
@@ -1768,7 +1776,7 @@
           pmRoot: 4,
           isKarmic: true,
           um11: "20/2",
-          um2: "2",
+          um2: "11/2",
           tags: ["build", "audit"],
           themeEn: "Double-4 Systems Audit & Discipline Test (6/10)",
           themeVi: "Kiểm Toán Hệ Thống Kép Số 4 (6/10)",
@@ -1786,7 +1794,7 @@
           pmRoot: 5,
           isKarmic: true,
           um11: "21/3",
-          um2: "3",
+          um2: "12/3",
           tags: ["launch", "milestone"],
           themeEn: "Peak Pivot Preview & Market Acceleration (10/10 ★)",
           themeVi: "Đỉnh Cao Chuyển Trục & Tăng Tốc Thị Trường (10/10 ★)",
@@ -1803,7 +1811,7 @@
           pm: "15/6",
           pmRoot: 6,
           um11: "22/4",
-          um2: "4",
+          um2: "13/4",
           tags: ["build", "milestone"],
           themeEn: "Community Harvest & Trusted Stewardship (8/10)",
           themeVi: "Gặt Hái Cộng Đồng & Bảo Trợ Tin Cậy (8/10)",
@@ -1821,7 +1829,7 @@
           pmRoot: 7,
           isKarmic: true,
           um11: "23/5",
-          um2: "5",
+          um2: "14/5",
           tags: ["audit"],
           themeEn: "Deep Refinement Before 2028 Liftoff (5/10)",
           themeVi: "Tinh Lọc Sâu Trước Cú Cất Cánh 2028 (5/10)",
@@ -1973,12 +1981,12 @@
       },
       comparisonBanner: {
         birthBannerSuffix: {
-          en: "Chaldean 54/9 (22+13+19 · Above 52 Canon) · 5 Divergent Tiles (O, R, T)",
-          vi: "Chaldean 54/9 (22+13+19 · Vượt chuẩn 52) · 5 Ô Khác Giá Trị (O, R, T)"
+          en: "Chaldean 54/9 (22+13+19) · 5 Divergent Tiles (O, R, T)",
+          vi: "Chaldean 54/9 (22+13+19) · 5 Ô Khác Giá Trị (O, R, T)"
         },
         dailyBannerSuffix: {
-          en: "Chaldean 45/9 “The Sceptre” (22+4+19) — Drops DALE (13→4)",
-          vi: "Chaldean 45/9 “Quyền Trượng” (22+4+19) — Bỏ DALE (13→4)"
+          en: "Chaldean 45/9 “The Sceptre” (22+4+19) · Drops DALE",
+          vi: "Chaldean 45/9 “Quyền Trượng” (22+4+19) · Bỏ DALE"
         },
         summaryHeader: {
           en: "EAST = WEST 45/9 LOCK",
@@ -2389,10 +2397,10 @@
         titleEn: "2026–2031 Personal Years & 2027 Tactical Months (PY 13/4)",
         titleVi: "Năm Cá Nhân 2026–2031 & 12 Tháng Chiến Thuật 2027 (Năm CN 13/4)",
         steps: [
-          "Personal Year Formula: Month(3) + Reduced Day(8) + Universal Year Root (Unreduced check adds Day 17 + raw UY compound)",
-          "2026: UY 10/1 → PY 12/3 (21/3) | 2027: UY 11/2 → PY 13/4 (31/4 · latent 11+11=22) | 2028: UY 12/3 → PY 14/5 (32/5 · matches LP!)",
-          "2029: UY 13/4 → PY 15/6 (33/6 · matches Pers!) | 2030: UY 5 → PY 16/7 (25/7) | 2031: UY 6 → PY 17/8 (26/8 · matches Bday!)",
-          "2027 Monthly Peaks: Apr PM 8 (9/10) · Jun PM 10/1 (9/10) · Jul PM 11/2 (8/10) · Aug PM 12/3 (9/10) · Oct PM 14/5 (Peak 10/10)"
+          "Component Formula: Month(3) + Reduced Day(8) + UY Root (Sun-root check: 2 + UY Root → same Roots 3, 4, 5, 6, 7, 8)",
+          "2026: UY 10/1 → PY 12/3 (3+17+1 = 21/3; raw UY 10 → 30/3) | 2027: UY 11/2 → PY 13/4 (3+17+11 = 31/4; latent 11+11=22)",
+          "2028: UY 12/3 → PY 14/5 (3+17+12 = 32/5; w/ UY 3 → 23/5) | 2029: UY 13/4 → PY 15/6 (3+17+13 = 33/6; w/ UY 4 → 24/6)",
+          "2030: UY 5 → PY 16/7 (25/7) | 2031: UY 6 → PY 17/8 (26/8) | 2027 Peaks: Apr PM 8 · Jun 10/1 · Jul 11/2 · Aug 12/3 · Oct 14/5"
         ],
         noteEn: "Follows Hans Decoz’s calendar-year Personal Year convention (Jan 1–Dec 31) paired with birthday-to-birthday Essence Cycles (Mar 17–Mar 16).",
         noteVi: "Áp dụng chuẩn Năm Cá Nhân theo năm dương lịch của Hans Decoz (01/01–31/12) kết hợp Chu kỳ Tinh Chất theo sinh nhật (17/03–16/03)."
@@ -2491,8 +2499,8 @@
         vi: "17/03/1965 có 11, 3, 5, 6, 7, 9 (0 Mũi tên Trống!) với ba mũi tên bẩm sinh; lớp phủ tên thêm 2 & 4, còn Lo Shu +Kua 8 khép 8–1–6."
       },
       "arrows-of-individuality": {
-        en: "Complete natal Intellect (3–6–9), Determination (1–5–9) & Emotional Balance (3–5–7); name unlocks Planner (1–2–3) & Golden Willpower (4–5–6).",
-        vi: "Đủ bẩm sinh Trí tuệ (3–6–9), Quyết tâm (1–5–9) & Cảm xúc (3–5–7); tên gọi mở thêm Kế hoạch (1–2–3) và Ý chí Hoàng Kim (4–5–6)."
+        en: "Complete natal Intellect (3–6–9), Determination (1–5–9) & Emotional Balance (3–5–7); name overlay unlocks Planner (1–2–3), Practicality (1–4–7) & Willpower (4–5–6).",
+        vi: "Đủ bẩm sinh Trí tuệ (3–6–9), Quyết tâm (1–5–9) & Cảm xúc (3–5–7); lớp phủ tên mở thêm Kế hoạch (1–2–3), Thực tiễn (1–4–7) và Ý chí (4–5–6)."
       },
       "master-numbers": {
         en: "ROBERT holds a rare 11V · 22C · 33All triad; Daily Personality elevates to Master 33/6; past Pinnacles ran 11→11→22; 2027 brings UY 11/2 & Jul PM 11/2.",

@@ -523,9 +523,10 @@
 
     out += '<text x="12" y="156" font-family="var(--font-display)" font-size="14" font-weight="600" fill="var(--accent-jade)">' + d.subject.dailyName + ' · ' + pick(banner.dailyBannerSuffix, lang) + '</text>';
     var breakIdx = typeof banner.dailyWordBreakIndex === 'number' ? banner.dailyWordBreakIndex : -1;
-    var dailyAvail = 456;
+    var dailyAvail = breakIdx >= 0 ? 438 : 456;
     var dailyStep = daily.length > 0 ? Math.min(72, Math.floor(dailyAvail / daily.length)) : 72;
-    var dailyTileW = Math.min(60, dailyStep - 8);
+    var dailyTileW = Math.min(60, dailyStep - 6);
+    var compactDaily = dailyTileW < 48;
 
     daily.forEach(function (item, idx) {
       var extraGap = (breakIdx >= 0 && idx >= breakIdx) ? 18 : 0;
@@ -533,9 +534,14 @@
       var div = item.pythagorean !== item.chaldean;
       var midX = x + dailyTileW / 2;
       out += '<rect x="' + x + '" y="168" width="' + dailyTileW + '" height="78" rx="8" fill="' + (div ? 'var(--accent-terracotta-soft)' : 'var(--accent-jade-soft)') + '" stroke="' + (div ? 'var(--accent-terracotta)' : 'var(--accent-jade)') + '" stroke-width="1.4" />';
-      out += '<text x="' + midX + '" y="194" text-anchor="middle" font-family="var(--font-display)" font-size="19" font-weight="700" fill="var(--ink-primary)">' + item.letter + '</text>';
-      out += '<text x="' + midX + '" y="216" text-anchor="middle" font-family="var(--font-mono)" font-size="11" font-weight="600" fill="' + (div ? 'var(--accent-terracotta)' : 'var(--accent-jade)') + '">P:' + item.pythagorean + (div ? ' ≠ ' : ' = ') + 'C:' + item.chaldean + '</text>';
-      out += '<text x="' + midX + '" y="234" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" fill="var(--ink-muted)">' + (div ? 'Δ' : pick(u.common.exactMatch, lang)) + '</text>';
+      out += '<text x="' + midX + '" y="193" text-anchor="middle" font-family="var(--font-display)" font-size="' + (compactDaily ? '17' : '19') + '" font-weight="700" fill="var(--ink-primary)">' + item.letter + '</text>';
+      if (compactDaily) {
+        out += '<text x="' + midX + '" y="213" text-anchor="middle" font-family="var(--font-mono)" font-size="10" fill="var(--ink-muted)">P:' + item.pythagorean + '</text>';
+        out += '<text x="' + midX + '" y="232" text-anchor="middle" font-family="var(--font-mono)" font-size="10.5" font-weight="700" fill="' + (div ? 'var(--accent-terracotta)' : 'var(--accent-jade)') + '">C:' + item.chaldean + '</text>';
+      } else {
+        out += '<text x="' + midX + '" y="216" text-anchor="middle" font-family="var(--font-mono)" font-size="11" font-weight="600" fill="' + (div ? 'var(--accent-terracotta)' : 'var(--accent-jade)') + '">P:' + item.pythagorean + (div ? ' ≠ ' : ' = ') + 'C:' + item.chaldean + '</text>';
+        out += '<text x="' + midX + '" y="234" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" fill="var(--ink-muted)">' + (div ? 'Δ' : pick(u.common.exactMatch, lang)) + '</text>';
+      }
     });
 
     out += '<rect x="492" y="168" width="214" height="78" rx="10" fill="var(--bg-surface-alt)" stroke="var(--accent-jade)" stroke-width="1.2" />';
